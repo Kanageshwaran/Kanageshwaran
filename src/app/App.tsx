@@ -61,6 +61,8 @@ import { Math400 } from "./courses/math400/Math400";
 
 import { Math401 } from "./courses/math401/Math401";
 
+import { Math402 } from "./courses/math402/Math402";
+
 function AppShell() {
   const location = useLocation();
 
@@ -130,6 +132,8 @@ function AppShell() {
           <Route path="/course/math400/assignment/:assignmentSlug" element={<Math400 />} />
           <Route path="/course/math401" element={<Math401 />} />
           <Route path="/course/math401/assignment/:assignmentSlug" element={<Math401 />} />
+          <Route path="/course/math402" element={<Math402 />} />
+          <Route path="/course/math402/assignment/:assignmentSlug" element={<Math402 />} />
           <Route path="/course/:courseId" element={<CoursePage />} />
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:activityId" element={<ActivityPage />} />
