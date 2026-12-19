@@ -1,0 +1,15 @@
+export function linear(x:number,y0:number):number;
+export function linearDerivative(x:number,y0:number):number;
+export function implicit(x:number,y0:number):{y:number,constant:number,residual:number};
+export function potential(x:number,y:number):number;
+export function ellipse(c:number,theta:number):{x:number,y:number};
+export function interest(t:number):{continuous:number,quarterly:number,doubling:number};
+export const growthRate:number;
+export function population(t:number):number;
+export const tanks:{label:string,h0:number,c:number}[];
+export function drain(index:number,fraction:number):{height:number,time:number,emptyTime:number,rate:number|null};
+export function logSeries(x:number,n:number):number;
+export function coefficients(n:number,basis:string):number[];
+export function seriesSolution(x:number,n:number,basis:string):{a:number[],value:number,exact:number,residual:number};
+export function laplaceTime(t:number,a:number):number;
+export function laplace(s:number,a:number):number|null;
