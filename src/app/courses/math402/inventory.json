@@ -1,0 +1,75 @@
+[
+  {
+    "path": "Cajori_Florian_A_History_of_Mathematical_Notations_2_Vols.pdf",
+    "role": "Reading reference",
+    "summary": "Florian Cajori’s history of mathematical notation; two volumes in an 870-page supplied PDF. This is distinct from the Barcellos book cited in the essay. Inventoried without redistributing the full book.",
+    "bytes": 39256493,
+    "sha256": "3762713224e7b6144c7ad2f56e898c3f09ef091741563bbfccc2efb47f57ac17",
+    "pages": 870
+  },
+  {
+    "path": "essay 1 idea.docx",
+    "role": "Writing process",
+    "summary": "Initial topics and thesis: “What are the chances?” and “The Gravity of the situation,” linking probability, calculus and shapes.",
+    "bytes": 14589,
+    "sha256": "961695ad272d00785709389ff10c36cf8ec71038375c79b84a1557b49ff0bc7e",
+    "asset": "02.docx"
+  },
+  {
+    "path": "essay outline.docx",
+    "role": "Writing process",
+    "summary": "Outline titled Calculus and Probability: opening questions, three body themes and a planned dice example. A planned example is not treated as a completed experiment.",
+    "bytes": 14702,
+    "sha256": "0d589025a3e08e5c48a0c696164e44cfdb8603a160ab008e6f7d869653213992",
+    "asset": "03.docx"
+  },
+  {
+    "path": "essay first draft.docx",
+    "role": "Writing process",
+    "summary": "Draft titled Calculus and Probability, dated October 25, 2021, with the three main themes and Barcellos quotations.",
+    "bytes": 18845,
+    "sha256": "6363eee6512ead2e968b0574e340548eccb3ea82f6dcfbc4711fc227285647c5",
+    "asset": "04.docx"
+  },
+  {
+    "path": "Math 402 essay.docx",
+    "role": "Featured essay",
+    "summary": "Final supplied essay titled Calculus: Doorway to Explore New; five body paragraphs, embedded Word equations, a recorded word count of 1052 and a Barcellos citation.",
+    "bytes": 21656,
+    "sha256": "722683ee7baec4cb7b9075d817453f2070c23c0619c79841174b9fff7830f4e1",
+    "asset": "05.docx"
+  },
+  {
+    "path": "M402-Exam4-f2021.pdf",
+    "role": "Instructor reference",
+    "summary": "Six-page Exam 4 prompt dated November 10, 2021. Covers centroids and multiple-integral applications. It is an unfilled prompt, not evidence of completed solutions.",
+    "bytes": 675596,
+    "sha256": "a4ccb00b50d0f84ee2a296a6867d2c2858de2bcbab87d29f2d806371f0b1612e",
+    "asset": "06.pdf",
+    "pages": 6
+  },
+  {
+    "path": "Math-q0-f2021.txt",
+    "role": "Course background",
+    "summary": "Completed introductory questionnaire: CS major, prior Calculus II at ARC and intended study habits. Header says spring 2021, while deadline and course syllabus indicate Fall 2021; retained as a source inconsistency.",
+    "bytes": 694,
+    "sha256": "fa66972ef71107e02c1b4d01cd4fb0cdfcfd48770aa4f87c6774b01b5fb15f28"
+  },
+  {
+    "path": "Math402-syllabus%-f2021[959].pdf",
+    "role": "Course administration",
+    "summary": "Syllabus confirms American River College, Calculus III, Fall 2021, instructor A. Barcellos, and a course essay component. Kept inventory-only.",
+    "bytes": 574812,
+    "sha256": "de772cc8d7f272020c761ea83d2b2bcc2dfe6d8fc7b4f162e3abd5b47559f17b",
+    "pages": 6
+  },
+  {
+    "path": "prove.pdf",
+    "role": "Supporting handwritten work",
+    "summary": "Two-page handwritten Stokes-theorem check comparing a line integral with a surface integral and recording −π on each side. Source is offered without certifying faint or ambiguous steps.",
+    "bytes": 502191,
+    "sha256": "55f7df826a22ec0a54270bd4fac27cd4ac75b386a16c090b9dfa63e70e4aa180",
+    "asset": "09.pdf",
+    "pages": 2
+  }
+]
