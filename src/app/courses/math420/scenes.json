@@ -1,0 +1,128 @@
+[
+  {
+    "id": "linear",
+    "title": "A rule becomes a family",
+    "source": "QUIZ 2.pdf",
+    "page": 1,
+    "formula": "y′ = 2y + x² + 3",
+    "chapter": "First-order equations",
+    "steps": [
+      "Write y′−2y=x²+3 and use the integrating factor e^(−2x).",
+      "An antiderivative gives y=Ce^(2x)−x²/2−x/2−7/4.",
+      "For the new initial-value control y(0)=y₀, use C=y₀+7/4. The curves and slope field are new reconstructions."
+    ],
+    "review": "The source begins the integrating-factor calculation. The completed family and chosen initial values are newly checked; no missing handwritten answer is silently filled in."
+  },
+  {
+    "id": "implicit",
+    "title": "An implicit solution still has shape",
+    "source": "QUIZ 2.pdf",
+    "page": 1,
+    "formula": "y eˣ y′ = e⁻ʸ + e^(−6x−y)",
+    "chapter": "First-order equations",
+    "steps": [
+      "Separate to obtain y eʸ dy=(e⁻ˣ+e⁻⁷ˣ)dx.",
+      "Integrate: eʸ(y−1)+e⁻ˣ+e⁻⁷ˣ/7=C.",
+      "The original boxed expression still contains y on both sides. This replay keeps the implicit relation and traces its positive-y branch numerically."
+    ],
+    "review": "The graph uses bisection to draw y>0 on 0≤x≤1 for the new chosen initial condition. It does not claim a globally explicit formula or plot through the singular point y=0."
+  },
+  {
+    "id": "exact",
+    "title": "Find the curve that stays constant",
+    "source": "QUIZ 2.pdf",
+    "page": 2,
+    "formula": "(2x−1)dx + (5y+3)dy = 0",
+    "chapter": "First-order equations",
+    "steps": [
+      "Both cross-partial derivatives are zero, so the equation is exact.",
+      "A potential is F=x²−x+(5/2)y²+3y.",
+      "F=C becomes (x−1/2)²+(5/2)(y+3/5)²=C+23/20, an ellipse when C>−23/20."
+    ],
+    "review": "The recorded potential agrees. This reconstruction moves a point along its level curve; it does not treat the full ellipse as a single-valued y(x) at vertical tangencies."
+  },
+  {
+    "id": "interest",
+    "title": "The same rate, two clocks",
+    "source": "Scanned Documents (1).pdf",
+    "page": 1,
+    "formula": "S′ = 0.0575 S, S(0)=7000",
+    "chapter": "Applications",
+    "steps": [
+      "Separation yields S(t)=7000e^(0.0575t) for continuous compounding.",
+      "Quarterly compounding uses 7000(1+0.0575/4)^(4t).",
+      "At 9 years, compare approximately 11744.79 with 11701.60. The continuous doubling time is ln2/0.0575."
+    ],
+    "review": "Both calculations appear across pages 1–2. The recorded 12-year doubling time is a rounded approximation; the computed value is about 12.05 years. This is a course model, not financial advice."
+  },
+  {
+    "id": "population",
+    "title": "Two points reveal a growth rate",
+    "source": "Scanned Documents (1).pdf",
+    "page": 2,
+    "formula": "P′ = kP, P(3)=400, P(10)=5000",
+    "chapter": "Applications",
+    "steps": [
+      "Divide the two exponential observations: e^(7k)=5000/400=12.5.",
+      "Then k=ln(12.5)/7 and P₀=400e^(−3k).",
+      "The model is P(t)=400e^[k(t−3)]. At t=0 it gives approximately 135.51 bacteria, rounded to 136 in the source."
+    ],
+    "review": "The two supplied values are coursework inputs, not a claim of new data collection. The time unit is not specified on these handwritten pages."
+  },
+  {
+    "id": "drain",
+    "title": "Watch the height run out",
+    "source": "Scanned Documents (1).pdf",
+    "page": 3,
+    "formula": "h′=−5/(6h^(3/2)) or h′=−8/(5h^(3/2))",
+    "chapter": "Applications",
+    "steps": [
+      "For h′=−c h^(−3/2), integration gives h(t)^(5/2)=h₀^(5/2)−(5c/2)t.",
+      "Case A has h₀=20, c=5/6 and empties at 384√5 seconds.",
+      "Case B has h₀=12, c=8/5 and empties at 12^(5/2)/4 seconds. The equation is used only while h>0."
+    ],
+    "review": "Correction on page 5: setting h₀=12 requires C=12^(5/2), not C=12. Under the stated feet/seconds convention the second emptying time is about 124.71 seconds, not the recorded 3 minutes. The tank picture shows height only, not reconstructed vessel geometry."
+  },
+  {
+    "id": "log",
+    "title": "Keep the signs in the series",
+    "source": "Scanned Documents (2).pdf",
+    "page": 1,
+    "formula": "ln(1−x) = −Σ xⁿ/n",
+    "chapter": "Series solutions",
+    "steps": [
+      "Substitute −x into the familiar expansion of ln(1+x).",
+      "Every displayed term becomes negative: −x−x²/2−x³/3−… .",
+      "The real series converges for −1≤x<1; at x=−1 it gives ln2, while x=1 diverges. The interactive graph stays strictly inside the endpoints."
+    ],
+    "review": "Correction: the source writes negative terms but drops the minus sign in its final summation. The replay keeps −Σ xⁿ/n."
+  },
+  {
+    "id": "coefficients",
+    "title": "Let the coefficients decide",
+    "source": "Scanned Documents (2).pdf",
+    "page": 3,
+    "formula": "(1+x²)y″−6y=0",
+    "chapter": "Series solutions",
+    "steps": [
+      "Substitute y=Σaₙxⁿ and align coefficients of xⁿ.",
+      "The recurrence is aₙ₊₂=[6−n(n−1)]aₙ/[(n+2)(n+1)].",
+      "Choose (a₀,a₁)=(1,0) or (0,1). The even solution starts 1+3x²+x⁴−x⁶/5; the odd one terminates at x+x³."
+    ],
+    "review": "The boxed recurrence on the source page omits the x²y″ contribution and uses the wrong index. Its first listed even coefficients nevertheless agree. The corrected recurrence and new comparison curve are checked independently."
+  },
+  {
+    "id": "laplace",
+    "title": "A shift in viewpoint",
+    "source": "sec7.3-1.pdf",
+    "page": 1,
+    "formula": "ℒ{t³e^(at)} = 6/(s−a)⁴, s>a",
+    "chapter": "Transform reference",
+    "steps": [
+      "Start with ℒ{t³}=3!/s⁴=6/s⁴.",
+      "The first translation theorem replaces s by s−a for the factor e^(at).",
+      "Compare time-domain growth with the shifted transform on its real convergence domain s>a."
+    ],
+    "review": "This final exhibit is a new example of the supplied transform-reference theorem, not an additional student submission. The notes are offered as optimized reference copies with their original hashes recorded."
+  }
+]

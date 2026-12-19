@@ -1,0 +1,361 @@
+[
+  {
+    "path": "Final Study Guide_ ARC Fa23 MATH 420 LEC 10496 Chong.pdf",
+    "bytes": 118155,
+    "sha256": "2e0973de603b6e4218d56ed22d00db8ccb6d23ca56dfd83fd0c748754b991689",
+    "pages": 1,
+    "role": "Course study reference",
+    "summary": "One-page final study guide identifies ARC Fall 2023 MATH 420, Chong. Lists first-order, higher-order, series and transform review. Some equations are image-based; kept inventory-only."
+  },
+  {
+    "path": "Laplace Transforms.pdf",
+    "bytes": 1003669,
+    "sha256": "fe56cbb1519c107eeabf54e7e643d0820d421863569cb96a09d3dffffa8854c4",
+    "pages": 5,
+    "role": "Publisher table reference",
+    "summary": "Five-page Cengage Laplace-transform table printed for the course, not a submitted calculation. Inventoried without republishing the appendix."
+  },
+  {
+    "path": "Midterm-practice (1).pdf",
+    "bytes": 81167,
+    "sha256": "67bd556042d82add258b2834b624522a2d8fe5d91ed816823cf257df5c915532",
+    "pages": 1,
+    "role": "Practice prompt",
+    "summary": "Unfilled midterm practice: classifying first-order equations, applications and higher-order solution techniques.",
+    "asset": "midterm-practice.pdf"
+  },
+  {
+    "path": "Midterm-practice.pdf",
+    "bytes": 81167,
+    "sha256": "67bd556042d82add258b2834b624522a2d8fe5d91ed816823cf257df5c915532",
+    "pages": 1,
+    "duplicateOf": "Midterm-practice (1).pdf",
+    "role": "Practice prompt",
+    "summary": "Unfilled midterm practice: classifying first-order equations, applications and higher-order solution techniques."
+  },
+  {
+    "path": "Midterm_sol.pdf",
+    "bytes": 112790,
+    "sha256": "43769435bbf9cca3e9c408c306a41f5df78d0ec7e787b10ad1aab7a979794c5b",
+    "pages": 5,
+    "role": "Provided solution reference",
+    "summary": "Supplied Midterm solution reference; distinguished from the three handwritten quiz sets.",
+    "asset": "key-5.pdf"
+  },
+  {
+    "path": "QUIZ 2 (1).pdf",
+    "bytes": 1072172,
+    "sha256": "e148858265d59c6affaf2483233408bb87c27dba01fae0e1b2af96321689401c",
+    "pages": 4,
+    "role": "Handwritten quiz work",
+    "quiz": "Quiz 2",
+    "summary": "Exact byte copy of QUIZ 2.pdf; shares the same public source and is not an extra assignment.",
+    "duplicateOf": "QUIZ 2.pdf"
+  },
+  {
+    "path": "QUIZ 2.pdf",
+    "bytes": 1072172,
+    "sha256": "e148858265d59c6affaf2483233408bb87c27dba01fae0e1b2af96321689401c",
+    "pages": 4,
+    "role": "Handwritten quiz work",
+    "quiz": "Quiz 2",
+    "summary": "First-order methods: separable, linear, exact and homogeneous-substitution calculations. Some work is implicit or unfinished.",
+    "asset": "work-2.pdf",
+    "previews": [
+      "work-2-p1.jpg",
+      "work-2-p2.jpg",
+      "work-2-p3.jpg",
+      "work-2-p4.jpg"
+    ]
+  },
+  {
+    "path": "Quiz1_sol.pdf",
+    "bytes": 70355,
+    "sha256": "9fe25309a3e8718a8475bf0a50fcac2105f4f2440c43658f68de9689c1a2cdcc",
+    "pages": 2,
+    "role": "Provided solution reference",
+    "summary": "Supplied Quiz1 solution reference; distinguished from the three handwritten quiz sets.",
+    "asset": "key-8.pdf"
+  },
+  {
+    "path": "Quiz4_sol.pdf",
+    "bytes": 437660,
+    "sha256": "3f1a5efac75f8d4f2f04f14f7d0003dc102483d856559c6641d3e1b219f640ec",
+    "pages": 2,
+    "role": "Provided solution reference",
+    "summary": "Supplied Quiz4 solution reference; distinguished from the three handwritten quiz sets.",
+    "asset": "key-9.pdf"
+  },
+  {
+    "path": "Quiz5_sol.pdf",
+    "bytes": 1000993,
+    "sha256": "066aef0dbc1a63612980845fc46658cee2e57b80f453fa490716fd55203c17ae",
+    "pages": 4,
+    "role": "Provided solution reference",
+    "summary": "Supplied Quiz5 solution reference; distinguished from the three handwritten quiz sets.",
+    "asset": "key-10.pdf"
+  },
+  {
+    "path": "quiz6_sol.pdf",
+    "bytes": 52883,
+    "sha256": "6a18d891d91935b3ac05c950ff4d6fbf748ff54181e18cdde51b887898b97c57",
+    "pages": 2,
+    "role": "Provided solution reference",
+    "summary": "Supplied quiz6 solution reference; distinguished from the three handwritten quiz sets.",
+    "asset": "key-11.pdf"
+  },
+  {
+    "path": "Scanned Documents (1).pdf",
+    "bytes": 1420275,
+    "sha256": "e4a5ffce4a81542e1b38e36b266aa6f2801442ecb20c9492de75a02297019570",
+    "pages": 5,
+    "role": "Handwritten quiz work",
+    "quiz": "Quiz 3",
+    "summary": "Continuous and quarterly compounding, bacterial growth calibration and two draining-height differential equations.",
+    "asset": "work-3.pdf",
+    "previews": [
+      "work-3-p1.jpg",
+      "work-3-p2.jpg",
+      "work-3-p3.jpg",
+      "work-3-p4.jpg",
+      "work-3-p5.jpg"
+    ]
+  },
+  {
+    "path": "Scanned Documents (2).pdf",
+    "bytes": 990677,
+    "sha256": "8d907760202380ae3eb8bf5fb1a9da0704f67d6c744f86da2b20eeb4732298e0",
+    "pages": 3,
+    "role": "Handwritten quiz work",
+    "quiz": "Quiz 5",
+    "summary": "Logarithmic power series, a regular-singular-point/Frobenius attempt, ordinary-point coefficients and index shifting.",
+    "asset": "work-4.pdf",
+    "previews": [
+      "work-4-p1.jpg",
+      "work-4-p2.jpg",
+      "work-4-p3.jpg"
+    ]
+  },
+  {
+    "path": "sec1.1.pptx",
+    "bytes": 1586981,
+    "sha256": "d5a7e31c2b1b2645ff636c4ed929804b083f914f18570771d3f0380186bd6501",
+    "slides": 43,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 1.1: 1.1Definitions and Terminology. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec1.2.pptx",
+    "bytes": 710966,
+    "sha256": "7a12f8900460bb67b5b48eccef4fd2cc43b306c78e86c2828598cb2b4e6dd200",
+    "slides": 25,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 1.2: 1.2Initial-Value Problems. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec1.3.pptx",
+    "bytes": 1604587,
+    "sha256": "99767b4c43d65904d246d8a9daf408e104e927fe65967c98ec0d1c43fb6cf10c",
+    "slides": 28,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 1.3: 1.3Differential Equations as Mathematical Models. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec2.1.pptx",
+    "bytes": 1796006,
+    "sha256": "10bbdd3a390dbd01c909e7f0ababee316b244c91dbaab2ed3e98832d968a7e97",
+    "slides": 48,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 2.1: 2.1Solution Curves Without a Solution. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec2.2.pptx",
+    "bytes": 1123532,
+    "sha256": "6a10993b08b9292cc3b66f564b23f542d6c5e568884cf6515d5d2d754d4b3fa1",
+    "slides": 21,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 2.2: 2.2Separable Equations. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec2.3.pptx",
+    "bytes": 2104282,
+    "sha256": "a958386988eb0d9cbaf39ef1028458eb9fba51c7ded223f4b288c2daee01aa64",
+    "slides": 39,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 2.3: 2.3Linear Equations. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec2.4.pptx",
+    "bytes": 943299,
+    "sha256": "4e48bc2fd364b4ddc731c3accf12f04910fc04619ebcdac96c5a23d9bb381e75",
+    "slides": 30,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 2.4: 2.4Exact Equations. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec2.5.pptx",
+    "bytes": 816697,
+    "sha256": "e0e20bcf826043cdb783cb77954e4ec3d6d219465598ef5c2f8d5f7933056cf1",
+    "slides": 20,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 2.5: 2.5Solutions by Substitutions. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec3.1.pptx",
+    "bytes": 2136119,
+    "sha256": "eb98b0ad8a6be9ec9cf07ed58f6e94a55fefcf002f232099e1fa6e1bcb0d1ba8",
+    "slides": 42,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 3.1: 3.1Linear Models. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec3.2.pptx",
+    "bytes": 794048,
+    "sha256": "f538506d3d798fe20059f1647af334e1ad83c13a8eb0238a13b1758bef5f7fc3",
+    "slides": 36,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 3.2: 3.2Nonlinear Models. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec4.1.pptx",
+    "bytes": 1440646,
+    "sha256": "1664b4b50c6929af49d7a0e6158923eb298f4074c92c752cc464da760ba1a6eb",
+    "slides": 44,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 4.1: 4.1Preliminary Theory—Linear Equations. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec4.2.pptx",
+    "bytes": 666119,
+    "sha256": "33234a24c8a927ecfd93799b590ffc6b4ad0563b04643b4c21169ee33820c183",
+    "slides": 14,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 4.2: 4.2Reduction of Order. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec4.3.pptx",
+    "bytes": 1040448,
+    "sha256": "6e51ab8c287b6c4f03bbbab394aa4e92d101751b729a7bee2903e7a57225b43f",
+    "slides": 27,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 4.3: 4.3Homogeneous Linear Equations with Constant Coefficients. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec4.4.pptx",
+    "bytes": 1437892,
+    "sha256": "71253c2733faec2d28788907925f70651b36135bf3aac3a53124f7ce22a8c7db",
+    "slides": 30,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 4.4: 4.4Undetermined Coefficients—Superposition Approach. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec4.6.pptx",
+    "bytes": 1787502,
+    "sha256": "9a38f56bf07820534bf966f3fcb02dbffe483a5d5bc167ccd7574528d4283df9",
+    "slides": 29,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 4.6: 4.6Variation of Parameters. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec4.7.pptx",
+    "bytes": 1284203,
+    "sha256": "324d9717cc76900e848fcf69e7897743077fa387797d9db7796eb3571b9837ee",
+    "slides": 36,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 4.7: 4.7Cauchy-Euler Equations. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec5.1.pptx",
+    "bytes": 3553285,
+    "sha256": "bcdf909b1a54d9ba28a198cfad6247f386f9cd6d99e601d39ed647233e524bae",
+    "slides": 102,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 5.1: 5.1Linear Models: Initial-Value Problems. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec6.1.pptx",
+    "bytes": 1480455,
+    "sha256": "2f26af58032b531e21cb91dd7b347f680c1d474336024c754e685364dcdbecb1",
+    "slides": 32,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 6.1: 6.1Review of Power Series. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec6.2.pptx",
+    "bytes": 1449326,
+    "sha256": "9c9ee6805f5acd85ac84473fe20787bc3f8ca5381833ae02f82be0b51d900405",
+    "slides": 33,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 6.2: 6.2Solutions About Ordinary Points. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec6.3.pptx",
+    "bytes": 1760852,
+    "sha256": "ff76a10cdac79ad9b32924997f3495d4f053e35996fbbb6ed576e93526244f5d",
+    "slides": 41,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 6.3: 6.3Solutions About Singular Points. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec7.1.pptx",
+    "bytes": 1458956,
+    "sha256": "fc391c21820a93f3dd146c754ab6b7c7240ff318256f04bdb96d70d4948d0e50",
+    "slides": 20,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 7.1: 7.1Definition of the Laplace Transform. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec7.2.pptx",
+    "bytes": 1818900,
+    "sha256": "dcbdf0f4e4bbd2071413875d5ab0484fea41f9b9673bdbbd5b5b49b3bae45dea",
+    "slides": 24,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 7.2: 7.2Inverse Transforms and Transforms of Derivatives. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec7.3-1.pdf",
+    "bytes": 220757943,
+    "sha256": "26fb7543795bdd003712388508236ae6d61bb4bcb544c867c59581ce3dc1da80",
+    "pages": 1,
+    "role": "Supplied transform notes",
+    "summary": "Single tall handwritten/annotated reference page on Laplace operational properties. Authorship is not independently established. Public copy is a legible compressed rendering, not the original huge PDF.",
+    "asset": "sec7.3-1.pdf",
+    "optimized": true,
+    "publicSha256": "82ed33abc2bd24533639cbd7f4b2c7d0dadea85e0dfed624c90cd4b07d625814",
+    "publicBytes": 666544,
+    "previews": [
+      "sec7.3-1.jpg"
+    ]
+  },
+  {
+    "path": "sec7.3-2.pdf",
+    "bytes": 96882323,
+    "sha256": "88186a6db7d60dfd5788f6abb73b6eeaf5dabd7f21d22efc333c646b9b6ca75c",
+    "pages": 1,
+    "role": "Supplied transform notes",
+    "summary": "Single tall handwritten/annotated reference page on Laplace operational properties. Authorship is not independently established. Public copy is a legible compressed rendering, not the original huge PDF.",
+    "asset": "sec7.3-2.pdf",
+    "optimized": true,
+    "publicSha256": "3ae8219c51f89217032a4ae8452de942e5fd1423fe695d64b5e2b3c488e9d071",
+    "publicBytes": 787119,
+    "previews": [
+      "sec7.3-2.jpg"
+    ]
+  },
+  {
+    "path": "sec7.3.pptx",
+    "bytes": 2057021,
+    "sha256": "56e832db3883e24247d88d9be09f260978f68b7931d8dc146e9aaf7d5aad794d",
+    "slides": 38,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 7.3: 7.3Operational Properties Ⅰ. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  },
+  {
+    "path": "sec7.4.pptx",
+    "bytes": 2225499,
+    "sha256": "f4beaaef85d79d31ca5b485d9b05fa33e1f0a7a9e892fc7e44552beaae92bc67",
+    "slides": 37,
+    "role": "Publisher lecture reference",
+    "summary": "Lecture section 7.4: 7.4Operational Properties Ⅱ. Cengage reference slides; not submitted student work. Inventoried without republishing the deck."
+  }
+]
