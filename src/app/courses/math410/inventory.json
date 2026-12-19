@@ -1,0 +1,284 @@
+[
+  {
+    "path": "Current Life Experience Survey[1628].pdf",
+    "bytes": 383885,
+    "sha256": "969963490a7ce0496eec5556da61cdba8ec6f86a94297af266e923916af5a797",
+    "pages": 1,
+    "role": "Personal survey",
+    "summary": "Personal life-experience form; retained in the original upload and excluded from public assets."
+  },
+  {
+    "path": "enhanced_linear_algebra_study_hmwk_guide.pdf",
+    "bytes": 643241,
+    "sha256": "314852dd95379d49637aeb325d04c667cf11c347146bdef41e6c7dd77fb3519d",
+    "pages": 167,
+    "role": "Instructor reading reference",
+    "summary": "167-page Linear Algebra Homework and Study Guide by Phil A. Smith, dated September 1, 2019; organized by learning outcomes, not the student’s submitted solutions."
+  },
+  {
+    "path": "homework_proof_basics.pdf",
+    "bytes": 173258,
+    "sha256": "aa942cb717960f9a70762a6fd1456dcf543d94bc1c6ade6282ae3730da153748",
+    "pages": 4,
+    "role": "Instructor reference",
+    "summary": "Four-page proof-writing homework with matrix properties, definitions and justification exercises; instructor reference.",
+    "asset": "reference-3.pdf"
+  },
+  {
+    "path": "LA_Quiz 09.pdf",
+    "bytes": 125148,
+    "sha256": "4aea9e82bbf9a319e39afe87568bf47ca02e4ff53d4dbbafe25dbac8ef3dc406",
+    "pages": 5,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 09 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-4.pdf"
+  },
+  {
+    "path": "LA_Quiz_00.pdf",
+    "bytes": 59197,
+    "sha256": "5c4cc475edcbcc695d981c3c04f37d798ec885714377aa4efead042cc03f1a87",
+    "pages": 1,
+    "role": "Course orientation",
+    "summary": "One-page introductory quiz prompt, not a completed mathematical assignment."
+  },
+  {
+    "path": "LA_Quiz_01.pdf",
+    "bytes": 68601,
+    "sha256": "86838513b318d9af78b5eb0c1673573e9904aefa1602354219c96effdd8ed974",
+    "pages": 2,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 01 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-6.pdf"
+  },
+  {
+    "path": "LA_Quiz_02.pdf",
+    "bytes": 82605,
+    "sha256": "d9285d3b0f0d03cda434e43a272e30ed3a6d0879de0a85af4ace1ed14d1de294",
+    "pages": 3,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 02 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-7.pdf"
+  },
+  {
+    "path": "LA_Quiz_04.pdf",
+    "bytes": 121574,
+    "sha256": "cec93c8452dafb4ddf24bd38e793ef3295586c8dc051009baad13062ba00ff42",
+    "pages": 6,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 04 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-8.pdf"
+  },
+  {
+    "path": "LA_Quiz_05.pdf",
+    "bytes": 133990,
+    "sha256": "44aec0c2d3b4882ee27632b0ece22475368c6e80acb3a9bed10cdf55da97226c",
+    "pages": 6,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 05 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-9.pdf"
+  },
+  {
+    "path": "LA_Quiz_06.pdf",
+    "bytes": 161276,
+    "sha256": "0aa7b3889e822481933a0b5e02293ef321abeef4807eb18c5f811dceb316a0c2",
+    "pages": 6,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 06 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-10.pdf"
+  },
+  {
+    "path": "LA_Quiz_07.pdf",
+    "bytes": 130959,
+    "sha256": "23fcbd8eee34fdc26637d18067c18454c95cd60cc0b41a06dd9381bb7ebaf96e",
+    "pages": 6,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 07 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-11.pdf"
+  },
+  {
+    "path": "LA_Quiz_08.pdf",
+    "bytes": 129772,
+    "sha256": "75d84e52726e949aaf370c396792309381d7a437c167e6bdc25d49a48f5cd8c2",
+    "pages": 6,
+    "role": "Instructor prompt",
+    "summary": "Unfilled Quiz 08 prompt. Match to the annotated scan without counting it as additional completed work.",
+    "asset": "reference-12.pdf"
+  },
+  {
+    "path": "LA_technology_skills.pdf",
+    "bytes": 165426,
+    "sha256": "dbc8c54dfa3895777cce769fca951d30a9fd8ef1f3189739350093af4db3abaf",
+    "pages": 6,
+    "role": "Instructor reference",
+    "summary": "Six-page technology-skills handout covering matrix entry and calculator/computer operations; not proof that a particular tool was used.",
+    "asset": "reference-13.pdf"
+  },
+  {
+    "path": "math_410_lecture_guide_spring_2022.pdf",
+    "bytes": 43810,
+    "sha256": "8cf62a95f0a205948a8f85818a046c06b69d1a3cb6bdb87ca649700d311b39d8",
+    "pages": 2,
+    "role": "Course administration",
+    "summary": "Two-page lecture/course organization guide for Spring 2022; course context, not submitted work."
+  },
+  {
+    "path": "math_410_syllabus_spring_2022.pdf",
+    "bytes": 100423,
+    "sha256": "3973be91ea530ccfc5e9a5d87f082949e8d5115306bf261ebc0e2ed22a7bcb89",
+    "pages": 7,
+    "role": "Course administration",
+    "summary": "Spring 2022 course syllabus: Introduction to Linear Algebra, instructor Phil A. Smith; includes broader course outcomes beyond these early quizzes."
+  },
+  {
+    "path": "Quiz 05.pdf",
+    "bytes": 1659688,
+    "sha256": "35ca7e4c3624c7f17b45da76558c5fcac8647c823ace957b8bab9ceba093c79c",
+    "pages": 6,
+    "role": "Annotated quiz",
+    "summary": "RREF, homogeneous systems, matrix formulas, inverses and a symmetry proof. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 5,
+    "asset": "quiz-5.pdf",
+    "previews": [
+      "quiz-5-p1.jpg",
+      "quiz-5-p2.jpg",
+      "quiz-5-p3.jpg",
+      "quiz-5-p4.jpg",
+      "quiz-5-p5.jpg",
+      "quiz-5-p6.jpg"
+    ]
+  },
+  {
+    "path": "quiz 08.pdf",
+    "bytes": 2155123,
+    "sha256": "4fd7b285a40a9d40977b033c61a4de3663aa3b7589a6c6c22fb12004e148a9e9",
+    "pages": 6,
+    "role": "Annotated quiz",
+    "summary": "Elementary matrices, determinants, Cramer’s rule and nilpotent-matrix proof. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 8,
+    "asset": "quiz-8.pdf",
+    "previews": [
+      "quiz-8-p1.jpg",
+      "quiz-8-p2.jpg",
+      "quiz-8-p3.jpg",
+      "quiz-8-p4.jpg",
+      "quiz-8-p5.jpg",
+      "quiz-8-p6.jpg"
+    ]
+  },
+  {
+    "path": "quiz 09.pdf",
+    "bytes": 1464572,
+    "sha256": "e66aa45c901fc709305939dd83212b8ecec32ed105f73d4f6140cd9770819d85",
+    "pages": 5,
+    "role": "Annotated quiz",
+    "summary": "Cramer’s rule, determinant properties, vector operations, projection and elementary matrices. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 9,
+    "asset": "quiz-9.pdf",
+    "previews": [
+      "quiz-9-p1.jpg",
+      "quiz-9-p2.jpg",
+      "quiz-9-p3.jpg",
+      "quiz-9-p4.jpg",
+      "quiz-9-p5.jpg"
+    ]
+  },
+  {
+    "path": "quiz 1.pdf",
+    "bytes": 643922,
+    "sha256": "c2c2eb43c741417e5a03dab4c006ce8f554b650829976e01c6a23a69ff3c420a",
+    "pages": 2,
+    "role": "Annotated quiz",
+    "summary": "Parametric solution sets, consistency and free variables. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 1,
+    "asset": "quiz-1.pdf",
+    "previews": [
+      "quiz-1-p1.jpg",
+      "quiz-1-p2.jpg"
+    ]
+  },
+  {
+    "path": "quiz 2.pdf",
+    "bytes": 975273,
+    "sha256": "65b2d2a35df7ea991b7a80c95d0063fff43d271aff79c4e0bc0a303724aca4b0",
+    "pages": 3,
+    "role": "Annotated quiz",
+    "summary": "Linear equations, consistency, RREF recognition and next row operations. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 2,
+    "asset": "quiz-2.pdf",
+    "previews": [
+      "quiz-2-p1.jpg",
+      "quiz-2-p2.jpg",
+      "quiz-2-p3.jpg"
+    ]
+  },
+  {
+    "path": "quiz 3.pdf",
+    "bytes": 976742,
+    "sha256": "24d2baa7f11ee5276a0829c8178d49628f2a5b9d485b104e91aa1b2ea55ce75e",
+    "pages": 4,
+    "role": "Annotated quiz",
+    "summary": "Linear equations, consistency, RREF and the next three row operations. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 3,
+    "asset": "quiz-3.pdf",
+    "previews": [
+      "quiz-3-p1.jpg",
+      "quiz-3-p2.jpg",
+      "quiz-3-p3.jpg",
+      "quiz-3-p4.jpg"
+    ]
+  },
+  {
+    "path": "Quiz 4.pdf",
+    "bytes": 1777768,
+    "sha256": "2ba3336679a072d15f4bd6ff559f7bb44f5e5f3de8548953b8eada07ad317109",
+    "pages": 6,
+    "role": "Annotated quiz",
+    "summary": "Homogeneous systems, matrix operations, trace and formula-defined matrices. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 4,
+    "asset": "quiz-4.pdf",
+    "previews": [
+      "quiz-4-p1.jpg",
+      "quiz-4-p2.jpg",
+      "quiz-4-p3.jpg",
+      "quiz-4-p4.jpg",
+      "quiz-4-p5.jpg",
+      "quiz-4-p6.jpg"
+    ]
+  },
+  {
+    "path": "quiz 6.pdf",
+    "bytes": 1954232,
+    "sha256": "a7ced9b786465850432ca15f151601a30e06ea4488e30d3f946719521f6b3bb0",
+    "pages": 6,
+    "role": "Annotated quiz",
+    "summary": "Formula-defined and elementary matrices, operations, homogeneous systems and proof practice. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 6,
+    "asset": "quiz-6.pdf",
+    "previews": [
+      "quiz-6-p1.jpg",
+      "quiz-6-p2.jpg",
+      "quiz-6-p3.jpg",
+      "quiz-6-p4.jpg",
+      "quiz-6-p5.jpg",
+      "quiz-6-p6.jpg"
+    ]
+  },
+  {
+    "path": "quiz 7.pdf",
+    "bytes": 1610134,
+    "sha256": "7269a13849c878fb6e4bd4a27c82f63761da2a04b33a83a7c244488b1109edf2",
+    "pages": 6,
+    "role": "Annotated quiz",
+    "summary": "Matrix operations, elementary matrices, determinant properties and proof practice. Contains handwritten responses with some incomplete areas; no grade inferred.",
+    "quiz": 7,
+    "asset": "quiz-7.pdf",
+    "previews": [
+      "quiz-7-p1.jpg",
+      "quiz-7-p2.jpg",
+      "quiz-7-p3.jpg",
+      "quiz-7-p4.jpg",
+      "quiz-7-p5.jpg",
+      "quiz-7-p6.jpg"
+    ]
+  }
+]
