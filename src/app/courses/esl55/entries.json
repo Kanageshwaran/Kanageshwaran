@@ -1,0 +1,480 @@
+[
+  {
+    "id": "home",
+    "title": "My Home Country",
+    "category": "Essays",
+    "status": "Typed essay",
+    "dek": "India, described through language, food and mathematics.",
+    "guide": "A five-paragraph essay develops three aspects of home: population and languages, food and spices, and the history of zero.",
+    "editorNote": "The original contains numerical and historical claims that have not been independently verified. The statement identifying Aryabhatiya as a mathematician confuses a work with a person; this remains in the original and is not presented as a verified account.",
+    "versions": [
+      {
+        "label": "Essay",
+        "source": "my home country.docx",
+        "asset": "home-1.docx",
+        "images": [],
+        "paragraphs": [
+          "India is my home country. Thinking and writing about home country is always gives beautiful memories. While we discovering interesting things about home country, it gives a very excited moment. There are a lot of interesting things in my home country such us people culture, food diets, histories in mathematics, etc. Culture and language are vary every country but in my home country its more than one. The three interesting thinks about my country are population and languages, varieties of food with hundreds of spices, and history of zero.",
+          "First of all, the population of India is over 1.3 billion people. This is 17.5% of all the population on the Earth. This makes India as the second largest population in the world. Because of larger population in the world, people culture and languages are vary for every states in India and there are unique from each other. India has 121 spoken languages with 720 different types of dialects. Even though larger number of different types of languages and dialects, India has only 22 official languages. These are the interesting things about India in population and languages.",
+          "Second, India has a thousands of varieties of food with hundreds of spice varieties. From the research of taste of India team, there are 33 type of spices are using for everyday in every Indian kitchen. In the ancient days, India was called by the name of “Land of spices”. There are very big trades for spices from India to all over the world since thousands of years ago till now. From varieties of spices, India has unique and different types of foods. These make India unique among the world. These are the interesting thing about India in varieties of foods in different diets.",
+          "Finally, India has a great history in mathematics such us the concept of zero as a digit in the decimal place value notation was developed in India. The origin of the modern decimal-based place value notation can be traced to “Aryabhatiya”. Aryabhatiya was an Indian mathematician who lived in 5th century and the founder of zero. Can you imagine how hard to understand mathematics without number zero? It was big trouble using base-value decimal notation before zero was found. Zero solve these problem simply.these are the interesting things about India  in the history of mathematics.",
+          "In conclusion, over 1.3 billion people living in India and India’s larger population made large economy. Languages of India has different dialects and they vary every states in India. The name “Land of spices” shows India’s food diets and courage of having varieties of spices among the world. In the history of Mathematics India holds unique place. These all are the interesting things about India in populations and language, food diets and in history."
+        ],
+        "pages": 0,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "language",
+    "title": "Voice, Power and Language",
+    "category": "Essays",
+    "status": "Prewrite / draft / final",
+    "dek": "Following one comparison from a mind map to an essay.",
+    "guide": "Essay 3 compares language use by women and men through power, conversational purpose and communication styles. The prewrite includes a Venn diagram.",
+    "editorNote": "Read these as historical course claims, not universal rules about gender. The prewrite asks for a Venn diagram; the supplied DOCX is an assignment prompt rather than a completed draft. The final is identified by its filename and handwritten heading; no grade is inferred.",
+    "versions": [
+      {
+        "label": "Prewrite",
+        "source": "Essay3Prewrite.pdf",
+        "asset": "language-1.pdf",
+        "images": [
+          "language-1-1.jpg",
+          "language-1-2.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 2,
+        "redacted": false
+      },
+      {
+        "label": "Draft",
+        "source": "Essay3draft1.pdf",
+        "asset": "language-2.pdf",
+        "images": [
+          "language-2-1.jpg",
+          "language-2-2.jpg",
+          "language-2-3.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 3,
+        "redacted": false
+      },
+      {
+        "label": "Final",
+        "source": "ESL final essay 3[146].pdf",
+        "asset": "language-3.pdf",
+        "images": [
+          "language-3-1.jpg",
+          "language-3-2.jpg",
+          "language-3-3.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 3,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 2
+  },
+  {
+    "id": "argument",
+    "title": "Taking a Position",
+    "category": "Essays",
+    "status": "Prewrite / draft / final",
+    "dek": "An argument about punishment, with the planning pages still beside it.",
+    "guide": "Essay 4 takes a pro-capital-punishment position, gives three reasons and includes a hand-drawn poll chart. A separate journal exercise discusses objections.",
+    "editorNote": "The essay, source-based case example and poll are historical coursework. No claim is made that its deterrence or other factual assertions are verified, or that this is the author’s current position. The poll sketch is retained as source evidence, not recreated as a current statistical chart. The opposing journal response is not labeled as a later change of mind.",
+    "versions": [
+      {
+        "label": "Prewrite",
+        "source": "essay 4 prewrite[157].pdf",
+        "asset": "argument-1.pdf",
+        "images": [
+          "argument-1-1.jpg",
+          "argument-1-2.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 2,
+        "redacted": false
+      },
+      {
+        "label": "Draft",
+        "source": "Essay 4 draft [158].pdf",
+        "asset": "argument-2.pdf",
+        "images": [
+          "argument-2-1.jpg",
+          "argument-2-2.jpg",
+          "argument-2-3.jpg",
+          "argument-2-4.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 4,
+        "redacted": false
+      },
+      {
+        "label": "Final",
+        "source": "Essay final 4[169].pdf",
+        "asset": "argument-3.pdf",
+        "images": [
+          "argument-3-1.jpg",
+          "argument-3-2.jpg",
+          "argument-3-3.jpg",
+          "argument-3-4.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 4,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 2
+  },
+  {
+    "id": "letters",
+    "title": "How Letters Travel",
+    "category": "Journals",
+    "status": "Journal 3.1",
+    "dek": "Comparing a familiar letter-writing tradition with English conventions.",
+    "guide": "A short reflection compares cover-letter practice in the home country with layout conventions learned in English.",
+    "editorNote": "This is a classroom reflection about conventions, not a current career guide. The journal mentions changes in everyday communication through messaging and email.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "Journal 3.1[147].pdf",
+        "asset": "letters-1.pdf",
+        "images": [
+          "letters-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "cover-letter",
+    "title": "Imagining a Career Letter",
+    "category": "Journals",
+    "status": "Journal 3.2",
+    "dek": "Trying on the language of a future application.",
+    "guide": "A two-page practice application letter imagines a cybersecurity career. It is a classroom scenario, not evidence of a degree, employment history or an actual application.",
+    "editorNote": "The letter contains imagined graduate qualifications and a workplace scenario. Do not read them as CV facts. Address, email and telephone blocks are removed from the public copy; the body and closing remain. The unmodified original stays in the course upload.",
+    "versions": [
+      {
+        "label": "Practice letter",
+        "source": "Journal 3.2[151].pdf",
+        "asset": "cover-letter-1.pdf",
+        "images": [
+          "cover-letter-1-1.jpg",
+          "cover-letter-1-2.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 2,
+        "redacted": true
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "dream-job",
+    "title": "The Job I Imagined",
+    "category": "Journals",
+    "status": "Journal 3.3",
+    "dek": "A childhood interest in policing meets curiosity about computers.",
+    "guide": "The writer explains why a cybersecurity role appealed to him and connects it with protecting personal information.",
+    "editorNote": "This is a personal career-aspiration exercise from the supplied course archive. It does not establish professional credentials or work experience.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "Journal 3.3[149].pdf",
+        "asset": "dream-job-1.pdf",
+        "images": [
+          "dream-job-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "antarctica",
+    "title": "A Place Under Pressure",
+    "category": "Journals",
+    "status": "Journal 3.4",
+    "dek": "Thinking about tourism and conservation in Antarctica.",
+    "guide": "A journal considers ecotourism, wildlife disturbance, oil spills and the protection of a fragile environment.",
+    "editorNote": "This is course writing about environmental impacts. Its claims are retained as written rather than independently checked environmental research.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "Journal 3.4[153].pdf",
+        "asset": "antarctica-1.pdf",
+        "images": [
+          "antarctica-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "himalayas",
+    "title": "A Mountain Journey, Imagined",
+    "category": "Journals",
+    "status": "Journal 3.5",
+    "dek": "Writing about a place I would like to visit.",
+    "guide": "A travel-interest journal describes the Himalayas, mountains, natural beauty and the wish to explore.",
+    "editorNote": "The geographic and numerical details remain as written and are not independently verified. The piece expresses a desired trip, not a completed expedition.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "Journal 3.5[154].pdf",
+        "asset": "himalayas-1.pdf",
+        "images": [
+          "himalayas-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "laws",
+    "title": "Learning About Rules",
+    "category": "Journals",
+    "status": "Journal 4.1",
+    "dek": "A reading response becomes a personal account of adjustment.",
+    "guide": "The writer reflects on traffic rules, laws and an experience of receiving police assistance.",
+    "editorNote": "This is the writer’s account and reading response. Broad comparisons of countries should be understood as impressions in this coursework, not verified national descriptions.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "Journal 4.1[156].pdf",
+        "asset": "laws-1.pdf",
+        "images": [
+          "laws-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "objections",
+    "title": "Considering the Other Side",
+    "category": "Journals",
+    "status": "Journal 4.2",
+    "dek": "A separate page explores objections to capital punishment.",
+    "guide": "A response/practice page discusses wrongful convictions, deterrence, cost and the possibility of change.",
+    "editorNote": "The underlying reading and prompt are not supplied. This page’s relationship to Essay 4 does not prove a chronological shift in personal beliefs. Claims about jurisdictions, costs and crime rates have not been verified.",
+    "versions": [
+      {
+        "label": "Response / practice",
+        "source": "journal 4.2[164].pdf",
+        "asset": "objections-1.pdf",
+        "images": [
+          "objections-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "climate",
+    "title": "Whose Responsibility?",
+    "category": "Journals",
+    "status": "Journal 4.3",
+    "dek": "Writing about climate change and unequal consequences.",
+    "guide": "A two-page journal links changing weather, agriculture and the responsibilities of wealthier countries.",
+    "editorNote": "The journal refers to Pew Research Center, but the full underlying source is not supplied. This remains a reading-related exercise rather than new scientific research.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "journal 4.3[166].pdf",
+        "asset": "climate-1.pdf",
+        "images": [
+          "climate-1-1.jpg",
+          "climate-1-2.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 2,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "french",
+    "title": "Another Language to Learn",
+    "category": "Journals",
+    "status": "Journal 4.4",
+    "dek": "A short reflection on wanting to learn French.",
+    "guide": "The writer considers sound, literature, language history and personal interest.",
+    "editorNote": "Personal impressions and broad historical claims are retained in the original. The piece describes a learning interest, not proficiency in French.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "journal 4.4[167].pdf",
+        "asset": "french-1.pdf",
+        "images": [
+          "french-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "after-lockdown",
+    "title": "When Travel Could Begin Again",
+    "category": "Journals",
+    "status": "Journal 4.5",
+    "dek": "Plans for family, familiar places and the road home.",
+    "guide": "A lockdown-era journal imagines visiting family and traveling in Tamil Nadu and Kerala after COVID-19 restrictions.",
+    "editorNote": "These are plans and hopes recorded in the course writing, not claims that the journeys occurred. No current travel or public-health advice is inferred.",
+    "versions": [
+      {
+        "label": "Journal",
+        "source": "journal 4.5[170].pdf",
+        "asset": "after-lockdown-1.pdf",
+        "images": [
+          "after-lockdown-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "california",
+    "title": "A First Portrait of California",
+    "category": "Freewrites",
+    "status": "Timed freewrite",
+    "dek": "Explaining a place to someone new.",
+    "guide": "A freewrite responds to a prompt to describe California in twenty minutes: weather, food, landscape, community and trade.",
+    "editorNote": "The prompt states a twenty-minute exercise. Its generalizations remain as early writing impressions and are not factual or current relocation guidance.",
+    "versions": [
+      {
+        "label": "Freewrite",
+        "source": "about california.pdf",
+        "asset": "california-1.pdf",
+        "images": [
+          "california-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "space",
+    "title": "Beyond the Familiar",
+    "category": "Freewrites",
+    "status": "Freewrite",
+    "dek": "Curiosity moves from Earth to other worlds.",
+    "guide": "A two-page freewrite explores space, the Sun, planets and the idea of living elsewhere.",
+    "editorNote": "Scientific terms and claims are preserved, including confusion between a light-year and speed and between a moon and a planet. The portfolio does not silently correct them or present them as an astronomy lesson.",
+    "versions": [
+      {
+        "label": "Freewrite",
+        "source": "outer space.pdf",
+        "asset": "space-1.pdf",
+        "images": [
+          "space-1-1.jpg",
+          "space-1-2.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 2,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "mars-reaction",
+    "title": "Following a Mission to Mars",
+    "category": "Reading notebook",
+    "status": "Reaction 58–59",
+    "dek": "Practicing a response to a mission timeline.",
+    "guide": "A handwritten reaction retells a proposed Mars journey with staged spacecraft launches and numbered days.",
+    "editorNote": "The source reading is not included. The described 651-day sequence is a course reading scenario, not a claim that this mission occurred.",
+    "versions": [
+      {
+        "label": "Reaction",
+        "source": "reaction58.pdf",
+        "asset": "mars-reaction-1.pdf",
+        "images": [
+          "mars-reaction-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "mars-summary",
+    "title": "Living on Mars Time",
+    "category": "Reading notebook",
+    "status": "Summary 52",
+    "dek": "Condensing a reading about the people behind a rover mission.",
+    "guide": "A one-page summary describes working on Mars time, fatigue, isolation and effects on family life.",
+    "editorNote": "This is a source-based summary, not personal participation in a space mission. The complete original reading and its bibliographic information are not supplied.",
+    "versions": [
+      {
+        "label": "Summary",
+        "source": "summary52.pdf",
+        "asset": "mars-summary-1.pdf",
+        "images": [
+          "mars-summary-1-1.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 1,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  },
+  {
+    "id": "language-summary",
+    "title": "Reading About Language",
+    "category": "Reading notebook",
+    "status": "Summary 78–79",
+    "dek": "Keeping a summary distinct from the essay it supports.",
+    "guide": "A two-page summary discusses language, power and views attributed to language researchers; it relates to the Essay 3 unit.",
+    "editorNote": "This is a summary/practice page, not independent linguistic research. The source reading is not supplied. Gender generalizations remain in the manuscript as historical course material, not universal findings.",
+    "versions": [
+      {
+        "label": "Summary",
+        "source": "summary78.pdf",
+        "asset": "language-summary-1.pdf",
+        "images": [
+          "language-summary-1-1.jpg",
+          "language-summary-1-2.jpg"
+        ],
+        "paragraphs": [],
+        "pages": 2,
+        "redacted": false
+      }
+    ],
+    "displayVersion": 0
+  }
+]

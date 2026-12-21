@@ -1,0 +1,217 @@
+[
+  {
+    "path": "2.7.1 Students Satisfaction Survey.ppt",
+    "bytes": 168190,
+    "sha256": "d5df6c801eb402b57b4b55f3aad8d46a5599a2ac63b4818bab0cf227e19dc4c0",
+    "role": "Separate institutional reference",
+    "summary": "Fourteen-slide student satisfaction survey template names J.J. College of Arts and Science, affiliated to Bharathidasan University. It is not an ARC course submission or a survey-result dataset. Inventoried separately.",
+    "slides": 14
+  },
+  {
+    "path": "ESL final essay 3[146].pdf",
+    "bytes": 1781987,
+    "sha256": "9c6ee25c4cadc060923686bd7ee8e14b258f85830650425b9c82f95298cca8f4",
+    "role": "Student manuscript",
+    "summary": "Essay 3 compares language use by women and men through power, conversational purpose and communication styles. The prewrite includes a Venn diagram. Stage: Final.",
+    "pages": 3,
+    "asset": "language-3.pdf"
+  },
+  {
+    "path": "ESSAY 3 DRAFT 1.dekay.docx",
+    "bytes": 20759,
+    "sha256": "90fba0a9ccb1ea17d64cc10f5778c764993937c0d67e0ae09bbc7409ecf71232",
+    "role": "Assignment prompt",
+    "summary": "Despite its draft filename, this DOCX contains only instructions for comparing men’s and women’s language, using the reading on pages 78–79 and a Venn prewrite. Not a completed essay."
+  },
+  {
+    "path": "Essay 4 draft [158].pdf",
+    "bytes": 1413677,
+    "sha256": "615f0e7bc2769705e05941177877b70540304f13c4193d586f20a0e13f752079",
+    "role": "Student manuscript",
+    "summary": "Essay 4 takes a pro-capital-punishment position, gives three reasons and includes a hand-drawn poll chart. A separate journal exercise discusses objections. Stage: Draft.",
+    "pages": 4,
+    "asset": "argument-2.pdf"
+  },
+  {
+    "path": "Essay final 4[169].pdf",
+    "bytes": 2212575,
+    "sha256": "4c96ca7019b87bce014fba3f07ad7ed3f17089629729cd747c75815dd5529e7b",
+    "role": "Student manuscript",
+    "summary": "Essay 4 takes a pro-capital-punishment position, gives three reasons and includes a hand-drawn poll chart. A separate journal exercise discusses objections. Stage: Final.",
+    "pages": 4,
+    "asset": "argument-3.pdf"
+  },
+  {
+    "path": "Essay3Prewrite.pdf",
+    "bytes": 895969,
+    "sha256": "2bd207a8bdcd19ce881c3b9c4f3e1175de5a55685462debbb34807aaee754dc2",
+    "role": "Student manuscript",
+    "summary": "Essay 3 compares language use by women and men through power, conversational purpose and communication styles. The prewrite includes a Venn diagram. Stage: Prewrite.",
+    "pages": 2,
+    "asset": "language-1.pdf"
+  },
+  {
+    "path": "Essay3draft1.pdf",
+    "bytes": 1173865,
+    "sha256": "0eed73cfb981f1f3e67fa56b512d63586472b28611cdafa9a06271f0c5010b71",
+    "role": "Student manuscript",
+    "summary": "Essay 3 compares language use by women and men through power, conversational purpose and communication styles. The prewrite includes a Venn diagram. Stage: Draft.",
+    "pages": 3,
+    "asset": "language-2.pdf"
+  },
+  {
+    "path": "Journal 3.1[147].pdf",
+    "bytes": 511603,
+    "sha256": "7ea1ef831fefacd2238dc9061fa5c402c7a48f32be7d4112804989a4d2925f67",
+    "role": "Student manuscript",
+    "summary": "A short reflection compares cover-letter practice in the home country with layout conventions learned in English. Stage: Journal.",
+    "pages": 1,
+    "asset": "letters-1.pdf"
+  },
+  {
+    "path": "Journal 3.2[151].pdf",
+    "bytes": 935515,
+    "sha256": "f4926c35cc2a1bd7b21fb4fc1c5678972d68e380a2f4d97dd7dd6f7b943943e0",
+    "role": "Student manuscript",
+    "summary": "A two-page practice application letter imagines a cybersecurity career. It is a classroom scenario, not evidence of a degree, employment history or an actual application. Stage: Practice letter.",
+    "pages": 2,
+    "asset": "cover-letter-1.pdf",
+    "redacted": true,
+    "publicBytes": 421293,
+    "publicSha256": "f63791ddbf6ce09103be9164b89b79c87038e49bf5598da342319eee5d26914b"
+  },
+  {
+    "path": "Journal 3.3[149].pdf",
+    "bytes": 572207,
+    "sha256": "e732bbecbccd6f4dffaad33b653c2452f1809fe57012b12ed0d32163f992f4fb",
+    "role": "Student manuscript",
+    "summary": "The writer explains why a cybersecurity role appealed to him and connects it with protecting personal information. Stage: Journal.",
+    "pages": 1,
+    "asset": "dream-job-1.pdf"
+  },
+  {
+    "path": "Journal 3.4[153].pdf",
+    "bytes": 517961,
+    "sha256": "c0742bb39e150fc043f33370e24488fdbfdd89b5a218d2e69c0c9d0bafca3e4f",
+    "role": "Student manuscript",
+    "summary": "A journal considers ecotourism, wildlife disturbance, oil spills and the protection of a fragile environment. Stage: Journal.",
+    "pages": 1,
+    "asset": "antarctica-1.pdf"
+  },
+  {
+    "path": "Journal 3.5[154].pdf",
+    "bytes": 542848,
+    "sha256": "4a10bc9390553e5ff818594a71f43b6c073beec2a5592aeefa6ad234a3abfed7",
+    "role": "Student manuscript",
+    "summary": "A travel-interest journal describes the Himalayas, mountains, natural beauty and the wish to explore. Stage: Journal.",
+    "pages": 1,
+    "asset": "himalayas-1.pdf"
+  },
+  {
+    "path": "Journal 4.1[156].pdf",
+    "bytes": 955637,
+    "sha256": "569eab4ab1c1c3c8d06e061d41bd33f4b650c62acc176a22b32ee25df37fdfaa",
+    "role": "Student manuscript",
+    "summary": "The writer reflects on traffic rules, laws and an experience of receiving police assistance. Stage: Journal.",
+    "pages": 1,
+    "asset": "laws-1.pdf"
+  },
+  {
+    "path": "about california.pdf",
+    "bytes": 481103,
+    "sha256": "f37d4a7d11574631bc66b3895a67093e4c4b3dcbfdaa25213020f3d40dcb5d30",
+    "role": "Student manuscript",
+    "summary": "A freewrite responds to a prompt to describe California in twenty minutes: weather, food, landscape, community and trade. Stage: Freewrite.",
+    "pages": 1,
+    "asset": "california-1.pdf"
+  },
+  {
+    "path": "essay 4 prewrite[157].pdf",
+    "bytes": 763818,
+    "sha256": "a83685153aa28c4a4ccc77f16bef2ba02e8e3f62f5eaaf0f50a8e55e617278cf",
+    "role": "Student manuscript",
+    "summary": "Essay 4 takes a pro-capital-punishment position, gives three reasons and includes a hand-drawn poll chart. A separate journal exercise discusses objections. Stage: Prewrite.",
+    "pages": 2,
+    "asset": "argument-1.pdf"
+  },
+  {
+    "path": "journal 4.2[164].pdf",
+    "bytes": 288040,
+    "sha256": "45fb99c25c17872e7381202b06b9569b8d88292a264e8ec7894c4636c50765ef",
+    "role": "Student manuscript",
+    "summary": "A response/practice page discusses wrongful convictions, deterrence, cost and the possibility of change. Stage: Response / practice.",
+    "pages": 1,
+    "asset": "objections-1.pdf"
+  },
+  {
+    "path": "journal 4.3[166].pdf",
+    "bytes": 1575411,
+    "sha256": "927836d7bb8014734d6816230678ac33a2ffd1bab8edce862e845195f59b4231",
+    "role": "Student manuscript",
+    "summary": "A two-page journal links changing weather, agriculture and the responsibilities of wealthier countries. Stage: Journal.",
+    "pages": 2,
+    "asset": "climate-1.pdf"
+  },
+  {
+    "path": "journal 4.4[167].pdf",
+    "bytes": 657332,
+    "sha256": "a2744a538eb36959cd57d76865c53258461a0df92853d1eb17ce0d0703f3996a",
+    "role": "Student manuscript",
+    "summary": "The writer considers sound, literature, language history and personal interest. Stage: Journal.",
+    "pages": 1,
+    "asset": "french-1.pdf"
+  },
+  {
+    "path": "journal 4.5[170].pdf",
+    "bytes": 489577,
+    "sha256": "4f51e07532c73e42a8615fa0a9cc9e387c60caa310e727344f88c341d4578c50",
+    "role": "Student manuscript",
+    "summary": "A lockdown-era journal imagines visiting family and traveling in Tamil Nadu and Kerala after COVID-19 restrictions. Stage: Journal.",
+    "pages": 1,
+    "asset": "after-lockdown-1.pdf"
+  },
+  {
+    "path": "my home country.docx",
+    "bytes": 15214,
+    "sha256": "b213b2a47eb012637001da66dfdcf90115fd9d13bbe41baf95a025fe698a3cdb",
+    "role": "Student typed essay",
+    "summary": "A five-paragraph essay develops three aspects of home: population and languages, food and spices, and the history of zero. Stage: Essay.",
+    "asset": "home-1.docx"
+  },
+  {
+    "path": "outer space.pdf",
+    "bytes": 763928,
+    "sha256": "c6f5431b64521bd9991f7b313951265e3c01f8685543bca3ee3a789bccd19830",
+    "role": "Student manuscript",
+    "summary": "A two-page freewrite explores space, the Sun, planets and the idea of living elsewhere. Stage: Freewrite.",
+    "pages": 2,
+    "asset": "space-1.pdf"
+  },
+  {
+    "path": "reaction58.pdf",
+    "bytes": 476131,
+    "sha256": "a0273fa4e893a12078c8dfa190ef0741c43f68b3a02e004bed3ce2c6bc737ed5",
+    "role": "Student manuscript",
+    "summary": "A handwritten reaction retells a proposed Mars journey with staged spacecraft launches and numbered days. Stage: Reaction.",
+    "pages": 1,
+    "asset": "mars-reaction-1.pdf"
+  },
+  {
+    "path": "summary52.pdf",
+    "bytes": 474290,
+    "sha256": "d0e8437b0d42ff746613d31c58265c8c673deb30db6d10ac6b5aee7c09865b6a",
+    "role": "Student manuscript",
+    "summary": "A one-page summary describes working on Mars time, fatigue, isolation and effects on family life. Stage: Summary.",
+    "pages": 1,
+    "asset": "mars-summary-1.pdf"
+  },
+  {
+    "path": "summary78.pdf",
+    "bytes": 1153666,
+    "sha256": "0aa6653142e8be34531ab48d7146e329df743cf0006513a1b94da7dee338db23",
+    "role": "Student manuscript",
+    "summary": "A two-page summary discusses language, power and views attributed to language researchers; it relates to the Essay 3 unit. Stage: Summary.",
+    "pages": 2,
+    "asset": "language-summary-1.pdf"
+  }
+]
