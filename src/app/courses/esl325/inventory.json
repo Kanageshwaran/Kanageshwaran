@@ -1,0 +1,400 @@
+[
+  {
+    "path": "325 Error Guide.docx",
+    "bytes": 28452,
+    "sha256": "00902a061fac88f46199117e659444c5f4a3549b0aa3c7aceb07f4d820ac623a",
+    "role": "Writing reference",
+    "summary": "Error-code table with examples for grammar, wording, punctuation and other revision issues."
+  },
+  {
+    "path": "325 Narrative Prompt.docx",
+    "bytes": 16717,
+    "sha256": "60f03e5c69f0101d7164560a6e4d26602b01e78f831ddc990b1d2c36b4a0c491",
+    "role": "Assignment prompt",
+    "summary": "Spring 2021 personal cultural narrative prompt with outline, draft, peer review and final deadlines."
+  },
+  {
+    "path": "325 Reading Process.docx",
+    "bytes": 289140,
+    "sha256": "6f03187adbf43fcecea6067957442787c9a38980da4b7397156d24a991ef172f",
+    "role": "Reading reference",
+    "summary": "Prepare, participate and produce reading strategies with activities and examples."
+  },
+  {
+    "path": "325 SummaryResponse.docx",
+    "bytes": 26924,
+    "sha256": "2b7ae5875a86545431d84343c7c0ed370473c02db1580ae6b8f93cb398c78b75",
+    "role": "Writing reference",
+    "summary": "Instruction and examples for distinguishing a source summary from an individual response."
+  },
+  {
+    "path": "325 Writing Process.docx",
+    "bytes": 210992,
+    "sha256": "34af2bd3edfb50f3114a2a0653f916b0032e6bdfcf8c4f66b0b97a2309f69065",
+    "role": "Writing reference",
+    "summary": "Preparation, drafting, revising and publishing process guidance and activities."
+  },
+  {
+    "path": "325 analysis template.docx",
+    "bytes": 11922,
+    "sha256": "99777b6091dd6d3ded65c3204bf17328c1fb0e09a2a7400f4a31b7293ee8d39a",
+    "role": "Blank template",
+    "summary": "Name/course/date fields and a Story 1 Analysis heading; not a completed analysis."
+  },
+  {
+    "path": "Argumentative Outline .docx",
+    "bytes": 19132,
+    "sha256": "5de4343d6231014812c912b887495a7927d1c264a1cd965abbef914d7864f948",
+    "role": "Student writing",
+    "summary": "An argument organized around reliability, resources and efficiency, with an opposing view about access and cost. Stage: Outline.",
+    "asset": "technology-1.docx"
+  },
+  {
+    "path": "Argumentative Outline Template.docx",
+    "bytes": 20750,
+    "sha256": "52eec5fce8692185696bd5fe4a4cb2373246f1ddbbffd5143dd9dea30cafc615",
+    "role": "Blank template",
+    "summary": "Type 1 argument outline with empty hook, thesis, support and counterargument fields."
+  },
+  {
+    "path": "Argumentative essay draft.docx",
+    "bytes": 22574,
+    "sha256": "da698ceeb2e383d1fcc4a65ce804774afec69c417ac06f94d00a5ecca63edb5c",
+    "role": "Student writing",
+    "summary": "An argument organized around reliability, resources and efficiency, with an opposing view about access and cost. Stage: Draft.",
+    "asset": "technology-2.docx"
+  },
+  {
+    "path": "Argumentative essay final.docx",
+    "bytes": 16762,
+    "sha256": "1347e681d7b60c6fe6052a6997c329049eec70be063ce0191eddfab4d29df3b5",
+    "role": "Student writing",
+    "summary": "An argument organized around reliability, resources and efficiency, with an opposing view about access and cost. Stage: Final.",
+    "asset": "technology-3.docx"
+  },
+  {
+    "path": "ArgumentativeEssayType1 Example.docx",
+    "bytes": 18876,
+    "sha256": "f6d3476c24812c1be006cfa71381289aede3b499570a70e6ba3203fcf71b4b35",
+    "role": "Sample by another writer",
+    "summary": "Mandatory Cultural Awareness Class names Lockofarlo Bak, Professor Valcu and 2019. Not attributed to DK."
+  },
+  {
+    "path": "ArgumentativeEssayType2 Example.docx",
+    "bytes": 19768,
+    "sha256": "d36f7bcda8ea58cf1abeeffe82f8712e41be52e5e797f1a30ff684da3abe2482",
+    "role": "Sample by another writer",
+    "summary": "Cultural Awareness at American River College names Lockofarlo Bak and 2019; an alternate argument organization example."
+  },
+  {
+    "path": "Class Notes 2-10.docx",
+    "bytes": 15442,
+    "sha256": "05f88fd6c4ab18eeb433d6cd34446b732af229af5da8937e0393c920a525cabc",
+    "role": "Student notes / practice",
+    "summary": "Notes discuss narrator, audience, summary, analysis and response, with partially completed discussion answers. Stage: Class notes.",
+    "asset": "notes-feb10-1.docx"
+  },
+  {
+    "path": "Class note 2-17.docx",
+    "bytes": 14537,
+    "sha256": "726fd5621c741c4cbfae10c93c8c18027cdd108576ab3f0f539ac13baea8574a",
+    "role": "Student notes / practice",
+    "summary": "The document includes a short family recollection and classroom guidance about narrative structure. Stage: Class notes.",
+    "asset": "notes-feb17-1.docx"
+  },
+  {
+    "path": "Class notes 2-3.docx",
+    "bytes": 17060,
+    "sha256": "0ebb90c212f2a90d18eafe9152719d435adcbdcb12c09f92c8467982227f64e2",
+    "role": "Student notes / practice",
+    "summary": "Class notes mix discussion of Victoria Blanco’s story, vocabulary strategies and project reminders. Stage: Class notes.",
+    "asset": "notes-feb3-1.docx"
+  },
+  {
+    "path": "DK Narrative Essay outline.docx",
+    "bytes": 19015,
+    "sha256": "d685d5e1737c1a4688d2b3306bfb912e8bf7ddce32c47d2b94692053f58dae5c",
+    "role": "Student writing",
+    "summary": "The personal narrative moves from inherited stories about America and goals toward a definition of home centered on loved ones. Stage: Outline.",
+    "asset": "home-1.docx"
+  },
+  {
+    "path": "Discussion Questions - Sample Narrative.docx",
+    "bytes": 15991,
+    "sha256": "d5858a2e25d18deb112c020338483266b4c07456cb45129928b130dcc0d3040b",
+    "role": "Discussion reference",
+    "summary": "Questions and answer options about a sample narrative’s introduction, thesis, organization and conclusion."
+  },
+  {
+    "path": "ESL 325 Spring 21.pdf",
+    "bytes": 366744,
+    "sha256": "e6235a60586c9a1aff09f15b1250a4715cf16dda14bd52aa8a059616f58c3be5",
+    "role": "Course administration",
+    "summary": "Syllabus identifies Courtney Roberts and advanced-low integrated reading/writing. Its first-page header says Fall 2020 despite the Spring 21 filename; Spring 2021 is corroborated by course record and dated submissions.",
+    "pages": 7
+  },
+  {
+    "path": "English Grammar notes1.docx",
+    "bytes": 17407,
+    "sha256": "e52430b12cb3dc848fe09549029f09eb5f4042b62a08019b085b8cf0221d928a",
+    "role": "Student notes / practice",
+    "summary": "A notebook of clauses, sentence types, complements and sentence patterns, retained as class notes rather than a finished lesson. Stage: Grammar notes.",
+    "asset": "grammar-1.docx"
+  },
+  {
+    "path": "First Draft -1.docx",
+    "bytes": 9636,
+    "sha256": "2e6262aec37e1e14408e30be06f331bf236f57a8095da4d5aefbcb2724528100",
+    "role": "Another writer’s draft",
+    "summary": "My Mom Was a Child Bride names Fatema Bayat. Excluded from the public journal and downloads; not DK’s narrative."
+  },
+  {
+    "path": "Free write1.docx",
+    "bytes": 12411,
+    "sha256": "6714deeb004f739e6d62eee7337284d9b365dfbafd6dce7b6a168dee8d827561",
+    "role": "Student writing",
+    "summary": "An unfinished freewrite follows a day of classes and an approaching storm. No continuation is supplied. Stage: Freewrite.",
+    "asset": "storm-1.docx"
+  },
+  {
+    "path": "Genre & CAP.pptx",
+    "bytes": 55481,
+    "sha256": "11987cdb83f2861f32e51397e4157ee4c88dc18e5158fbac1f7f8bb3e6c9a2c3",
+    "role": "Lecture reference",
+    "summary": "Seven-slide lesson about genre, context, audience and purpose.",
+    "slides": 7
+  },
+  {
+    "path": "Kluckhohn SummaryResponse Example.docx",
+    "bytes": 18536,
+    "sha256": "bd909e0cf1de5d2c8097debef87be05feac3105dd3775ab95ec317d9560ce54e",
+    "role": "Sample by another writer",
+    "summary": "Culture summary/response names Val Popovici and placeholder course/date; a model rather than DK’s submission."
+  },
+  {
+    "path": "Kluckhohn culture article.pdf",
+    "bytes": 97812,
+    "sha256": "8fdf6169087dda2e61e8452ccc3ed17ad28924815962e552976e3cf17250459f",
+    "role": "Assigned reading",
+    "summary": "Clyde Kluckhohn Culture reading excerpt; source material, not a student essay.",
+    "pages": 2
+  },
+  {
+    "path": "Longing And Nostalgia For The Soil Of The Homeland-1.docx",
+    "bytes": 9259,
+    "sha256": "3a6c323e211d2e77466b94f49e44b763979b9663ba8d198089a5e48b98fbc7e2",
+    "role": "Unattributed narrative",
+    "summary": "Narrative describes Homs, Syria and 22 years there. Authorship is not established; excluded from attribution and public downloads."
+  },
+  {
+    "path": "MLA Handout 1.pdf",
+    "bytes": 260664,
+    "sha256": "a17373f08899477acacc38112c4392d717f0809492dd92b24082730b33b50d50",
+    "role": "Writing reference",
+    "summary": "Course guide to incorporating sources and using MLA formatting and citation.",
+    "pages": 3
+  },
+  {
+    "path": "Mother Tongue.pdf",
+    "bytes": 2887469,
+    "sha256": "b848e3ed883e995a05df6dc9e90c2bc96ec06ae8de43988b8cbb11490df8d8b4",
+    "role": "Assigned reading",
+    "summary": "Amy Tan essay with editorial introduction; reference reading, not student work.",
+    "pages": 5
+  },
+  {
+    "path": "Narrative Essay Handout.docx",
+    "bytes": 34919,
+    "sha256": "d6426ae0f7755dc8f9ba162eb55eeebd1bfeee3d3b9cd06e55b8941984b0b9ad",
+    "role": "Writing reference",
+    "summary": "Narrative elements, structure, dialogue and practice material tied to personal cultural writing."
+  },
+  {
+    "path": "Narrative Example - hometown.docx",
+    "bytes": 18034,
+    "sha256": "1be1a8128d4e53ec6f88e5369b2f763f02c8a86b656d9088738427762fa63f4b",
+    "role": "Sample by another writer",
+    "summary": "My Hometown Is a Part of My Life names Boba Fett and describes Donetsk; not DK’s narrative."
+  },
+  {
+    "path": "Narrative Outline Template.docx",
+    "bytes": 19428,
+    "sha256": "8cd1e25a2b16cc3bda42fbfcf8583a20d48186e2364b4559a7eb7fe3ef50d9c9",
+    "role": "Blank template",
+    "summary": "Personal cultural narrative outline with placeholder name and detail fields."
+  },
+  {
+    "path": "Narrative essay final.docx",
+    "bytes": 16534,
+    "sha256": "b3c7e43e53f5298127d033cd5c4bbd63d8158ef89f7813a3beed8359debf6453",
+    "role": "Student writing",
+    "summary": "The personal narrative moves from inherited stories about America and goals toward a definition of home centered on loved ones. Stage: Final.",
+    "asset": "home-3.docx"
+  },
+  {
+    "path": "Narrative example - best friend.docx",
+    "bytes": 17747,
+    "sha256": "0d07a050e2c4818699b904a061678ec58b849a3408afcca335f3da36841a90db",
+    "role": "Sample by another writer",
+    "summary": "My Best Friend names Lando Calrissian and 2020; a narrative model, not DK’s work."
+  },
+  {
+    "path": "Narrative example culture shock.docx",
+    "bytes": 22545,
+    "sha256": "e8142c8a26ce197d655e7c68e9e27bedacd035358ddf93bc2f8a3de3956d72d0",
+    "role": "Sample by another writer",
+    "summary": "Can People Overcome Culture Shock? names Lockofarlo Bak; a teaching example, not a personal submission by DK."
+  },
+  {
+    "path": "Research Report Example 1.docx",
+    "bytes": 17538,
+    "sha256": "8a7526e84a1a70bc6cd3fed7da39aa6aac3722e179f77dd318a82caa0b853256",
+    "role": "Sample by another writer",
+    "summary": "Research report on Multiculturalism names Boba Fett and includes summary, rationale and citation."
+  },
+  {
+    "path": "Research Report Template.docx",
+    "bytes": 14862,
+    "sha256": "5a87c3fc2358cd7277a919ddd0c75ed7c87e77fe12c4c5c2928382ca02c3e000",
+    "role": "Blank template",
+    "summary": "Summary, rationale and Works Cited headings with placeholder student fields."
+  },
+  {
+    "path": "Research report.docx",
+    "bytes": 19488,
+    "sha256": "1f07b5df4ddae1ea0ad6e4567f21b035b6e955c535afac54d4734157ce9b97ce",
+    "role": "Student writing",
+    "summary": "A report separates a source summary, a rationale for choosing it and a Works Cited entry. It relates to the technology essay. Stage: Report.",
+    "asset": "research-1.docx"
+  },
+  {
+    "path": "Structure 1 Reverse Outline.docx",
+    "bytes": 18952,
+    "sha256": "ce9e668768c691ad26062bdeae33bc5a1ea2604a8dae71b4881b8c9dc4d278f0",
+    "role": "Reference outline",
+    "summary": "Reverse outline of a Lockofarlo Bak cultural-awareness model; distinct from DK’s own argument outline."
+  },
+  {
+    "path": "Structure 2 Outline Template (1).docx",
+    "bytes": 19123,
+    "sha256": "d1845892fffc16da02c8a3a3adf9575122dbb7924bc5c13141ae8cfe815958c1",
+    "role": "Reference outline",
+    "summary": "Exact extra copy of Structure 2 Outline Template.docx; not an extra assignment.",
+    "duplicateOf": "Structure 2 Outline Template.docx"
+  },
+  {
+    "path": "Structure 2 Outline Template.docx",
+    "bytes": 19123,
+    "sha256": "d1845892fffc16da02c8a3a3adf9575122dbb7924bc5c13141ae8cfe815958c1",
+    "role": "Reference outline",
+    "summary": "Filled reverse outline of a Lockofarlo Bak cultural-awareness model. Despite template filename, it contains model content."
+  },
+  {
+    "path": "Summary response 1.docx",
+    "bytes": 20594,
+    "sha256": "496d5afd2a8aab7fdb4208ab40491cab0811c7997718705b6dc928a898911ddc",
+    "role": "Student writing",
+    "summary": "The Jamila Osman reading prompts a separate summary and a response about memory, loss and belonging. Stage: Summary / response.",
+    "asset": "lost-things-1.docx"
+  },
+  {
+    "path": "SummaryResponseExampleFakeNews.docx",
+    "bytes": 16779,
+    "sha256": "f921950dee3aed4c212d1b752f56df7415078fa37455b4574bbe7707d931da55",
+    "role": "Sample by another writer",
+    "summary": "Protect Ginsburg, Demand Truth summary/response names Jane Doe; model response, not DK’s writing."
+  },
+  {
+    "path": "Ted Talks 1 notes..docx",
+    "bytes": 14839,
+    "sha256": "ff8c283a224938826109369906f23c1e1c9f2d127125481f3e9b66790ee08f42",
+    "role": "Student notes / practice",
+    "summary": "Notes on The Danger of a Single Story include a personal response about assumptions and school reputation. The final thought is unfinished. Stage: Notes + response.",
+    "asset": "single-story-1.docx"
+  },
+  {
+    "path": "Vocab Card Template.docx",
+    "bytes": 12968,
+    "sha256": "09fbe006202e949dd113cee1b92ce66e45f3c866df4373353d2f8c2d8a53261a",
+    "role": "Blank template",
+    "summary": "Unfilled vocabulary-card fields for meaning, examples, word family, origin and references."
+  },
+  {
+    "path": "Vocabulary Card 1.docx",
+    "bytes": 14729,
+    "sha256": "153db9c35b39bf95248fe1f4913ee5ff61e7c43f6b7fff0674d19aad833b22de",
+    "role": "Student notes / practice",
+    "summary": "A filled vocabulary worksheet includes a reading example, definition, own sentence, related words and reference sources. Stage: Vocabulary card.",
+    "asset": "vocabulary-1.docx"
+  },
+  {
+    "path": "Wardle.pdf",
+    "bytes": 135431,
+    "sha256": "1cb8cae96770267ba12dd1ed363b1afb36084d115db1929f8739bdfd38f0126d",
+    "role": "Assigned reading",
+    "summary": "Elizabeth Wardle’s You Can Learn to Write in General argues that writing is situated in contexts, audiences and purposes; reference text, not student work.",
+    "pages": 2
+  },
+  {
+    "path": "analysis 1.docx",
+    "bytes": 16836,
+    "sha256": "b25cd16b5906c6c7b931e4f75b715d6ca46a2847f2b81deddb5109a91e3b2489",
+    "role": "Student writing",
+    "summary": "Analysis of Why We Cross the Border in El Paso considers author, context, audience, purpose and personal connection. Stage: Analysis.",
+    "asset": "border-1.docx"
+  },
+  {
+    "path": "class narrative sample.docx",
+    "bytes": 15189,
+    "sha256": "bc2d239b3ed7d3ae451fa85f35167bf644a0865f9ff69c6092f9dd4412c68e72",
+    "role": "Narrative sample",
+    "summary": "Numbered sample How I Became a Mexican American presented in a table. No basis to attribute it to DK."
+  },
+  {
+    "path": "class notes 1-27.docx",
+    "bytes": 12727,
+    "sha256": "616b7e5fa0c508268785c94b69a07fe5c0146959c2c1eb1be90aabbae5ca904f",
+    "role": "Student notes / practice",
+    "summary": "Notes introduce purpose, genre and discussion of Amy Tan’s Mother Tongue. Stage: Class notes.",
+    "asset": "notes-jan27-1.docx"
+  },
+  {
+    "path": "narrative essay draft 1.docx",
+    "bytes": 21702,
+    "sha256": "779fceec1c4b5ea15fa6b84992960730dda2f206b2c81c2bd78dba0d11073bc5",
+    "role": "Student writing",
+    "summary": "The personal narrative moves from inherited stories about America and goals toward a definition of home centered on loved ones. Stage: Draft.",
+    "asset": "home-2.docx"
+  },
+  {
+    "path": "role of writing and reading.docx",
+    "bytes": 16252,
+    "sha256": "e4050b27801a9d9e47ff6b2b2ed15f288e934d79377e6764b2c9887f3d545a89",
+    "role": "Student writing",
+    "summary": "The writer connects native-language reading, English study and a computer-science goal. Stage: Reflection.",
+    "asset": "reading-life-1.docx"
+  },
+  {
+    "path": "semester reflection.docx",
+    "bytes": 13233,
+    "sha256": "5274419cacf088c544d049c283d790b50c3228a06dbb12fc01e32d9c33928db1",
+    "role": "Student writing",
+    "summary": "The original end-of-semester reflection names changes the writer noticed and strategies he wanted to develop. Stage: Reflection.",
+    "asset": "semester-1.docx"
+  },
+  {
+    "path": "summary response 2.docx",
+    "bytes": 17784,
+    "sha256": "e0da15df2997aa6ae61e5bb1604537d55af14d74a8a08128fd9294f136c6e255",
+    "role": "Student writing",
+    "summary": "The piece first summarizes My Grandmother’s Patois and Other Keys to Survival, then connects it with the writer’s experience of English. Stage: Summary / response.",
+    "asset": "patois-1.docx"
+  },
+  {
+    "path": "tandf_vchn2027_20.ris",
+    "bytes": 562,
+    "sha256": "c9f1ca1c4de6fd533b8b2f1ec3adfab6291793a610061a9452074bc374dbc0ca",
+    "role": "Bibliographic reference",
+    "summary": "RIS record for Stephen C. Ehrmann’s Asking the Right Questions: 1995, volume 27 issue 2, pages 20–27, DOI 10.1080/00091383.1995.9937734. Metadata only, not full article."
+  }
+]
