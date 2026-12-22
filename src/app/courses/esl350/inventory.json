@@ -1,0 +1,151 @@
+[
+  {
+    "path": "ESL 350 - Course Reader (2022 Fall).pdf",
+    "bytes": 17547084,
+    "sha256": "11ce6d7ea94a1b5926719cc72cbf5d7376bad02ae10235424594d8f967010fa2",
+    "role": "Assigned reading anthology",
+    "summary": "66-page course reader containing literary source texts and course material. Reference-only; not republished as student work.",
+    "pages": 66
+  },
+  {
+    "path": "ESL 350 - Syllabus (2022 Fall).pdf",
+    "bytes": 148425,
+    "sha256": "c407fe33062782f70dd173147016e78f93d923a3a32b21dd1dda7cac718b83c6",
+    "role": "Course administration",
+    "summary": "Four-page syllabus confirms ARC, Fall 2022, Margaret Ai Travis and Critical Reading, Research and Writing through Literature.",
+    "pages": 4
+  },
+  {
+    "path": "ESL 350 begin.docx",
+    "bytes": 12020,
+    "sha256": "60fdd72090ec6744fb70a0389d7fc1670f5351b9fa94918eb9fea194c295f3c0",
+    "role": "Empty document",
+    "summary": "No nonempty body paragraphs or tables; not counted as a completed assignment."
+  },
+  {
+    "path": "Help final.docx",
+    "bytes": 17837,
+    "sha256": "12af68ecf8ce0740c6932376a8f984477438a851955108647139e3af841b524e",
+    "role": "Unverified support notes",
+    "summary": "Biographical and interpretive notes about Ogawa and The Memory Police. No student header or established provenance; repeated and conflicting claims. Inventory-only, not counted as a submitted essay or verified reference."
+  },
+  {
+    "path": "Ode poem.docx",
+    "bytes": 17852,
+    "sha256": "ea9f051259137367d4c190c70dee1765cc1590c87f478ff6e9bc200c8872b3a9",
+    "role": "Student writing",
+    "summary": "Three five-line stanzas explore rhyme, camera imagery and a speaker’s affection. The source also includes a word-note list, some entries unfinished.",
+    "asset": "camera.docx"
+  },
+  {
+    "path": "Reading response Gaiman.docx",
+    "bytes": 16817,
+    "sha256": "784fa33716c56100e17d7d3eaef246ea0feb14be161848ae77e747aa2c0f33c8",
+    "role": "Student writing",
+    "summary": "A response to Neil Gaiman’s Hate for Sale considers irony and figurative language. The source spelling Geiman is retained in the original.",
+    "asset": "gaiman.docx"
+  },
+  {
+    "path": "Reading response LudaMilena.docx",
+    "bytes": 17362,
+    "sha256": "099ff035e27170647530197718c835892096311def80429f7617598db42fe676",
+    "role": "Student writing",
+    "summary": "A reading of Lara Vapnyar’s Luda and Milena discusses cultural identity, competition, loneliness and friendship.",
+    "asset": "luda.docx"
+  },
+  {
+    "path": "Reading response P1 TMP.docx",
+    "bytes": 17472,
+    "sha256": "31bbcaaffd40f5de59d8f2d15633fc0e83c348a7fbf1b296b2b6e55144ea91d8",
+    "role": "Student writing",
+    "summary": "The initial response to The Memory Police proposes symbolic readings of disappearing objects. These are the student’s interpretations, not established authorial intent.",
+    "asset": "memory-response.docx"
+  },
+  {
+    "path": "Reading response Williams.docx",
+    "bytes": 16692,
+    "sha256": "3772ef300cfaa7f31b33952e83b9d45c76cf443f75d547f25f9f7681230ca220",
+    "role": "Student writing",
+    "summary": "A response to Saul Williams’s , Said the Shotgun to the Head discusses figurative language through selected lines.",
+    "asset": "williams.docx"
+  },
+  {
+    "path": "Reading response catacalos.docx",
+    "bytes": 13634,
+    "sha256": "d23440b80155876c1b9d166b485f021e31a24aaeb7ba6fb97e9444ccf1ee6472",
+    "role": "Student writing",
+    "summary": "A response to Rosemary Catacalos’s At Home in the World discusses images, figurative language and dreams.",
+    "asset": "catacalos.docx"
+  },
+  {
+    "path": "Reading response he had dreamed of returning.docx",
+    "bytes": 18227,
+    "sha256": "d2d27b1f792c127e3a838fe0a83d4a98bccc2fe927d6cd98e3504bebed933b5f",
+    "role": "Student writing",
+    "summary": "A response to Pauline Kaldas’s He Had Dreamed of Returning reads a gap between appearances, expectations and experience.",
+    "asset": "returning.docx"
+  },
+  {
+    "path": "Reading response the magic barrel.docx",
+    "bytes": 17475,
+    "sha256": "ecfa195db76d43fe90d9b5cf3fddc1ab1d34aa11031ee678976bff5c72989ce1",
+    "role": "Student writing",
+    "summary": "A response to Bernard Malamud’s The Magic Barrel follows the protagonist’s search and argues that true love is its central theme.",
+    "asset": "barrel.docx"
+  },
+  {
+    "path": "Reading response what means switch.docx",
+    "bytes": 17688,
+    "sha256": "e0b8e45a3101f6577c8d46d2880b91c6ee307c4e8e3b5df6ca26101a70d9a071",
+    "role": "Student writing",
+    "summary": "A reading of Gish Jen’s What Means Switch considers culture, acceptance and the pressure to change.",
+    "asset": "switch.docx"
+  },
+  {
+    "path": "Study calendar.pdf",
+    "bytes": 26249,
+    "sha256": "bd0b7b53fe33ad6ee5c40a70d31e911b2e0149942938bb6c78505f1d35fa0eae",
+    "role": "Personal planning",
+    "summary": "Two-page schedule/planning document. Inventory-only; not a literary writing entry.",
+    "pages": 2
+  },
+  {
+    "path": "The Memory Police by Yoko Ogawa.pptx",
+    "bytes": 296307,
+    "sha256": "375cbbbf6cd28628590fbe4de243f98830b91bd810b9e9413344cf6acc15b061",
+    "role": "Instructor lecture reference",
+    "summary": "Eight-slide introduction names Professor Travis and covers genre, possible themes, nested storytelling and reading strategies. Not the student’s presentation.",
+    "slides": 8
+  },
+  {
+    "path": "Theme analysis paper.docx",
+    "bytes": 17116,
+    "sha256": "d7c221508ffead0993af7545fc1927a9bb57c2f06d8b99c7503a4f8ddf86c575",
+    "role": "Student writing",
+    "summary": "The theme-analysis draft connects Luda and Milena with The Magic Barrel. Its opening contains incomplete sentences and the final Conclusion heading has no developed paragraph.",
+    "asset": "theme.docx"
+  },
+  {
+    "path": "characterization analysis paper.docx",
+    "bytes": 20813,
+    "sha256": "5c1a4f166f9bb186ca9cc18cff438d321a45a8e3037847ba1b83b16793ea2d36",
+    "role": "Student writing",
+    "summary": "A characterization paper on A Doll’s House argues that Nora develops toward independence through decisions, conflict and departure.",
+    "asset": "dolls-house.docx"
+  },
+  {
+    "path": "final essay draft.docx",
+    "bytes": 26961,
+    "sha256": "206405e18495a022f64355f88016253b7669ff5913b5d42353f9c23b6bf365e5",
+    "role": "Student writing",
+    "summary": "The supplied author-and-novel analysis has two parts and a Works Cited section. It is labeled as a draft; no final submission is supplied.",
+    "asset": "ogawa.docx"
+  },
+  {
+    "path": "studyCalender.docx",
+    "bytes": 19072,
+    "sha256": "bd1e41a5a1c0edffefef2603883bb1512331f15901a28a478d10e7e4ad08bab6",
+    "role": "Personal planning",
+    "summary": "Weekly class, study and activity timetable. Inventory-only rather than a journal article."
+  }
+]
