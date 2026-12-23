@@ -75,6 +75,8 @@ import { Esl325 } from "./courses/esl325/Esl325";
 
 import { Esl350 } from "./courses/esl350/Esl350";
 
+import { Eslw340 } from "./courses/eslw340/Eslw340";
+
 function AppShell() {
   const location = useLocation();
 
@@ -158,6 +160,8 @@ function AppShell() {
           <Route path="/course/esl325/assignment/:assignmentSlug" element={<Esl325 />} />
           <Route path="/course/esl350" element={<Esl350 />} />
           <Route path="/course/esl350/assignment/:assignmentSlug" element={<Esl350 />} />
+          <Route path="/course/eslw340" element={<Eslw340 />} />
+          <Route path="/course/eslw340/assignment/:assignmentSlug" element={<Eslw340 />} />
           <Route path="/course/:courseId" element={<CoursePage />} />
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:activityId" element={<ActivityPage />} />
