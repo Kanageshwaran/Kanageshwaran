@@ -1,0 +1,24 @@
+{
+  "question": "Did respondents think young people were less socialized because of phones?",
+  "source": "Persuasive speech outline final.pdf",
+  "location": "PDF page 2 \u00b7 class survey paragraph",
+  "crossCheck": "speech 3 Presentation.pptx \u00b7 embedded chart cache",
+  "scope": "15 classroom responses, as reported in the student work; not a representative sample or causal experiment.",
+  "responses": [
+    {
+      "label": "Yes",
+      "count": 9,
+      "color": "#ca6d42"
+    },
+    {
+      "label": "No",
+      "count": 3,
+      "color": "#618780"
+    },
+    {
+      "label": "Depends on place",
+      "count": 3,
+      "color": "#a28ab5"
+    }
+  ]
+}

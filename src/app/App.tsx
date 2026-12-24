@@ -87,6 +87,8 @@ import { Chem310 } from "./courses/chem310/Chem310";
 
 import { Chem400 } from "./courses/chem400/Chem400";
 
+import { Comm301 } from "./courses/comm301/Comm301";
+
 function AppShell() {
   const location = useLocation();
 
@@ -182,6 +184,8 @@ function AppShell() {
           <Route path="/course/chem310/assignment/:assignmentSlug" element={<Chem310 />} />
           <Route path="/course/chem400" element={<Chem400 />} />
           <Route path="/course/chem400/assignment/:assignmentSlug" element={<Chem400 />} />
+          <Route path="/course/comm301" element={<Comm301 />} />
+          <Route path="/course/comm301/assignment/:assignmentSlug" element={<Comm301 />} />
           <Route path="/course/:courseId" element={<CoursePage />} />
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:activityId" element={<ActivityPage />} />
