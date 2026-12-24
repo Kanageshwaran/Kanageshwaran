@@ -12,3 +12,12 @@
 node_modules
 dist
 .vercel
+
+# Local secrets; examples are safe to track.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx

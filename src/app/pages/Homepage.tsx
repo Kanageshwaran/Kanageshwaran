@@ -1,3 +1,4 @@
+import { safeHttpsUrl } from "../../lib/publicUrl.mjs";
 import { Link } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 import { Download, Linkedin, Github, Handshake } from "lucide-react";
@@ -136,7 +137,8 @@ export function Homepage() {
     };
   }, []);
 
-  const profileImage = profile?.profile_image?.public_url;
+  const profileImage = safeHttpsUrl(profile?.profile_image?.public_url);
+  const resumeUrl = safeHttpsUrl(profile?.resume_url);
 
   const contactLinks = useMemo(() => {
     return socialLinks.filter((l) => {
@@ -212,10 +214,10 @@ export function Homepage() {
             </p>
           )}
 
-          {profile?.resume_url && (
+          {resumeUrl && (
             <Button variant="outline" asChild>
               <a
-                href={profile.resume_url}
+                href={resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -230,10 +232,10 @@ export function Homepage() {
       {/* Social Links */}
       <section className="container mx-auto px-8 py-8">
         <div className="flex gap-6 justify-center flex-wrap">
-          {socialLinks.map((link) => (
+          {socialLinks.filter((link) => safeHttpsUrl(link.url)).map((link) => (
             <a
               key={link.id}
-              href={link.url}
+              href={safeHttpsUrl(link.url)}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"

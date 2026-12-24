@@ -1,3 +1,4 @@
+import { safeHttpsUrl } from "../../lib/publicUrl.mjs";
 import { useEffect, useMemo, useState } from "react";
 import { Mail, Linkedin, Handshake, Github, ExternalLink } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
@@ -139,14 +140,14 @@ export function ContactPage() {
                 <CardTitle>Links</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
-                {preferredList.map((link) => (
+                {preferredList.filter((link) => safeHttpsUrl(link.url)).map((link) => (
                   <Button
                     key={link.id}
                     asChild
                     variant="outline"
                     className="w-full justify-start"
                   >
-                    <a href={link.url} target="_blank" rel="noopener noreferrer">
+                    <a href={safeHttpsUrl(link.url)} target="_blank" rel="noopener noreferrer">
                       <span className="mr-2">
                         {iconForContact(link.icon, link.label)}
                       </span>
@@ -156,7 +157,7 @@ export function ContactPage() {
                   </Button>
                 ))}
 
-                {!links.length && (
+                {!preferredList.some((link) => safeHttpsUrl(link.url)) && (
                   <div className="text-sm text-muted-foreground">
                     No social links yet. Add rows in Supabase → social_links.
                   </div>

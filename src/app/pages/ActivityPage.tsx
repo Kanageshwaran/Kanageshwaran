@@ -1,3 +1,4 @@
+import { safeHttpsUrl } from "../../lib/publicUrl.mjs";
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useParams, Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
@@ -121,10 +122,10 @@ export function ActivityPage() {
             </div>
 
             {/* Cover image */}
-            {activity?.cover_image_url && (
+            {safeHttpsUrl(activity?.cover_image_url) && (
               <div className="mb-10">
                 <img
-                  src={activity.cover_image_url}
+                  src={safeHttpsUrl(activity?.cover_image_url)}
                   alt={activity?.title ?? "Activity"}
                   className="w-full max-h-[420px] object-cover rounded-lg border"
                 />
