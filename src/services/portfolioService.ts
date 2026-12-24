@@ -81,6 +81,11 @@ export async function fetchCourseTools(courseId: string) {
     .order("sort_order", { ascending: true });
 }
 
+// Fetch tools for the entire visible subject in one request.
+export async function fetchToolsByCourseIds(courseIds: string[]) {
+  return supabase.from("course_tools").select("id,course_id,tool,sort_order").in("course_id", courseIds).order("sort_order",{ascending:true});
+}
+
 /* ------------------------
    Assignments
 ------------------------ */

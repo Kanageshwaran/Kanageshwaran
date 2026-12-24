@@ -13,7 +13,7 @@ import { Badge } from "../components/ui/badge";
 import { supabase } from "../../lib/supabaseClient";
 import {
   fetchCoursesBySubject,
-  fetchCourseTools,
+  fetchToolsByCourseIds,
 } from "../../services/portfolioService";
 
 type SubjectRow = {
@@ -49,6 +49,7 @@ export function SubjectPage() {
     {},
   );
   const [loading, setLoading] = useState(true);
+  const [query, setQuery] = useState("");
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const safeSubjectId = useMemo(() => subjectId?.trim() ?? "", [subjectId]);
@@ -66,6 +67,7 @@ export function SubjectPage() {
       }
 
       setLoading(true);
+      setQuery("");
       setErrorMsg(null);
 
       /* 1) Subject */
@@ -102,22 +104,14 @@ export function SubjectPage() {
       /* 3) Tools per course */
       const toolsMap: Record<string, string[]> = {};
 
-      await Promise.all(
-        courseRows.map(async (course) => {
-          const toolsRes = await fetchCourseTools(course.id);
-
-          if (toolsRes.error) {
-            toolsMap[course.id] = [];
-            return;
+      if (courseRows.length) {
+        const toolsRes = await fetchToolsByCourseIds(courseRows.map(course => course.id));
+        if (!toolsRes.error) {
+          for (const row of (toolsRes.data ?? []) as CourseToolRow[]) {
+            (toolsMap[row.course_id] ??= []).push(row.tool);
           }
-
-          const rows = (toolsRes.data ?? []) as CourseToolRow[];
-
-          toolsMap[course.id] = rows
-            .sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0))
-            .map((r) => r.tool);
-        }),
-      );
+        }
+      }
 
       if (!mounted) return;
 
@@ -166,20 +160,26 @@ export function SubjectPage() {
 
         {/* Subject header */}
         <div className="mb-12">
-          <div className="text-5xl mb-4">{subject?.icon ?? "📘"}</div>
+          <div className="text-5xl mb-4">{subject?.icon ?? "ðŸ“˜"}</div>
           <h1 className="mb-4">{subject?.name}</h1>
           <p className="text-muted-foreground text-lg">
             {subject?.description}
           </p>
         </div>
 
-        <h2 className="mb-8">Courses</h2>
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <h2 className="font-semibold text-2xl">Courses</h2>
+          <div className="flex flex-wrap items-center gap-3">
+            <label htmlFor="course-search" className="text-sm text-muted-foreground">Find a course</label>
+            <input id="course-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Course name or term" className="min-h-11 max-w-full rounded-md border border-border bg-card px-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2" />
+          </div>
+        </div>
 
         {loading ? (
-          <div className="text-muted-foreground">Loading courses…</div>
+          <div className="text-muted-foreground">Loading coursesâ€¦</div>
         ) : (
           <div className="grid grid-cols-12 gap-8">
-            {courses.map((course) => {
+            {courses.filter(course => (course.name + " " + (course.term ?? "")).toLowerCase().includes(query.trim().toLowerCase())).map((course) => {
               const tools = (toolsByCourse[course.id] ?? []).slice(0, 3);
               const assignmentCount = course.assignment_count ?? 0;
 
@@ -235,9 +235,9 @@ export function SubjectPage() {
               );
             })}
 
-            {!courses.length && !errorMsg && (
+            {!courses.filter(course => (course.name+" "+(course.term??"")).toLowerCase().includes(query.trim().toLowerCase())).length && !errorMsg && (
               <div className="col-span-12 text-muted-foreground">
-                No courses found for this subject yet.
+                No matching courses found.
               </div>
             )}
           </div>

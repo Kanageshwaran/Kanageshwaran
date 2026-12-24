@@ -1,3 +1,5 @@
+import { lazy, Suspense, useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { Navbar } from "./components/Navbar";
@@ -14,95 +16,117 @@ import { ActivityPage } from "./pages/ActivityPage";
 import { ContactPage } from "./pages/ContactPage";
 
 
-import { Cisp300 } from "./courses/cisp300/Cisp300";
-import { Cisp310 } from "./courses/cisp310/Cisp310";
-import { Cisp360 } from "./courses/cisp360/Cisp360";
-import { Cisp401 } from "./courses/cisp401/Cisp401";
+const Cisp300 = lazy(() => import("./courses/cisp300/Cisp300").then(module => ({ default: module.Cisp300 })));
+const Cisp310 = lazy(() => import("./courses/cisp310/Cisp310").then(module => ({ default: module.Cisp310 })));
+const Cisp360 = lazy(() => import("./courses/cisp360/Cisp360").then(module => ({ default: module.Cisp360 })));
+const Cisp401 = lazy(() => import("./courses/cisp401/Cisp401").then(module => ({ default: module.Cisp401 })));
 
-import { Cisp430 } from "./courses/cisp430/Cisp430";
+const Cisp430 = lazy(() => import("./courses/cisp430/Cisp430").then(module => ({ default: module.Cisp430 })));
 
-import { Cisp440 } from "./courses/cisp440/Cisp440";
+const Cisp440 = lazy(() => import("./courses/cisp440/Cisp440").then(module => ({ default: module.Cisp440 })));
 
-import { Csc60 } from "./courses/csc60/Csc60";
+const Csc60 = lazy(() => import("./courses/csc60/Csc60").then(module => ({ default: module.Csc60 })));
 
-import { Csc130 } from "./courses/csc130/Csc130";
+const Csc130 = lazy(() => import("./courses/csc130/Csc130").then(module => ({ default: module.Csc130 })));
 
-import { Csc131 } from "./courses/csc131/Csc131";
+const Csc131 = lazy(() => import("./courses/csc131/Csc131").then(module => ({ default: module.Csc131 })));
 
-import { Csc133 } from "./courses/csc133/Csc133";
+const Csc133 = lazy(() => import("./courses/csc133/Csc133").then(module => ({ default: module.Csc133 })));
 
-import { Csc134 } from "./courses/csc134/Csc134";
+const Csc134 = lazy(() => import("./courses/csc134/Csc134").then(module => ({ default: module.Csc134 })));
 
-import { Csc135 } from "./courses/csc135/Csc135";
+const Csc135 = lazy(() => import("./courses/csc135/Csc135").then(module => ({ default: module.Csc135 })));
 
-import { Csc137 } from "./courses/csc137/Csc137";
+const Csc137 = lazy(() => import("./courses/csc137/Csc137").then(module => ({ default: module.Csc137 })));
 
-import { Csc138 } from "./courses/csc138/Csc138";
+const Csc138 = lazy(() => import("./courses/csc138/Csc138").then(module => ({ default: module.Csc138 })));
 
-import { Csc139 } from "./courses/csc139/Csc139";
+const Csc139 = lazy(() => import("./courses/csc139/Csc139").then(module => ({ default: module.Csc139 })));
 
-import { Csc148 } from "./courses/csc148/Csc148";
+const Csc148 = lazy(() => import("./courses/csc148/Csc148").then(module => ({ default: module.Csc148 })));
 
-import { Csc154 } from "./courses/csc154/Csc154";
+const Csc154 = lazy(() => import("./courses/csc154/Csc154").then(module => ({ default: module.Csc154 })));
 
-import { Csc163 } from "./courses/csc163/Csc163";
+const Csc163 = lazy(() => import("./courses/csc163/Csc163").then(module => ({ default: module.Csc163 })));
 
-import { Csc192 } from "./courses/csc192/Csc192";
+const Csc192 = lazy(() => import("./courses/csc192/Csc192").then(module => ({ default: module.Csc192 })));
 
-import { Csc193a } from "./courses/csc193a/Csc193a";
+const Csc193a = lazy(() => import("./courses/csc193a/Csc193a").then(module => ({ default: module.Csc193a })));
 
-import { Stat300 } from "./courses/stat300/Stat300";
+const Stat300 = lazy(() => import("./courses/stat300/Stat300").then(module => ({ default: module.Stat300 })));
 
-import { Stat50 } from "./courses/stat50/Stat50";
+const Stat50 = lazy(() => import("./courses/stat50/Stat50").then(module => ({ default: module.Stat50 })));
 
-import { Math372 } from "./courses/math372/Math372";
+const Math372 = lazy(() => import("./courses/math372/Math372").then(module => ({ default: module.Math372 })));
 
-import { Math400 } from "./courses/math400/Math400";
+const Math400 = lazy(() => import("./courses/math400/Math400").then(module => ({ default: module.Math400 })));
 
-import { Math401 } from "./courses/math401/Math401";
+const Math401 = lazy(() => import("./courses/math401/Math401").then(module => ({ default: module.Math401 })));
 
-import { Math402 } from "./courses/math402/Math402";
+const Math402 = lazy(() => import("./courses/math402/Math402").then(module => ({ default: module.Math402 })));
 
-import { Math410 } from "./courses/math410/Math410";
+const Math410 = lazy(() => import("./courses/math410/Math410").then(module => ({ default: module.Math410 })));
 
-import { Math420 } from "./courses/math420/Math420";
+const Math420 = lazy(() => import("./courses/math420/Math420").then(module => ({ default: module.Math420 })));
 
-import { Esl315 } from "./courses/esl315/Esl315";
+const Esl315 = lazy(() => import("./courses/esl315/Esl315").then(module => ({ default: module.Esl315 })));
 
-import { Esl55 } from "./courses/esl55/Esl55";
+const Esl55 = lazy(() => import("./courses/esl55/Esl55").then(module => ({ default: module.Esl55 })));
 
-import { Esl325 } from "./courses/esl325/Esl325";
+const Esl325 = lazy(() => import("./courses/esl325/Esl325").then(module => ({ default: module.Esl325 })));
 
-import { Esl350 } from "./courses/esl350/Esl350";
+const Esl350 = lazy(() => import("./courses/esl350/Esl350").then(module => ({ default: module.Esl350 })));
 
-import { Eslw340 } from "./courses/eslw340/Eslw340";
+const Eslw340 = lazy(() => import("./courses/eslw340/Eslw340").then(module => ({ default: module.Eslw340 })));
 
-import { Phys310 } from "./courses/phys310/Phys310";
+const Phys310 = lazy(() => import("./courses/phys310/Phys310").then(module => ({ default: module.Phys310 })));
 
-import { Phys350 } from "./courses/phys350/Phys350";
+const Phys350 = lazy(() => import("./courses/phys350/Phys350").then(module => ({ default: module.Phys350 })));
 
-import { Phys410 } from "./courses/phys410/Phys410";
+const Phys410 = lazy(() => import("./courses/phys410/Phys410").then(module => ({ default: module.Phys410 })));
 
-import { Chem310 } from "./courses/chem310/Chem310";
+const Chem310 = lazy(() => import("./courses/chem310/Chem310").then(module => ({ default: module.Chem310 })));
 
-import { Chem400 } from "./courses/chem400/Chem400";
+const Chem400 = lazy(() => import("./courses/chem400/Chem400").then(module => ({ default: module.Chem400 })));
 
-import { Comm301 } from "./courses/comm301/Comm301";
+const Comm301 = lazy(() => import("./courses/comm301/Comm301").then(module => ({ default: module.Comm301 })));
 
-import { Comm311 } from "./courses/comm311/Comm311";
+const Comm311 = lazy(() => import("./courses/comm311/Comm311").then(module => ({ default: module.Comm311 })));
 
-import { Comm321 } from "./courses/comm321/Comm321";
+const Comm321 = lazy(() => import("./courses/comm321/Comm321").then(module => ({ default: module.Comm321 })));
 
-import { Comm325 } from "./courses/comm325/Comm325";
+const Comm325 = lazy(() => import("./courses/comm325/Comm325").then(module => ({ default: module.Comm325 })));
 
-import { Artph300 } from "./courses/artph300/Artph300";
+const Artph300 = lazy(() => import("./courses/artph300/Artph300").then(module => ({ default: module.Artph300 })));
 
-import { Artnm328 } from "./courses/artnm328/Artnm328";
+const Artnm328 = lazy(() => import("./courses/artnm328/Artnm328").then(module => ({ default: module.Artnm328 })));
 
-import { Artph360 } from "./courses/artph360/Artph360";
+const Artph360 = lazy(() => import("./courses/artph360/Artph360").then(module => ({ default: module.Artph360 })));
+
+function NotFound() {
+  return <section className="portfolio-not-found"><p>404 / PAGE NOT FOUND</p><h1>This page isn't in the collection.</h1><p>Return to the homepage or browse the academic archive.</p><Link to="/">Back to homepage</Link> <Link to="/academic-work">Academic archive</Link></section>;
+}
 
 function AppShell() {
   const location = useLocation();
+  const previousPath=useRef(location.pathname);
+  useEffect(()=>{
+    const pageNames: Record<string,string> = {"/about":"About","/academic-work":"Academic archive","/activities":"Activities","/contact":"Contact","/settings":"Settings"};
+    const part=location.pathname.split("/").filter(Boolean);
+    const section=pageNames[location.pathname] ?? (part[0]==="course" ? part[1]?.toUpperCase() : part[0]==="subject" ? part[1]?.replace(/_/g," ") : part[0]==="activities" ? "Activity" : "");
+    document.title=(section?section+" | ":"")+"Kanageshwaran Dhakshinamoorthy | Portfolio";
+    const canonical=document.querySelector('link[rel="canonical"]');
+    canonical?.setAttribute("href","https://kanageshwaran.vercel.app"+location.pathname);
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content","https://kanageshwaran.vercel.app"+location.pathname);
+    if(location.hash){
+      const id=location.hash.slice(1);
+      if(id==="featured-work") requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:"start",behavior:"auto"}));
+    } else if(previousPath.current!==location.pathname){
+      window.scrollTo({top:0,behavior:"auto"});
+      document.getElementById("main-content")?.focus({preventScroll:true});
+    }
+    previousPath.current=location.pathname;
+  },[location.pathname,location.hash]);
 
   // Disable background only on Settings page
   const noBackground = location.pathname.startsWith("/settings");
@@ -113,8 +137,10 @@ function AppShell() {
         noBackground ? "" : "app-background"
       }`}
     >
+      <a href="#main-content" className="portfolio-skip">Skip to content</a>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
+        <Suspense fallback={<div className="portfolio-loading" role="status">Loading the selected page...</div>}>
         <Routes>
           <Route path="/" element={<Homepage />} />
           <Route path="/about" element={<AboutPage />} />
@@ -215,7 +241,9 @@ function AppShell() {
           <Route path="/activities/:activityId" element={<ActivityPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/settings" element={<SettingsPage />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
+        </Suspense>
       </main>
       <Footer />
     </div>
