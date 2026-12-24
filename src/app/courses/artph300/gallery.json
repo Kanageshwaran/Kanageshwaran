@@ -1,0 +1,341 @@
+{
+  "images": [
+    {
+      "id": "mountains",
+      "caption": "Earless Mountains",
+      "titleVerified": true,
+      "group": "exhibition",
+      "alt": "Snow-covered mountain ridge between dark granite cliffs beneath a pale blue sky.",
+      "width": 5000,
+      "height": 3334,
+      "variants": [
+        {
+          "file": "mountains-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 30912
+        },
+        {
+          "file": "mountains-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 102020
+        },
+        {
+          "file": "mountains-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "bytes": 230432
+        },
+        {
+          "file": "mountains-2400.webp",
+          "width": 2400,
+          "height": 1600,
+          "bytes": 416170
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "caption": "Long Lost Friend",
+      "titleVerified": true,
+      "group": "exhibition",
+      "alt": "A squirrel viewed from behind in sunlit grass, its rust-colored tail against a nearly black background.",
+      "width": 3334,
+      "height": 5000,
+      "variants": [
+        {
+          "file": "friend-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 44356
+        },
+        {
+          "file": "friend-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 130802
+        },
+        {
+          "file": "friend-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "bytes": 266626
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "caption": "Lonely Moon",
+      "titleVerified": true,
+      "group": "exhibition",
+      "alt": "The moon in a blue-gray sky above faint, out-of-focus branches.",
+      "width": 4000,
+      "height": 6000,
+      "variants": [
+        {
+          "file": "moon-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 4158
+        },
+        {
+          "file": "moon-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 12054
+        },
+        {
+          "file": "moon-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "bytes": 28282
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "caption": "A domed building, framed vertically.",
+      "titleVerified": false,
+      "group": "print",
+      "alt": "Black-and-white vertical view of a domed building with columns and a dark foreground.",
+      "width": 1499,
+      "height": 2098,
+      "variants": [
+        {
+          "file": "architecture-480.webp",
+          "width": 480,
+          "height": 672,
+          "bytes": 19530
+        },
+        {
+          "file": "architecture-960.webp",
+          "width": 960,
+          "height": 1344,
+          "bytes": 46888
+        },
+        {
+          "file": "architecture-1499.webp",
+          "width": 1499,
+          "height": 2098,
+          "bytes": 88790
+        }
+      ]
+    },
+    {
+      "id": "wheel",
+      "caption": "A wheel, spokes and motion.",
+      "titleVerified": false,
+      "group": "print",
+      "alt": "Black-and-white close view of a bicycle wheel and spokes with soft curved shapes behind it.",
+      "width": 2111,
+      "height": 2956,
+      "variants": [
+        {
+          "file": "wheel-480.webp",
+          "width": 480,
+          "height": 672,
+          "bytes": 19522
+        },
+        {
+          "file": "wheel-960.webp",
+          "width": 960,
+          "height": 1344,
+          "bytes": 50962
+        },
+        {
+          "file": "wheel-1600.webp",
+          "width": 1600,
+          "height": 2240,
+          "bytes": 105908
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "caption": "A doll in a reflective window.",
+      "titleVerified": false,
+      "group": "print",
+      "alt": "Black-and-white still life of a seated doll seen through a reflective window, framed by diagonal bars.",
+      "width": 1362,
+      "height": 1907,
+      "variants": [
+        {
+          "file": "window-480.webp",
+          "width": 480,
+          "height": 672,
+          "bytes": 15496
+        },
+        {
+          "file": "window-960.webp",
+          "width": 960,
+          "height": 1344,
+          "bytes": 33826
+        },
+        {
+          "file": "window-1362.webp",
+          "width": 1362,
+          "height": 1907,
+          "bytes": 55928
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "caption": "A place study in selective focus.",
+      "titleVerified": false,
+      "group": "study",
+      "alt": "Black-and-white street view of a stepped white tower beyond parked cars, framed by trees and a dark roof edge.",
+      "width": 10500,
+      "height": 7026,
+      "variants": [
+        {
+          "file": "place-480.webp",
+          "width": 480,
+          "height": 321,
+          "bytes": 26396
+        },
+        {
+          "file": "place-960.webp",
+          "width": 960,
+          "height": 642,
+          "bytes": 55542
+        },
+        {
+          "file": "place-1600.webp",
+          "width": 1600,
+          "height": 1071,
+          "bytes": 105772
+        }
+      ]
+    }
+  ],
+  "scans": [
+    {
+      "id": "contact-01",
+      "caption": "Film scan 01",
+      "alt": "Black-and-white film scan: Raindrops on glass with a dark diagonal shape and a soft background.",
+      "width": 412,
+      "height": 264,
+      "variants": [
+        {
+          "file": "contact-01-160.webp",
+          "width": 160,
+          "height": 103,
+          "bytes": 2354
+        },
+        {
+          "file": "contact-01-320.webp",
+          "width": 320,
+          "height": 205,
+          "bytes": 6822
+        }
+      ]
+    },
+    {
+      "id": "contact-02",
+      "caption": "Film scan 02",
+      "alt": "Black-and-white film scan: A narrow passage lit by strings of small lights, with distant silhouettes.",
+      "width": 412,
+      "height": 264,
+      "variants": [
+        {
+          "file": "contact-02-160.webp",
+          "width": 160,
+          "height": 103,
+          "bytes": 3452
+        },
+        {
+          "file": "contact-02-320.webp",
+          "width": 320,
+          "height": 205,
+          "bytes": 9184
+        }
+      ]
+    },
+    {
+      "id": "contact-03",
+      "caption": "Film scan 03",
+      "alt": "Black-and-white film scan: Empty outdoor tables and chairs beside a railing and misty trees.",
+      "width": 418,
+      "height": 264,
+      "variants": [
+        {
+          "file": "contact-03-160.webp",
+          "width": 160,
+          "height": 101,
+          "bytes": 3804
+        },
+        {
+          "file": "contact-03-320.webp",
+          "width": 320,
+          "height": 202,
+          "bytes": 10070
+        }
+      ]
+    },
+    {
+      "id": "contact-04",
+      "caption": "Film scan 04",
+      "alt": "Black-and-white film scan: A long indoor table leading toward a glass doorway.",
+      "width": 410,
+      "height": 269,
+      "variants": [
+        {
+          "file": "contact-04-160.webp",
+          "width": 160,
+          "height": 105,
+          "bytes": 3196
+        },
+        {
+          "file": "contact-04-320.webp",
+          "width": 320,
+          "height": 210,
+          "bytes": 8750
+        }
+      ]
+    },
+    {
+      "id": "contact-05",
+      "caption": "Film scan 05",
+      "alt": "Black-and-white film scan: A low viewpoint across grass toward a softly focused building.",
+      "width": 419,
+      "height": 266,
+      "variants": [
+        {
+          "file": "contact-05-160.webp",
+          "width": 160,
+          "height": 102,
+          "bytes": 1994
+        },
+        {
+          "file": "contact-05-320.webp",
+          "width": 320,
+          "height": 203,
+          "bytes": 4668
+        }
+      ]
+    },
+    {
+      "id": "contact-06",
+      "caption": "Film scan 06",
+      "alt": "Black-and-white film scan: A camera resting on a cut tree stump with a soft background.",
+      "width": 419,
+      "height": 269,
+      "variants": [
+        {
+          "file": "contact-06-160.webp",
+          "width": 160,
+          "height": 103,
+          "bytes": 3400
+        },
+        {
+          "file": "contact-06-320.webp",
+          "width": 320,
+          "height": 205,
+          "bytes": 8664
+        }
+      ]
+    }
+  ]
+}
