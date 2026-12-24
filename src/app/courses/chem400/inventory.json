@@ -1,0 +1,1959 @@
+[
+  {
+    "path": "education-experiment-hess helping notes.pdf",
+    "topic": "A reaction can take another route",
+    "kind": "Reference reading",
+    "summary": "Supporting Hess’s-law reading/notes; a reference alongside the student’s Experiment 9 results, not another submitted experiment.",
+    "public": true,
+    "bytes": 884391,
+    "sha256": "4cff13237720490b2b0809fc14c00eedc493adcc26e34f41453e0c29ad991075",
+    "pages": 13,
+    "asset": "001.pdf"
+  },
+  {
+    "path": "exp 1/Answer Exp AThickness of a Metal Sheet.pdf",
+    "topic": "An invisible dimension",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for An invisible dimension: Answer Exp AThickness of a Metal Sheet.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 3194453,
+    "sha256": "a261e1e681483b290a9f8901c549a1d690a1bb94dbf8325fa157b7ba64309fbf",
+    "pages": 10,
+    "asset": "002.pdf"
+  },
+  {
+    "path": "exp 1/Exp 01 Volume and Density measurements  Spring 2022.pdf",
+    "topic": "Measure the same object twice",
+    "kind": "Course handout",
+    "summary": "Instructor lab handout for Measure the same object twice. Objectives and prompts are reference material, not evidence of a completed report by themselves.",
+    "public": true,
+    "bytes": 163327,
+    "sha256": "03ba9946136b1f465ff0bc408734651351a96fa8adc92cfa19bcfe03daf08b1d",
+    "pages": 7,
+    "asset": "003.pdf"
+  },
+  {
+    "path": "exp 1/Exp A Thickness of a metal sheet Spring 2022.pdf",
+    "topic": "An invisible dimension",
+    "kind": "Course handout",
+    "summary": "Instructor lab handout for An invisible dimension. Objectives and prompts are reference material, not evidence of a completed report by themselves.",
+    "public": true,
+    "bytes": 183958,
+    "sha256": "9268eab6af6953f1290b54565f95c5cc736b12960be4d01692ea188980e33ffb",
+    "pages": 7,
+    "asset": "004.pdf"
+  },
+  {
+    "path": "exp 1/Experiment #I.pdf",
+    "topic": "Measure the same object twice",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Measure the same object twice: Experiment #I.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 2675192,
+    "sha256": "f000c437f556ff0b5b8f8d468a233eabe762522d77fb01d4d142f9288a740461",
+    "pages": 8,
+    "asset": "005.pdf"
+  },
+  {
+    "path": "exp 1/Experiment 1 Data Set 9[1910].pdf",
+    "topic": "Measure the same object twice",
+    "kind": "Assigned data",
+    "summary": "Supplied Data Set 9: cone dimensions, egg properties and other measurements used for the Experiment 1 calculations. Values are assigned, not relabeled as personally collected.",
+    "public": true,
+    "bytes": 71007,
+    "sha256": "8d251927ee4d25c650de7dc9a6dba5dbf65398b26ed0ceecc066d131bec5fc1c",
+    "pages": 1,
+    "asset": "006.pdf"
+  },
+  {
+    "path": "exp 10/Data Experiment #10.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Light becomes an energy ledger: Data Experiment #10.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 321339,
+    "sha256": "0b59cbf98cabb5af3e7f6358e4bbcba1c3de73bce0cce14ef38b06f85e6ca4fe",
+    "pages": 1,
+    "asset": "007.pdf"
+  },
+  {
+    "path": "exp 10/Exp 10 data.xlsx",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Source workbook",
+    "summary": "Original workbook for Light becomes an energy ledger: Sheet1 (13 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 35182,
+    "sha256": "866843f073b7dbb10e0be7a00b4672f6bb15469b14c0686957681ead951a9fc0",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 13,
+        "cols": 2
+      }
+    ],
+    "asset": "008.xlsx"
+  },
+  {
+    "path": "exp 10/data analysis.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student calculation pages",
+    "summary": "Calculation/analysis pages for Light becomes an energy ledger. Original handwriting, calculations and unresolved discrepancies are preserved.",
+    "public": true,
+    "bytes": 2486472,
+    "sha256": "d6cad3e5aa36945664f3ca68bf3c0991b0a0a121883e6d9ec72417090262f665",
+    "pages": 6,
+    "asset": "009.pdf"
+  },
+  {
+    "path": "exp 10/exp 10 charts final.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: exp 10 charts final.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 258812,
+    "sha256": "c273744214b7dfffd6d83aa4d3b0bd4e559cfb529f8afd7e66fb7822aa6accb1",
+    "pages": 4,
+    "asset": "010.pdf"
+  },
+  {
+    "path": "exp 10/exp 10 final report.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Light becomes an energy ledger: exp 10 final report.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 4439071,
+    "sha256": "0c85a2446f8722342625b94a81977b01ca91160394f6e82bcb9eea8977ed18b2",
+    "pages": 19,
+    "asset": "011.pdf"
+  },
+  {
+    "path": "exp 10/exponential chart.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: exponential chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 73520,
+    "sha256": "c8aac05c6b283fbacff79cf2942ff933466e6c6f686fbbc58d0b6e7b5c24ec9d",
+    "pages": 1,
+    "asset": "012.pdf"
+  },
+  {
+    "path": "exp 10/linear chart.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: linear chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 69294,
+    "sha256": "8bca800b58ebc1b0c6038e273d51eccc7d50f71c70c6a31b0620659366e7932a",
+    "pages": 1,
+    "asset": "013.pdf"
+  },
+  {
+    "path": "exp 10/logrithmic chart.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: logrithmic chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 73849,
+    "sha256": "a9f27ee87ec2ce9397ddc22275b70470172dde6580a3d0f9ceea4f82af2e6854",
+    "pages": 1,
+    "asset": "014.pdf"
+  },
+  {
+    "path": "exp 10/polynomial chart.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: polynomial chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 73653,
+    "sha256": "e6dae1a21f6d49b190ae368d1bf39e8d2e43b6feb3d2c88a2a1e9f9b9c1ff6f9",
+    "pages": 1,
+    "asset": "015.pdf"
+  },
+  {
+    "path": "exp 10/prelab- linear chart.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: prelab- linear chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 65974,
+    "sha256": "f7f8da9b4e167310338d02002fce747efa716b48b75a2e9ffec355905bf988a2",
+    "pages": 1,
+    "asset": "016.pdf"
+  },
+  {
+    "path": "exp 10/prelab- linear chart_merged final.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: prelab- linear chart_merged final.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 122569,
+    "sha256": "3c504a1ae13cf56b23a10878ba6e1843453d0ffecd05556abefff9b3f32e783d",
+    "pages": 2,
+    "asset": "017.pdf"
+  },
+  {
+    "path": "exp 10/prelab- polynomial chart.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student chart",
+    "summary": "Exported chart for Light becomes an energy ledger: prelab- polynomial chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 71160,
+    "sha256": "a8764244a5f8a099c80e26d90631cd141ce90047aee9f80af4df011d0f2248db",
+    "pages": 1,
+    "asset": "018.pdf"
+  },
+  {
+    "path": "exp 10/prelab.xlsx",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Source workbook",
+    "summary": "Original workbook for Light becomes an energy ledger: Sheet1 (7 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 22680,
+    "sha256": "e90b7f397b7e4e315c5a7206cddd0b019745ad709a3cf627b429680a22bd797b",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 7,
+        "cols": 2
+      }
+    ],
+    "asset": "019.xlsx"
+  },
+  {
+    "path": "exp 10/summary table and conclusion.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student summary",
+    "summary": "Summary table and conclusion for Light becomes an energy ledger. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 49699,
+    "sha256": "afef2490763a89015906f43eaa1570ea39bc8956bc0a2d04879c3ae9d3ea1a99",
+    "pages": 2,
+    "asset": "020.pdf"
+  },
+  {
+    "path": "exp 10/supplemental and conclusion.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Light becomes an energy ledger: supplemental and conclusion.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 1162688,
+    "sha256": "4f002bc59255e2f02be68b3b0407bc08f312d24ff3b46e2245ae7371b6d5ba25",
+    "pages": 3,
+    "asset": "021.pdf"
+  },
+  {
+    "path": "exp 11/Green data.csv",
+    "topic": "Read the light that is missing",
+    "kind": "Instrument export",
+    "summary": "Spectrometer export for Green: wavelength, absorbance, transmittance and instrument metadata. The graph retains all 2141 numeric wavelength/absorbance rows.",
+    "public": true,
+    "bytes": 56984,
+    "sha256": "441c99c9fa6133fa441a0571c1faaa6992085f2ca69b3790757b1c0060b94a98",
+    "asset": "022.csv"
+  },
+  {
+    "path": "exp 11/Summary Table and conclusion.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student summary",
+    "summary": "Summary table and conclusion for Read the light that is missing. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 14199,
+    "sha256": "6a744eb0ce9628a2cc81dcbc8d4a5edd924d5084d7a542c52250ec9e349cf95f",
+    "pages": 1,
+    "asset": "023.pdf"
+  },
+  {
+    "path": "exp 11/blue chart final.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: blue chart final.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 183063,
+    "sha256": "d716d5ec9e1c47f55d7362f4b70c58a79af1e873b57f5204559e1fd65a66607f",
+    "pages": 1,
+    "asset": "024.pdf"
+  },
+  {
+    "path": "exp 11/blue chart initial.xlsx",
+    "topic": "Read the light that is missing",
+    "kind": "Source workbook",
+    "summary": "Original workbook for Read the light that is missing: blue data (2142 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 107381,
+    "sha256": "bb9c361fe8249519da00166d2fd84f644abc104ccd7008fd252bc771fd026be1",
+    "sheets": [
+      {
+        "name": "blue data",
+        "rows": 2142,
+        "cols": 8
+      }
+    ],
+    "asset": "025.xlsx"
+  },
+  {
+    "path": "exp 11/blue data.csv",
+    "topic": "Read the light that is missing",
+    "kind": "Instrument export",
+    "summary": "Spectrometer export for blue: wavelength, absorbance, transmittance and instrument metadata. The graph retains all 2141 numeric wavelength/absorbance rows.",
+    "public": true,
+    "bytes": 57220,
+    "sha256": "c243a1c3d576af939df7053f818e5953028e4b0b5213ad3cd1e0b3fc437656b6",
+    "asset": "026.csv"
+  },
+  {
+    "path": "exp 11/exp 11 final.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Read the light that is missing: exp 11 final.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 2967716,
+    "sha256": "28aad4e3a8437f2607b88ee0703fab040961180877f234867fe27f891eca07ff",
+    "pages": 14,
+    "asset": "027.pdf"
+  },
+  {
+    "path": "exp 11/exp 11 title-data_analysis.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Read the light that is missing: exp 11 title-data_analysis.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 2961273,
+    "sha256": "9088218881ac0bfdf85c6e60ec2faa3192f669c1e79cc6faa25a9fd2a1a1dd5a",
+    "pages": 13,
+    "asset": "028.pdf"
+  },
+  {
+    "path": "exp 11/green chart.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: green chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 183586,
+    "sha256": "ab471540c75722521c772572fb83d97a32bb62506ae860f06a721d22c5975e0f",
+    "pages": 1,
+    "asset": "029.pdf"
+  },
+  {
+    "path": "exp 11/part A data.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Read the light that is missing: part A data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 381586,
+    "sha256": "362809777faa4105e16372b1a4129f0a34f304df355ce97f2785173409c2de3d",
+    "pages": 1,
+    "asset": "030.pdf"
+  },
+  {
+    "path": "exp 11/part B data.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Read the light that is missing: part B data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 522390,
+    "sha256": "5e9d06cd34a007ede59507cc0f944044d9dc45e6eaa45d2e5a175870e3ed7ae7",
+    "pages": 3,
+    "asset": "031.pdf"
+  },
+  {
+    "path": "exp 11/part C data.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Read the light that is missing: part C data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 346823,
+    "sha256": "a9fed9502d3ac8ff27a5e8fde28eee21a744acb029a770f78f6506637215bf70",
+    "pages": 2,
+    "asset": "032.pdf"
+  },
+  {
+    "path": "exp 11/part D Absorbance vs concenration (M).pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: part D Absorbance vs concenration (M).pdf. A representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 59554,
+    "sha256": "910a9ba76976624fba34b5e015df546879b95d3c426be7449131619cbfcd61ee",
+    "pages": 1,
+    "asset": "033.pdf"
+  },
+  {
+    "path": "exp 11/part D Absorbance vs concenration (ppm).pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: part D Absorbance vs concenration (ppm).pdf. A representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 62861,
+    "sha256": "259b912c20ae58ad76337d27f1069cc025a46e00be48a8a12be7ba5683c24101",
+    "pages": 1,
+    "asset": "034.pdf"
+  },
+  {
+    "path": "exp 11/part D data.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Read the light that is missing: part D data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 108265,
+    "sha256": "4b7d2f5f8f9658772531c6d2598ee7d4054950001b5e7ca0edf01611d8d03156",
+    "pages": 2,
+    "asset": "035.pdf"
+  },
+  {
+    "path": "exp 11/part E data analysis.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student calculation pages",
+    "summary": "Calculation/analysis pages for Read the light that is missing. Original handwriting, calculations and unresolved discrepancies are preserved.",
+    "public": true,
+    "bytes": 360353,
+    "sha256": "6ee5f85e34c2ef8fe572cf3642d68e7b1ee136aa477f8f5d824c2c28728f8776",
+    "pages": 1,
+    "asset": "036.pdf"
+  },
+  {
+    "path": "exp 11/part d and e data.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Read the light that is missing: part d and e data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 764696,
+    "sha256": "b41396429502546f1591d6e0092fecdf87605a9998eaa163745fb3b95777ccf8",
+    "pages": 2,
+    "asset": "037.pdf"
+  },
+  {
+    "path": "exp 11/prelab.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Prelab work",
+    "summary": "Prelab pages for Read the light that is missing. Preparation work is retained separately from measured data and final analysis.",
+    "public": true,
+    "bytes": 433865,
+    "sha256": "2194c0dfbd9f8e2f07264102f3c06c1774a32c80d49d53c372e94e51eb3a4d13",
+    "pages": 1,
+    "asset": "038.pdf"
+  },
+  {
+    "path": "exp 11/purpe chart.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: purpe chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 177764,
+    "sha256": "77c0f4aef63e2bf4887914b2a26fe0b4b558f121e171c728ad0f472b57c92ba5",
+    "pages": 1,
+    "asset": "039.pdf"
+  },
+  {
+    "path": "exp 11/purple data.xlsx",
+    "topic": "Read the light that is missing",
+    "kind": "Source workbook",
+    "summary": "Original workbook for Read the light that is missing: Untitled 1(2268) (2142 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 67817,
+    "sha256": "aef991fffa204a861c8d253f4e79cb6b10d0ac23c8e4be6171399359f84ee2a6",
+    "sheets": [
+      {
+        "name": "Untitled 1(2268)",
+        "rows": 2142,
+        "cols": 8
+      }
+    ],
+    "asset": "040.xlsx"
+  },
+  {
+    "path": "exp 11/red chart.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: red chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 181972,
+    "sha256": "a507214b43cd598064133a543981e5b9859a41a0d37f0a1c373561a79ff74959",
+    "pages": 1,
+    "asset": "041.pdf"
+  },
+  {
+    "path": "exp 11/red data.csv",
+    "topic": "Read the light that is missing",
+    "kind": "Instrument export",
+    "summary": "Spectrometer export for red: wavelength, absorbance, transmittance and instrument metadata. The graph retains all 2141 numeric wavelength/absorbance rows.",
+    "public": true,
+    "bytes": 56729,
+    "sha256": "8b720f7929095aef955bddd076d718bf233e96404a44dd121df7151c99d6c591",
+    "asset": "042.csv"
+  },
+  {
+    "path": "exp 11/yellow chart.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student chart",
+    "summary": "Exported chart for Read the light that is missing: yellow chart.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 179595,
+    "sha256": "d9c9960d0d0ee329de99e78fab84ce1600e53dd7d22ed8facce7ed58f11cf967",
+    "pages": 1,
+    "asset": "043.pdf"
+  },
+  {
+    "path": "exp 11/yellow data.csv",
+    "topic": "Read the light that is missing",
+    "kind": "Instrument export",
+    "summary": "Spectrometer export for yellow: wavelength, absorbance, transmittance and instrument metadata. The graph retains all 2141 numeric wavelength/absorbance rows.",
+    "public": true,
+    "bytes": 57113,
+    "sha256": "2c483ab36845ce2daab17cb6fa279a7e0db5c209fda87da90347b08a0ac24595",
+    "asset": "044.csv"
+  },
+  {
+    "path": "exp 11/yellow data.xlsx",
+    "topic": "Read the light that is missing",
+    "kind": "Source workbook",
+    "summary": "Original workbook for Read the light that is missing: yellow data (2142 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 106802,
+    "sha256": "7e2096a822d9a98dd3ad0253d0dd1839e46e9fc9212d56c1b3bd88d28c1b35c3",
+    "sheets": [
+      {
+        "name": "yellow data",
+        "rows": 2142,
+        "cols": 8
+      }
+    ],
+    "asset": "045.xlsx"
+  },
+  {
+    "path": "exp 11 final.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Read the light that is missing: exp 11 final.pdf. Original observations, calculations, answers and incomplete fields remain unchanged. Exact byte duplicate of exp 11/exp 11 final.pdf; one installed asset serves both inventory records.",
+    "public": true,
+    "bytes": 2967716,
+    "sha256": "28aad4e3a8437f2607b88ee0703fab040961180877f234867fe27f891eca07ff",
+    "pages": 14,
+    "asset": "027.pdf",
+    "duplicateOf": "exp 11/exp 11 final.pdf"
+  },
+  {
+    "path": "exp 12/Experiment #12.pdf",
+    "topic": "An electron budget on paper",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for An electron budget on paper: Experiment #12.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 2309579,
+    "sha256": "9096c8b2d889e255294dec98632df00a41b4750cf7a4ea9d432acef112a0a5f9",
+    "pages": 8,
+    "asset": "047.pdf"
+  },
+  {
+    "path": "exp 13/Experiment 13.pdf",
+    "topic": "From the page into space",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for From the page into space: Experiment 13.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 2744177,
+    "sha256": "b49816cab4762de85ac39312f9f3914d46845e8ae2be8527bbf329ec2eadf820",
+    "pages": 10,
+    "asset": "048.pdf"
+  },
+  {
+    "path": "exp 14/Summary Table and conclusion.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student summary",
+    "summary": "Summary table and conclusion for A plateau with a question. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 87760,
+    "sha256": "b327716e17dc16ce07e03c502a65db0ec21632e5beb5531b40e01d54b3e56498",
+    "pages": 2,
+    "asset": "049.pdf"
+  },
+  {
+    "path": "exp 14/Summary Table.docx",
+    "topic": "A plateau with a question",
+    "kind": "Student summary",
+    "summary": "Summary table for A plateau with a question. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 14924,
+    "sha256": "010e27909bc129062b6858c4cc918bc7ea769fa48900919a17e284bd9160e0d2",
+    "asset": "050.docx"
+  },
+  {
+    "path": "exp 14/data analysis.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student calculation pages",
+    "summary": "Calculation/analysis pages for A plateau with a question. Original handwriting, calculations and unresolved discrepancies are preserved.",
+    "public": true,
+    "bytes": 1237451,
+    "sha256": "57eb701f04716583e383c1d59d1de7b7824f1cf67acc648503ef8c0e53b85558",
+    "pages": 3,
+    "asset": "051.pdf"
+  },
+  {
+    "path": "exp 14/data.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Data record",
+    "summary": "Source data/table pages for A plateau with a question: data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 504678,
+    "sha256": "e5bec7c3a20772a2c9925f8b4f23eedec724d7a2beab88e30a38ccc1fe8da709",
+    "pages": 1,
+    "asset": "052.pdf"
+  },
+  {
+    "path": "exp 14/excel data/part A/part A trial 1 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2394) (1500 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 121003,
+    "sha256": "05be25d31c779b1f29a3d4c179bdff83c8fc7182b9ed75e5297ae6da2df4eb78",
+    "sheets": [
+      {
+        "name": "ExportedData(2394)",
+        "rows": 1500,
+        "cols": 6
+      }
+    ],
+    "asset": "053.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part A/part A trial 2 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2393) (1500 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 59689,
+    "sha256": "d7e46e67f2b68be7aa3b233875b35bcae05da77a6b887d2883cb134db1dfcdb3",
+    "sheets": [
+      {
+        "name": "ExportedData(2393)",
+        "rows": 1500,
+        "cols": 3
+      }
+    ],
+    "asset": "054.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part A/part A trial 3 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2392) (1158 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 50534,
+    "sha256": "39d1f0a96fe7b96e60125e3e176e275ef87fdfcf888c70d7a302fc1d794a1cee",
+    "sheets": [
+      {
+        "name": "ExportedData(2392)",
+        "rows": 1158,
+        "cols": 3
+      }
+    ],
+    "asset": "055.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part B/part B combined data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: Sheet1 (1493 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 93099,
+    "sha256": "09d3a17bb4a50184b554b3d6d7f303019691757f04c0cfb0e7a426a594e6657b",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 1493,
+        "cols": 8
+      }
+    ],
+    "asset": "056.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part B/part B trail 1 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2391) (1493 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 60195,
+    "sha256": "a7d7821c47b97419911e35f12273bf4a1b54e9f808e0f9559f271abf0375a134",
+    "sheets": [
+      {
+        "name": "ExportedData(2391)",
+        "rows": 1493,
+        "cols": 3
+      }
+    ],
+    "asset": "057.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part B/part B trail 2 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2390) (1457 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 59264,
+    "sha256": "92aaa78446fd2550d5242cdea50bc927d1e21f49b3f1981cffc183a8e53ac783",
+    "sheets": [
+      {
+        "name": "ExportedData(2390)",
+        "rows": 1457,
+        "cols": 3
+      }
+    ],
+    "asset": "058.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part B/part B trail 3 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2389) (994 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 46238,
+    "sha256": "66d43a1e1efe67665b1c45c8e343076a6f3e48fad9885967d43d4a89639ebcc2",
+    "sheets": [
+      {
+        "name": "ExportedData(2389)",
+        "rows": 994,
+        "cols": 3
+      }
+    ],
+    "asset": "059.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part C/part C combined data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: Sheet1 (1473 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 93111,
+    "sha256": "0065c2d47dfd4adf63eceb594cc39e3b536d4c0771dfc76f049861b82727eec8",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 1473,
+        "cols": 8
+      }
+    ],
+    "asset": "060.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part C/part C trail 1 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2402) (1473 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 59649,
+    "sha256": "94f386b30e503e655698db804acbcbc3ea1d73ab8d0f0849df7435e6a0e05db2",
+    "sheets": [
+      {
+        "name": "ExportedData(2402)",
+        "rows": 1473,
+        "cols": 3
+      }
+    ],
+    "asset": "061.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part C/part C trail 2 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2401) (1464 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 59915,
+    "sha256": "e8a96acc431732880042f907c578f3055db2272f7efb3e39a3d75e653f5a0331",
+    "sheets": [
+      {
+        "name": "ExportedData(2401)",
+        "rows": 1464,
+        "cols": 3
+      }
+    ],
+    "asset": "062.xlsx"
+  },
+  {
+    "path": "exp 14/excel data/part C/part C trail 3 data.xlsx",
+    "topic": "A plateau with a question",
+    "kind": "Source workbook",
+    "summary": "Original workbook for A plateau with a question: ExportedData(2405) (1127 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 49651,
+    "sha256": "4d4c860c9337022c178a07adfaad4f0eec16bd0bf2c61af277549ad45d0e7dee",
+    "sheets": [
+      {
+        "name": "ExportedData(2405)",
+        "rows": 1127,
+        "cols": 3
+      }
+    ],
+    "asset": "063.xlsx"
+  },
+  {
+    "path": "exp 14/exp 14 final report.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for A plateau with a question: exp 14 final report.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 3487495,
+    "sha256": "2fe43b2c1c263c2e143ab1e4d6db35e17f5a22aeb1dc2f27d9597cc83b130e85",
+    "pages": 12,
+    "asset": "064.pdf"
+  },
+  {
+    "path": "exp 14/final graphs and data/part A Graph final.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part A Graph final.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 261726,
+    "sha256": "073e6fd033ce591e5b75a0b368a35bafc7f1fce277c40d7f0a9c0017a204063d",
+    "pages": 1,
+    "asset": "065.pdf"
+  },
+  {
+    "path": "exp 14/final graphs and data/part B Graph final.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part B Graph final.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 267955,
+    "sha256": "2ff918d2b1787355a28f24f8fabe88fca28145c05579089be3788300e02a6169",
+    "pages": 1,
+    "asset": "066.pdf"
+  },
+  {
+    "path": "exp 14/final graphs and data/part C Graph final.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part C Graph final.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 270071,
+    "sha256": "83b5e635d6d4330d407709fff5b5e6c1e6a39d9c339749a0e1f4101fc69b2f61",
+    "pages": 1,
+    "asset": "067.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part A/part A trail 2 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part A trail 2 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 124402,
+    "sha256": "bd325547ccd509d8fdc3e277652382b6b1ad90e4d3495813e0db0617fe3ab5e5",
+    "pages": 1,
+    "asset": "068.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part A/part A trail 3 gragh.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part A trail 3 gragh.pdf. A representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 110374,
+    "sha256": "23dc85b8a5291e513c430663c6bb242c1d6eddfcb5a2d73ba15da8571a0ffa7d",
+    "pages": 1,
+    "asset": "069.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part A/part A trial 1 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part A trial 1 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 121393,
+    "sha256": "cf2aee7a0a7d5c263af7720020da90cd4943e80a65919cf6c3606f56b97c9e82",
+    "pages": 1,
+    "asset": "070.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part B/part B trail 1 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part B trail 1 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 124348,
+    "sha256": "2dad58fdb135d7d679c1ad5879d707cc3541757c849ea963de596020c4b84b02",
+    "pages": 1,
+    "asset": "071.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part B/part B trail 2 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part B trail 2 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 122883,
+    "sha256": "2800200925cad662765b6887dd7d8076f9313a153f676462e2c22116d252cdb5",
+    "pages": 1,
+    "asset": "072.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part B/part B trail 3 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part B trail 3 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 100762,
+    "sha256": "f4993352329e1873059fb119487bcba908ba75922e60cd323dc68bdc08f4f889",
+    "pages": 1,
+    "asset": "073.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part C/part C trail 1 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part C trail 1 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 122624,
+    "sha256": "bb83e132ed6fde29b6e24af9176f43a2201f5802edacd12f1aea29c9e3b8804a",
+    "pages": 1,
+    "asset": "074.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part C/part C trail 2 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part C trail 2 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 122184,
+    "sha256": "cc9f02d460e110616168643a455d0b8fd210afb82a5fcb032b9e8e675c32048a",
+    "pages": 1,
+    "asset": "075.pdf"
+  },
+  {
+    "path": "exp 14/graphs/part C/part C trail 3 graph.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Student chart",
+    "summary": "Exported chart for A plateau with a question: part C trail 3 graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 108135,
+    "sha256": "e6eb496ac478a1e48095b8d0e9dee76885c0f7e195e35330797b2250e4c914ba",
+    "pages": 1,
+    "asset": "076.pdf"
+  },
+  {
+    "path": "exp 14/prelab.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Prelab work",
+    "summary": "Prelab pages for A plateau with a question. Preparation work is retained separately from measured data and final analysis.",
+    "public": true,
+    "bytes": 841917,
+    "sha256": "2bea60ce996b5f694149fe6997482e4b28e90b02409798dd97e6ca1ac49e7df7",
+    "pages": 2,
+    "asset": "077.pdf"
+  },
+  {
+    "path": "exp 15/Summary table and conclusion.pdf",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Student summary",
+    "summary": "Summary table and conclusion for Measure what the tablet neutralized. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 72465,
+    "sha256": "6ed05d8d0f3f525bc8ccd808dd93a8fb356283a1465e8a1d840b77bc9b42419d",
+    "pages": 2,
+    "asset": "078.pdf"
+  },
+  {
+    "path": "exp 15/Summary table for results.docx",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Student summary",
+    "summary": "Summary table for Measure what the tablet neutralized. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 16359,
+    "sha256": "c4d6c33a56678efea9c0f2257646aca4724392f7908037ce66af36513be88b47",
+    "asset": "079.docx"
+  },
+  {
+    "path": "exp 15/data analysis.pdf",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Student calculation pages",
+    "summary": "Calculation/analysis pages for Measure what the tablet neutralized. Original handwriting, calculations and unresolved discrepancies are preserved.",
+    "public": true,
+    "bytes": 3348672,
+    "sha256": "665b70cd7caf0f9f148cd277d8cc8d920f03737636821fbb8a9e985787ba3c9b",
+    "pages": 7,
+    "asset": "080.pdf"
+  },
+  {
+    "path": "exp 15/data.pdf",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Data record",
+    "summary": "Source data/table pages for Measure what the tablet neutralized: data.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 2019063,
+    "sha256": "2da7839ad56e7c3c5c548fb6916530d8571259181666a053a9e6c88d2f7f688a",
+    "pages": 4,
+    "asset": "081.pdf"
+  },
+  {
+    "path": "exp 15/exp 15 fianl lab report.pdf",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Measure what the tablet neutralized: exp 15 fianl lab report.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 6361287,
+    "sha256": "9b63eb05ae493ee3dcf3a57247138e5f4739d69914ba553057a308386c67861b",
+    "pages": 16,
+    "asset": "082.pdf"
+  },
+  {
+    "path": "exp 15/pre lab.pdf",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Prelab work",
+    "summary": "Prelab pages for Measure what the tablet neutralized. Preparation work is retained separately from measured data and final analysis.",
+    "public": true,
+    "bytes": 885230,
+    "sha256": "ad73d7d45bfe3fec4fe3d00a8d2745aa571b98d1f50f8d9dd6c9aed86214863d",
+    "pages": 2,
+    "asset": "083.pdf"
+  },
+  {
+    "path": "exp 16/Summary Table of results.docx",
+    "topic": "The steepest change tells a story",
+    "kind": "Student summary",
+    "summary": "Summary table for The steepest change tells a story. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 13269,
+    "sha256": "8d644742c6faa6c1e9e95b431ae85b5aa5624789d92e52d5ebfcea45e71c234c",
+    "asset": "084.docx"
+  },
+  {
+    "path": "exp 16/Summary.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Student summary",
+    "summary": "Summary table for The steepest change tells a story. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 10544,
+    "sha256": "31cf64d277b0d1619f4d0cb0b88e9f9e8cba739b064dade9d5a6327f985fc4e7",
+    "pages": 1,
+    "asset": "085.pdf"
+  },
+  {
+    "path": "exp 16/data analysis.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Student calculation pages",
+    "summary": "Calculation/analysis pages for The steepest change tells a story. Original handwriting, calculations and unresolved discrepancies are preserved.",
+    "public": true,
+    "bytes": 1846026,
+    "sha256": "9c4403c802f6c5ffee0d9569018b9177cbd0e41be061ee027d75beca714e09ef",
+    "pages": 4,
+    "asset": "086.pdf"
+  },
+  {
+    "path": "exp 16/data main.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Data record",
+    "summary": "Source data/table pages for The steepest change tells a story: data main.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 1904538,
+    "sha256": "2c0d8628bd876622db2423c86593900dcd989b592988fa3d1c411f4b55ab356f",
+    "pages": 4,
+    "asset": "087.pdf"
+  },
+  {
+    "path": "exp 16/data sub.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Data record",
+    "summary": "Source data/table pages for The steepest change tells a story: data sub.pdf. Full page context is preserved for checking entries and units.",
+    "public": true,
+    "bytes": 858886,
+    "sha256": "bf52afb6f53bab8d4820d559a854004b54c97f98f94b048ae7f2642516f4fd3c",
+    "pages": 2,
+    "asset": "088.pdf"
+  },
+  {
+    "path": "exp 16/data.xlsx",
+    "topic": "The steepest change tells a story",
+    "kind": "Source workbook",
+    "summary": "Original workbook for The steepest change tells a story: Sheet1 (54 rows). Values, formulas, cached results and charts remain in the download. Replotted data use explicitly identified columns.",
+    "public": true,
+    "bytes": 27368,
+    "sha256": "06dbe2f05a7c1d0f2a3cd27ee37737864f0a6fcc12587c29f2102e11cd1541d0",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows": 54,
+        "cols": 7
+      }
+    ],
+    "asset": "089.xlsx"
+  },
+  {
+    "path": "exp 16/final report.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for The steepest change tells a story: final report.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 5728043,
+    "sha256": "03958ddc4f637471faead766acdd7593d29534e4361eb0db2554575685c6c3a3",
+    "pages": 16,
+    "asset": "090.pdf"
+  },
+  {
+    "path": "exp 16/first derivation graph.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Student chart",
+    "summary": "Exported chart for The steepest change tells a story: first derivation graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 67981,
+    "sha256": "73f0c71203acb35f1ddf6986f091ac670e0b014270fceab183e59ad665a1a1bc",
+    "pages": 1,
+    "asset": "091.pdf"
+  },
+  {
+    "path": "exp 16/pH vs volume of NaOH graph.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Student chart",
+    "summary": "Exported chart for The steepest change tells a story: pH vs volume of NaOH graph.pdf. This is a representation of supplied data, not an additional experimental trial.",
+    "public": true,
+    "bytes": 62534,
+    "sha256": "9e8e6705d5386bc7a0bd4fff2594ab37a94dabd68d39ce1a2f86eb519e673290",
+    "pages": 1,
+    "asset": "092.pdf"
+  },
+  {
+    "path": "exp 16/prelab.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Prelab work",
+    "summary": "Prelab pages for The steepest change tells a story. Preparation work is retained separately from measured data and final analysis.",
+    "public": true,
+    "bytes": 953361,
+    "sha256": "ec7c7c657280154fc1fa1568bac5810c44737280345e81c6086708e74e8d4aee",
+    "pages": 2,
+    "asset": "093.pdf"
+  },
+  {
+    "path": "exp 2/exp 2 answer.pdf",
+    "topic": "Names encode composition",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Names encode composition: exp 2 answer.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 1500213,
+    "sha256": "898d2e965ef0ecb4911f26e213e1d322b9c1897231d9413e2a8bc058e5c397a6",
+    "pages": 4,
+    "asset": "094.pdf"
+  },
+  {
+    "path": "exp 2/exp 7/EXP 7 Data Table and summary table finished.pdf",
+    "topic": "One sample, two ledgers",
+    "kind": "Student summary",
+    "summary": "Summary table for One sample, two ledgers. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 138178,
+    "sha256": "ad937142d62a2cb605d14c823f97bdfb636e05eba33eed475d20d0bfc7dd3f3a",
+    "pages": 7,
+    "asset": "095.pdf"
+  },
+  {
+    "path": "exp 2/exp 7/EXP 7 Data Table.docx",
+    "topic": "One sample, two ledgers",
+    "kind": "Table template",
+    "summary": "Unfilled or scaffolded data-table version for One sample, two ledgers. Kept distinct from the filled summary/report.",
+    "public": true,
+    "bytes": 36236,
+    "sha256": "467ba5c8ce9bbb8536581ea0933f370dc950525d844d71b36038232013a7e747",
+    "asset": "096.docx"
+  },
+  {
+    "path": "exp 2/exp 7/EXP 7 Data Table.pdf",
+    "topic": "One sample, two ledgers",
+    "kind": "Table template",
+    "summary": "Unfilled or scaffolded data-table version for One sample, two ledgers. Kept distinct from the filled summary/report.",
+    "public": true,
+    "bytes": 131744,
+    "sha256": "5c1526b9024e4c631efe04f691bd3587244f00e7dafeab682aa3eac3c2bbbb1e",
+    "pages": 6,
+    "asset": "097.pdf"
+  },
+  {
+    "path": "exp 2/exp 7/EXP 7 ending.pdf",
+    "topic": "One sample, two ledgers",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for One sample, two ledgers: EXP 7 ending.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 141693,
+    "sha256": "48cb6ab16b7018682c8721496054cbd0aca6743bd1803458b6302dd33ef48ff7",
+    "pages": 8,
+    "asset": "098.pdf"
+  },
+  {
+    "path": "exp 2/exp 7/Experiment #7 start.pdf",
+    "topic": "One sample, two ledgers",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for One sample, two ledgers: Experiment #7 start.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 1972535,
+    "sha256": "c8eeeead2d28e4192884d322f8bd612906930d3d03bc87b8f42f15332a65c420",
+    "pages": 5,
+    "asset": "099.pdf"
+  },
+  {
+    "path": "exp 2/exp 7/Experiment #7 start_merged.pdf",
+    "topic": "One sample, two ledgers",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for One sample, two ledgers: Experiment #7 start_merged.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 2056326,
+    "sha256": "5953d528cd1c3a0ea61f1f3ea1666f7965df0303b32b1f27bd70984f94c705a8",
+    "pages": 13,
+    "asset": "100.pdf"
+  },
+  {
+    "path": "exp 3/Exp 03 Zinc and Iodine2022.pdf",
+    "topic": "The reactant that runs out",
+    "kind": "Course handout",
+    "summary": "Instructor lab handout for The reactant that runs out. Objectives and prompts are reference material, not evidence of a completed report by themselves.",
+    "public": true,
+    "bytes": 32916,
+    "sha256": "90dd5b6f20596240996df810ffca26ed0c3467df2ac11a70ba09b26073b0368f",
+    "pages": 4,
+    "asset": "101.pdf"
+  },
+  {
+    "path": "exp 5/Exp 05 Solubility and Electrolytes2019 - Tagged.pdf",
+    "topic": "When a solution carries charge",
+    "kind": "Course handout",
+    "summary": "Instructor lab handout for When a solution carries charge. Objectives and prompts are reference material, not evidence of a completed report by themselves.",
+    "public": true,
+    "bytes": 179105,
+    "sha256": "b25c4b6013c47b366e4a5c14e739759608dd3acec107ae69f80ac9430a4572be",
+    "pages": 8,
+    "asset": "102.pdf"
+  },
+  {
+    "path": "exp 5/Exp 05 Solubility and Electrolytes2019.docx",
+    "topic": "When a solution carries charge",
+    "kind": "Course handout",
+    "summary": "Instructor lab handout for When a solution carries charge. Objectives and prompts are reference material, not evidence of a completed report by themselves.",
+    "public": true,
+    "bytes": 39262,
+    "sha256": "c34934c01e97381bdd81dc679d7d1907dcc5ecaf41891cfd99d661e803edd7d1",
+    "asset": "103.docx"
+  },
+  {
+    "path": "exp 5/exp 5.pdf",
+    "topic": "When a solution carries charge",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for When a solution carries charge: exp 5.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 7240515,
+    "sha256": "d9e4ee4c57862e2da86a3454a2cd459720edc90bb137f53e88d1c6a1dad24dd3",
+    "pages": 22,
+    "asset": "104.pdf"
+  },
+  {
+    "path": "exp 6/Exp 6.pdf",
+    "topic": "Copper comes full circle",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Copper comes full circle: Exp 6.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 3311686,
+    "sha256": "15a3b7ce758605af44e18329390a63733eafbc551c2c5029020ff72f37a23e78",
+    "pages": 9,
+    "asset": "105.pdf"
+  },
+  {
+    "path": "exp 8/Summary Table for exp8.pdf",
+    "topic": "Follow the heat",
+    "kind": "Student summary",
+    "summary": "Summary table for Follow the heat. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 104300,
+    "sha256": "6dd4068aa543da6c1a7778b38e9ca2e597d752d394cd4f270953056051040843",
+    "pages": 3,
+    "asset": "106.pdf"
+  },
+  {
+    "path": "exp 8/exp 8 data 1.docx",
+    "topic": "Follow the heat",
+    "kind": "Table template",
+    "summary": "Unfilled or scaffolded data-table version for Follow the heat. Kept distinct from the filled summary/report.",
+    "public": true,
+    "bytes": 12976,
+    "sha256": "8f3a67e42479486162c594312696f0a0dcf37723af95d285b9a2a152767ed4b5",
+    "asset": "107.docx"
+  },
+  {
+    "path": "exp 8/exp 8 part 1.pdf",
+    "topic": "Follow the heat",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Follow the heat: exp 8 part 1.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 10194352,
+    "sha256": "d0445582bfa961d51cc7026447775d38f06aeaae553af67b09f16b0440a26581",
+    "pages": 24,
+    "asset": "108.pdf"
+  },
+  {
+    "path": "exp 8/exp 8 part 2.pdf",
+    "topic": "Follow the heat",
+    "kind": "Student report/version",
+    "summary": "Report or report-part version for Follow the heat: exp 8 part 2.pdf. Original observations, calculations, answers and incomplete fields remain unchanged.",
+    "public": true,
+    "bytes": 1118100,
+    "sha256": "dfadbd513c260d29829d6d391c48fed667e4030ddea3a496fe65c9307a677035",
+    "pages": 3,
+    "asset": "109.pdf"
+  },
+  {
+    "path": "exp 9/Summary table for exp 9.docx",
+    "topic": "A reaction can take another route",
+    "kind": "Student summary",
+    "summary": "Summary table for A reaction can take another route. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 17242,
+    "sha256": "c7c4fba6bec008cb882e35d352c628a6c24b36e6d215864a5392b076e028fe95",
+    "asset": "110.docx"
+  },
+  {
+    "path": "exp 9/exp 9 Summary table.pdf",
+    "topic": "A reaction can take another route",
+    "kind": "Student summary",
+    "summary": "Summary table for A reaction can take another route. Reported values are distinguished from newly recomputed checks; paired formats are versions.",
+    "public": true,
+    "bytes": 130773,
+    "sha256": "e3cd3d64924f77c8fc61744bd2e4a8f94dd56bc863beaed53725786cfa7f009e",
+    "pages": 2,
+    "asset": "111.pdf"
+  },
+  {
+    "path": "homework/Chem 400 Spring 2022 Homework Assignment 1.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Course prompt",
+    "summary": "Instructor assignment prompt for Homework 1: matter, chemical properties and atomic ideas. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 73358,
+    "sha256": "9316332fbd9ec6742fe4ef3c9182b7854d4ceb5423acb359240eac5142b97590",
+    "pages": 1,
+    "asset": "112.pdf"
+  },
+  {
+    "path": "homework/Chem 400 Spring 2022 Homework Assignment 2-2.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Course prompt",
+    "summary": "Instructor assignment prompt for Homework 2: density, composition and mole calculations. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 48172,
+    "sha256": "1d237ee001dd11b7fe7ff8252b6be5840fb0e24392dec053e11ebee4704d24a9",
+    "pages": 1,
+    "asset": "113.pdf"
+  },
+  {
+    "path": "homework/Chem 400 Spring 2022 Homework Assignment 3.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Course prompt",
+    "summary": "Instructor assignment prompt for Homework 3: molarity and stoichiometry. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 11633,
+    "sha256": "1fd83446ea91e311ba898a70bf5c93058a35070c0e0141eca1906b0b5c01d20d",
+    "pages": 1,
+    "asset": "114.pdf"
+  },
+  {
+    "path": "homework/Chem 400 Spring 2022 Homework Assignment 4.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Course prompt",
+    "summary": "Instructor assignment prompt for Homework 4: balanced reactions and reaction quantities. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 23748,
+    "sha256": "faed64d504006e3c9be5c234befd59b879b9404919ea483eaa0300e666b16079",
+    "pages": 1,
+    "asset": "115.pdf"
+  },
+  {
+    "path": "homework/Chem 400 Spring 2022 Homework Assignment 5.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Course prompt",
+    "summary": "Instructor assignment prompt for Homework 5: gas laws and gas density. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 78650,
+    "sha256": "90fd5748d2bf771abce878a6232a8799338b4548498011a0f1d8302a2e7b1019",
+    "pages": 1,
+    "asset": "116.pdf"
+  },
+  {
+    "path": "homework/Chem 400 Spring 2022 Homework Assignment 7.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Course prompt",
+    "summary": "Instructor assignment prompt for Homework 7: heat, specific heat and energy. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 12863,
+    "sha256": "039e141a73950bb122e6010bf00109ceb9119dc567aa8734d6cdbac878ff4c5c",
+    "pages": 1,
+    "asset": "117.pdf"
+  },
+  {
+    "path": "homework/HW 3.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 3: molarity and stoichiometry. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 2132910,
+    "sha256": "ee951779ccbe021c51641845cbca393e77071317e0f0d3f80a8ab21f25d04a47",
+    "pages": 6,
+    "asset": "118.pdf"
+  },
+  {
+    "path": "homework/HW4.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 4: balanced reactions and reaction quantities. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 2368943,
+    "sha256": "fb3933a85c2ff791d465098f4c089275a9a0502197206c2b134317543f5ff86c",
+    "pages": 6,
+    "asset": "119.pdf"
+  },
+  {
+    "path": "homework/Homework 1 answer.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 1: matter, chemical properties and atomic ideas. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1762930,
+    "sha256": "04eb9b0299c45caf883ddb497eebed76736a0879a7fcc80ca1788aa0bb78eab4",
+    "pages": 4,
+    "asset": "120.pdf"
+  },
+  {
+    "path": "homework/Homework 2 answer.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 2: density, composition and mole calculations. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 2238812,
+    "sha256": "c11875d9392b330cdd89009c25004faf7bdf9b53b48d87dc77a8afd93145fcec",
+    "pages": 5,
+    "asset": "121.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #11.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 11: electronic structure, bonding and lattice energy; two distinct Assignment 11-labeled problem sets retained. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1122913,
+    "sha256": "33149b501dc01970daa3f4de8c17d6310b043b55687228e144652145762f17f8",
+    "pages": 3,
+    "asset": "122.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #12.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 12: resonance, shapes and hybridization. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1776568,
+    "sha256": "78e8a2b12adf617a239a1905873cddc4b83311a040241d03712544ffad55e3af",
+    "pages": 5,
+    "asset": "123.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #13.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 13: bonding, phase behavior and solution concepts. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1423318,
+    "sha256": "28de0d44ea21621fa7f9fff3061d4bac982139dc8e8d47d69d978862be91a285",
+    "pages": 5,
+    "asset": "124.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #14.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 14: intermolecular forces and concentration units. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1340507,
+    "sha256": "a8020b0e2f8ce9fc6a622fdc3ac94e0854b331967f6af0c69b863febd19ca544",
+    "pages": 5,
+    "asset": "125.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #15.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 15: pH and acid–base calculations. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 3885767,
+    "sha256": "6dfc460cc8520c8a7af52def8585205f3b3741fec1576d87ec84cc20591b6526",
+    "pages": 8,
+    "asset": "126.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #6.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 6: gas reactions and mixtures. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 3196660,
+    "sha256": "905202c210b972f1134b438ef64c75ceca7c16293fad03f5b85b6e8d48a27212",
+    "pages": 7,
+    "asset": "127.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment #9.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 9: light, photon energy and electronic structure. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 2451534,
+    "sha256": "aa0af90b3ab3f97da0cf1fcc6792e8acd232e1943a083a2ddd4e8c8f0744d544",
+    "pages": 7,
+    "asset": "128.pdf"
+  },
+  {
+    "path": "homework/Homework Assignment11 answer.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 11: electronic structure, bonding and lattice energy; two distinct Assignment 11-labeled problem sets retained. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1568224,
+    "sha256": "516805de2dc1108ace850103f3d439cf37b262ecb23b3d743d1cf8b66e5c6263",
+    "pages": 4,
+    "asset": "129.pdf"
+  },
+  {
+    "path": "homework/homework assignment 7.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 7: heat, specific heat and energy. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1828778,
+    "sha256": "b385ac3c19e90d16ea2adae4937cbe2a2ff6de41008190aa29ebd547cca558b7",
+    "pages": 5,
+    "asset": "130.pdf"
+  },
+  {
+    "path": "homework/hw5.pdf",
+    "topic": "The problem-solving shelf",
+    "kind": "Submitted homework scan",
+    "summary": "Student work with original assignment prompt and handwritten response pages for Homework 5: gas laws and gas density. No comprehensive regrading is claimed.",
+    "public": true,
+    "bytes": 1819169,
+    "sha256": "6dc455bb25f516c876201a4615a1d2b344e1309a3b2fa5aed018f6ee31c00220",
+    "pages": 5,
+    "asset": "131.pdf"
+  },
+  {
+    "path": "study metarial/Chem 400 Spring 2022 Syllabus.docx",
+    "topic": "Course context and submission practice",
+    "kind": "Course reference",
+    "summary": "Spring 2022 CHEM 400 syllabus naming Dr. Brian Weissbart; schedule, assessment structure and course expectations.",
+    "public": true,
+    "bytes": 73248,
+    "sha256": "7a46efbd870812d3323fea129907752318ac71f71b59d11c7518cfe2ac26ac0c",
+    "asset": "132.docx"
+  },
+  {
+    "path": "study metarial/Lab Liability Waiver gs-89 (fillable).pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Private administration",
+    "summary": "Administrative liability/waiver record. Inventoried only; no public asset or rendered page is installed.",
+    "public": false,
+    "bytes": 189357,
+    "sha256": "5d10adb208db99223aceae76e3d72f163b4c9793288382d0fe5638050cb402d8",
+    "pages": 1
+  },
+  {
+    "path": "study metarial/Liability waiver.pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Private administration",
+    "summary": "Administrative liability/waiver record. Inventoried only; no public asset or rendered page is installed.",
+    "public": false,
+    "bytes": 639221,
+    "sha256": "bfa62b74e70c3ceb0f7b935c30fa8f663b53d8f08f9de193f92d2abdf9392a23",
+    "pages": 1
+  },
+  {
+    "path": "study metarial/PDF Exercise KD.pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Submission practice",
+    "summary": "Combined introductory PDF exercise; overlaps submission-practice variants rather than a chemistry experiment.",
+    "public": true,
+    "bytes": 819305,
+    "sha256": "2cf6154b7811596d6da5123caaf77f0cd88c4a894090c77510069f50ad483d04",
+    "pages": 3,
+    "asset": "135.pdf"
+  },
+  {
+    "path": "study metarial/PDF Exercise table pdf.pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Submission practice",
+    "summary": "Typed table for the introductory PDF exercise.",
+    "public": true,
+    "bytes": 12153,
+    "sha256": "f45c90172f7ff50fb6a0fc718a3fc81558e102f7627b93dffeda876267f54c3f",
+    "pages": 1,
+    "asset": "136.pdf"
+  },
+  {
+    "path": "study metarial/PDF exercise hand written.pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Submission practice",
+    "summary": "Handwritten introductory PDF submission exercise.",
+    "public": true,
+    "bytes": 814735,
+    "sha256": "b2f56c071eaf8cc740c0256d786e34797c1f83e506750c098174a3c616ebd089",
+    "pages": 2,
+    "asset": "137.pdf"
+  },
+  {
+    "path": "study metarial/Significant figures and statistical stuff.pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Course reference",
+    "summary": "Reference reading on significant figures and statistical treatment of measurements.",
+    "public": true,
+    "bytes": 174283,
+    "sha256": "617d1323024b2af51c83b7343efcb87b03bfda6540d9448fcbbf9c13cd7f8905",
+    "pages": 8,
+    "asset": "138.pdf"
+  },
+  {
+    "path": "study metarial/Spring 22 PDF exercise.pdf",
+    "topic": "Course context and submission practice",
+    "kind": "Course reference",
+    "summary": "Course instructions for preparing the introductory PDF submission.",
+    "public": true,
+    "bytes": 119363,
+    "sha256": "b9a4e5ee2524fa24f6700c68329c318cbaef436830c56750159d6c741e5f7d98",
+    "pages": 3,
+    "asset": "139.pdf"
+  },
+  {
+    "path": "title/exp 1 title.pdf",
+    "topic": "Measure the same object twice",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Measure the same object twice. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 30125,
+    "sha256": "26a01d3e683fa7b7949889c13bed555a04f2eec39c611c8d96d822efb200458d",
+    "pages": 2,
+    "asset": "140.pdf"
+  },
+  {
+    "path": "title/exp 1 word title.docx",
+    "topic": "Measure the same object twice",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Measure the same object twice. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 23817,
+    "sha256": "ba9bf1942a04d6f71651095f0b988b9d706f5301947ba317561272044b4e0600",
+    "asset": "141.docx"
+  },
+  {
+    "path": "title/exp 11 title.pdf",
+    "topic": "Read the light that is missing",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Read the light that is missing. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 52320,
+    "sha256": "02ec2deb81b1cf3ead33a1e7f7511df282fabfc9bc5ae0d93dcd3ead58e709a9",
+    "pages": 1,
+    "asset": "142.pdf"
+  },
+  {
+    "path": "title/exp 12 title.pdf",
+    "topic": "An electron budget on paper",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for An electron budget on paper. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 52303,
+    "sha256": "556d7c803772473502419028dfb2b05426d2caf5a6e7d5b6b16747e14a5f07cd",
+    "pages": 1,
+    "asset": "143.pdf"
+  },
+  {
+    "path": "title/exp 14 title.pdf",
+    "topic": "A plateau with a question",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for A plateau with a question. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 52328,
+    "sha256": "5236a6d4f5e612872daf137b31c540bbab4bd424c1ce2e4ef6caadb064c634e3",
+    "pages": 1,
+    "asset": "144.pdf"
+  },
+  {
+    "path": "title/exp 15 title.pdf",
+    "topic": "Measure what the tablet neutralized",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Measure what the tablet neutralized. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 52447,
+    "sha256": "8f7ae8cea042e2315ed2b7a4cf09550717a15c38f78eb39c8c1d448e9ba47af1",
+    "pages": 1,
+    "asset": "145.pdf"
+  },
+  {
+    "path": "title/exp 16 title.pdf",
+    "topic": "The steepest change tells a story",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for The steepest change tells a story. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 52513,
+    "sha256": "de1fa4e3e2327184184d5035b393f4fbbc94f2cb8ed6d9fe2c05f995c75f5f5a",
+    "pages": 1,
+    "asset": "146.pdf"
+  },
+  {
+    "path": "title/exp a title.pdf",
+    "topic": "An invisible dimension",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for An invisible dimension. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 74333,
+    "sha256": "e7e6575ef6c2dbec065ce078609ba526964c3796b21531a092fb1653e135b869",
+    "pages": 1,
+    "asset": "147.pdf"
+  },
+  {
+    "path": "title/exp10 title.pdf",
+    "topic": "Light becomes an energy ledger",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Light becomes an energy ledger. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 52548,
+    "sha256": "c45b967266ae35b2a08a8b1cc32e9254201a689471f8545b031c89c1d0dc2386",
+    "pages": 1,
+    "asset": "148.pdf"
+  },
+  {
+    "path": "title/exp5 title .pdf",
+    "topic": "When a solution carries charge",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for When a solution carries charge. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 29282,
+    "sha256": "7ce320addcbab004f6ce6cd5b584e3fe0be7e9b1434dcf67772e9fd9d9e0a4bf",
+    "pages": 1,
+    "asset": "149.pdf"
+  },
+  {
+    "path": "title/exp6 title pdf.pdf",
+    "topic": "Copper comes full circle",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Copper comes full circle. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 29217,
+    "sha256": "82f861de215d3432ce47e0c610caf28caf793f706ef6af26d7cbabb5cb6c57cb",
+    "pages": 1,
+    "asset": "150.pdf"
+  },
+  {
+    "path": "title/exp6 title.docx",
+    "topic": "Copper comes full circle",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Copper comes full circle. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 24345,
+    "sha256": "d091f5a0f449326d70d609764b5b228b09cc2e6c55028e140868fa2a35828264",
+    "asset": "151.docx"
+  },
+  {
+    "path": "title/exp7 title.pdf",
+    "topic": "One sample, two ledgers",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for One sample, two ledgers. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 87924,
+    "sha256": "4eb9fe07c72f8055473b51e21ebce68e8c16b98181e3bc4d958be8b29613aa77",
+    "pages": 1,
+    "asset": "152.pdf"
+  },
+  {
+    "path": "title/exp8 title.pdf",
+    "topic": "Follow the heat",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for Follow the heat. Not a separate completed experiment. The title repeats Experiment 7’s gas-law wording; actual Experiment 8 content is calorimetry.",
+    "public": true,
+    "bytes": 88261,
+    "sha256": "01a525fc89c2bcdb4c061b675103b0d8ccb55591da234f63ac5a6b6acef7cbde",
+    "pages": 1,
+    "asset": "153.pdf"
+  },
+  {
+    "path": "title/exp9 title.pdf",
+    "topic": "A reaction can take another route",
+    "kind": "Cover/version",
+    "summary": "Standalone cover/title artifact for A reaction can take another route. Not a separate completed experiment.",
+    "public": true,
+    "bytes": 80751,
+    "sha256": "7df035c3d3f1e9d4b4bc4633fd6cb2aec046f2c101e17df0b48546cfb0dddadc",
+    "pages": 1,
+    "asset": "154.pdf"
+  },
+  {
+    "path": "worksheet/Chem 400 Spring 2022 worksheet 1.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Course prompt",
+    "summary": "Separate instructor prompt for dimensions, density and composition. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 11362,
+    "sha256": "a612a21e74dd199cc1aac784908e4c7860f6c68199cf53ab4be392211759a6a5",
+    "pages": 1,
+    "asset": "155.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #1.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 1 on dimensions, density and composition. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 560113,
+    "sha256": "389b25de15e3f1d8d52ffa609ebed61b3489d3be874a89d9919789e7d987cea9",
+    "pages": 1,
+    "asset": "156.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #10.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 10 on atomic size, ionization energy and periodic trends. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 686069,
+    "sha256": "389598ef5e3b4064e36b7f868ea061a27cd23e9631f03d037eebaabd5849598a",
+    "pages": 2,
+    "asset": "157.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #11.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 11 on bond energies, formal charge and resonance. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 491496,
+    "sha256": "b2ac072c381cda039cd39165a7cf08c61562ad7204c30d88ebb5af0c34404dcd",
+    "pages": 2,
+    "asset": "158.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #12.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 12 on orbital overlaps and bonding descriptions. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 308447,
+    "sha256": "fff1e31fc4088a1bb88e022a18bf318da1e9c04174eb67bb7ff478e8a75a8cf1",
+    "pages": 1,
+    "asset": "159.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #13.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 13 on intermolecular forces and phase-change energy. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 771921,
+    "sha256": "c690b50f4c1bc984fa7ac21e4ceb3bbb40d04eb7db4479091e0d7451a390aac9",
+    "pages": 2,
+    "asset": "160.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #14.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 14 on boiling point, vapor pressure and phase behavior. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 361331,
+    "sha256": "d9fdcd75407d803988c4e35810b672809295bcea940b81ec5935b3b7b9424c40",
+    "pages": 1,
+    "asset": "161.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #15.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 15 on acid–base pH and antacid calculations. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 440751,
+    "sha256": "4a359b1edd3746042d5b03f1e992f961cee6cc42d6c417c7bfaccc1ac50b4d52",
+    "pages": 1,
+    "asset": "162.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #2.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 2 on significant figures, solution mass and molar mass. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 567482,
+    "sha256": "9804610328e8e22e75db7d64c0c656ab89e0dcc2b9e874edbc99adddb616e795",
+    "pages": 1,
+    "asset": "163.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #3.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 3 on atoms, moles and chemical composition. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 858976,
+    "sha256": "a4b8732c4ce2ab6271344a9a0f883fee3ad9decc68debc3fcc33756709c3a164",
+    "pages": 2,
+    "asset": "164.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #4.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 4 on concentration, dilution and stoichiometry. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 679232,
+    "sha256": "2e516d7f96a41fcdcc24fcbe0a3772bdd94c01a08219ce754b0ae4e6bb893998",
+    "pages": 2,
+    "asset": "165.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #5.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 5 on gas quantities and reaction stoichiometry. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 843682,
+    "sha256": "1440c34ad1b15126d351c6178b3b5727949bd4cc4694d941c2cd9809ebc445ae",
+    "pages": 2,
+    "asset": "166.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #6.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 6 on gas density, changing conditions and mixtures. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 358531,
+    "sha256": "e03c04fe237df08f17d9ab9418daf48770d74db8824913b0ceb627f0805674f5",
+    "pages": 1,
+    "asset": "167.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #7.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 7 on reaction heat and calorimetry. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 389252,
+    "sha256": "5b8b80c003226b9fbcbee40f003f2420739b0c57e205432eb588121b8adb16fa",
+    "pages": 1,
+    "asset": "168.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #8.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 8 on Hess’s law reaction combinations. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 417664,
+    "sha256": "ccf1eb1147b531eee7f7fef10b5454f9065d2246b2afc18aa858dc7d8a4de583",
+    "pages": 1,
+    "asset": "169.pdf"
+  },
+  {
+    "path": "worksheet/Worksheet #9.pdf",
+    "topic": "The reasoning between experiments",
+    "kind": "Annotated worksheet",
+    "summary": "Student-annotated Worksheet 9 on enthalpy of formation and photon/energy reasoning. Original questions, writing and any unfinished answers remain unchanged.",
+    "public": true,
+    "bytes": 769400,
+    "sha256": "7fed9213a911df5afe5a60fc4f8e03d86e9cd37284c24382946328063ac1b157",
+    "pages": 2,
+    "asset": "170.pdf"
+  }
+]

@@ -1,0 +1,10 @@
+export function photon(nm:number):{frequency:number;joules:number;kjMol:number};
+export function calibration(absorbance:number):number;
+export function freezing():{calibrationMolality:number;Kf:number;unknownMolality:number;molarMass:number};
+export function hess(a?:number,b?:number,water?:number):number;
+export function gasLedger(unknown?:boolean):{empty:number;full:number;printed:number;mass:number;pressure:number;temperature:number;sample:number;volume:number;moles:number;percent:number};
+export function stats(values:number[]):{mean:number;population:number;sample:number|null};
+export function derivative(points:number[][]):number[][];
+export function backTitration(baseMl:number):number;
+export function thickness(mass:number,area:number):number;
+export function cone(diameter?:number,height?:number):number;
