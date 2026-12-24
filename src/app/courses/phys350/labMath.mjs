@@ -1,0 +1,4 @@
+export function fit(points){const n=points.length;if(n<3)throw Error('Need at least three points');const mx=points.reduce((s,p)=>s+p[0],0)/n,my=points.reduce((s,p)=>s+p[1],0)/n;let xx=0,xy=0,yy=0;for(const[x,y]of points){xx+=(x-mx)**2;xy+=(x-mx)*(y-my);yy+=(y-my)**2;}const slope=xy/xx,intercept=my-slope*mx;let residual=0;for(const[x,y]of points)residual+=(y-slope*x-intercept)**2;return {slope,intercept,r2:1-residual/yy,slopeSE:Math.sqrt(residual/(n-2)/xx)};}
+export const trajectory=(speed,angle,g=9.8)=>{const a=angle*Math.PI/180;return {range:speed*speed*Math.sin(2*a)/g,time:2*speed*Math.sin(a)/g,height:speed*speed*Math.sin(a)**2/(2*g)};};
+export const buoyancy=(rho,volume,fraction,g=9.8)=>rho*volume*fraction*g;
+export const springFromInverseSlope=(s,m)=>({k:1/s,period:2*Math.PI*Math.sqrt(m*s)});

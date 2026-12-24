@@ -1,0 +1,275 @@
+[
+  {
+    "path": "01 - p350 intro skills F21.pdf",
+    "topic": "Skills",
+    "summary": "Intro skills instructions: formulas, cell references, graphing and linear-fit uncertainty. Explicitly uses constructed numbers, not natural-world measurements.",
+    "asset": "01.pdf",
+    "bytes": 391963,
+    "sha256": "c6c3b005220f9c0d6c3db7b880c1962ba6b874d35886a6d6d61c62b19a7c671c",
+    "pages": 3
+  },
+  {
+    "path": "Lab1 part1.xlsx",
+    "topic": "Skills",
+    "summary": "Filled formula practice, x values 0–30, y = 2x² + 3, z = x² − 105√x. A spreadsheet-skills exercise rather than collected experimental data.",
+    "asset": "02.xlsx",
+    "bytes": 23888,
+    "sha256": "e5c260a78a780f6ec4a53632b80d8ffac0f004eef7be03a36ed27973fbf8bb42"
+  },
+  {
+    "path": "Lab1 part2.xlsx",
+    "topic": "Skills",
+    "summary": "Ten time/velocity pairs and LINEST output. Regression returns slope about 1075.988; exercise data must not be interpreted as a real free-fall experiment.",
+    "asset": "03.xlsx",
+    "bytes": 15501,
+    "sha256": "6a5c0017e126c2a60a28519558aee7a3bb4abfcf25941cc6b9016f098985418a"
+  },
+  {
+    "path": "02 - P350 free fall sp21 (1).docx",
+    "topic": "Free fall",
+    "summary": "Editable free-fall procedure with frame-by-frame video positions, numerical differences and regression for g. An instruction copy, distinct from the answered PDF.",
+    "asset": "04.docx",
+    "bytes": 105094,
+    "sha256": "4dbecde6d1ed88e5b2de90023caf11119d224d96c0a32089e99c2d9b4d7124ae"
+  },
+  {
+    "path": "02 - P350 free fall sp21 answer.pdf",
+    "topic": "Free fall",
+    "summary": "Seven-page completed-style report with graph and calculated g = 9.864642857 m/s² and 2SE interval 9.749217–9.980068. Source intercept units are omitted in some fields.",
+    "asset": "05.pdf",
+    "bytes": 254613,
+    "sha256": "e8f3e98c3754f087574664123ee7b1c2c6df9d53d902199da76fd1dc0800538b",
+    "pages": 7
+  },
+  {
+    "path": "P350 FreeFall Lab answer.xlsx",
+    "topic": "Free fall",
+    "summary": "Sixteen positions, 1/30 s frame interval, cm-to-m conversion, difference velocities/accelerations and LINEST. Average acceleration 10.02857 differs from fitted g 9.86464 because the methods weight noise differently.",
+    "asset": "06.xlsx",
+    "bytes": 21826,
+    "sha256": "5e9fbbadb9bf1a3108500be3126880c459fcf0b4ad4e4e1531a2214d43ef244d"
+  },
+  {
+    "path": "034 - p350 proj motion Sp22.docx",
+    "topic": "Projectile",
+    "summary": "Editable range-equation investigation using an online projectile model, angle sweeps, flight time and range. Simulation activity rather than a physical launcher experiment.",
+    "asset": "07.docx",
+    "bytes": 248055,
+    "sha256": "01f59d1f0aae30bdba0e08cf29cf7f9e4e9ece633d7c2194dfdd31db88b9bfe8"
+  },
+  {
+    "path": "034 - p350 proj motion Sp22.pdf",
+    "topic": "Projectile",
+    "summary": "Eight-page projectile handout/report with response content. Connects sin(angle), flight time, launch speed, range and model limits; original formatting retained.",
+    "asset": "08.pdf",
+    "bytes": 650027,
+    "sha256": "d025635ae304dfa259d800f3606ec02097c0f1a34b0e2fa1f5a0a114743631f5",
+    "pages": 8
+  },
+  {
+    "path": "ProjMot template F21.xlsx",
+    "topic": "Projectile",
+    "summary": "Populated angle sweep from 25° to 85°, flight time/range, and t versus sin(angle) fit. Despite template filename, it contains numerical analysis; inferred launch speed is about 16.0103 m/s.",
+    "asset": "09.xlsx",
+    "bytes": 26819,
+    "sha256": "e468214b38f7dc5a69310d6d50adf1764d60ee75bfc572ca2e0dacbeaa24cba0"
+  },
+  {
+    "path": "P350-inclined-plane-Sp21-OL.docx",
+    "topic": "Friction",
+    "summary": "Editable inclined-plane kinetic-friction instructions: constant-speed uphill/downhill cases and inference of friction/normal force.",
+    "asset": "10.docx",
+    "bytes": 81080,
+    "sha256": "18342b73fc4f06548cf63e32e04596255e0a3909bda32d81035a9f21bf3fe960"
+  },
+  {
+    "path": "P350-inclined-plane-Sp21-OL.pdf",
+    "topic": "Friction",
+    "summary": "Five-page inclined-plane PDF with diagrams and questions; paired with the workbook. Instruction/report provenance kept separate from numerical recomputation.",
+    "asset": "11.pdf",
+    "bytes": 462764,
+    "sha256": "627a80705879f383113bad3c6998710bf75e564d9a666c8ce141a832e0d806d9",
+    "pages": 5
+  },
+  {
+    "path": "P350-friction-lab-template-Excel.xlsx",
+    "topic": "Friction",
+    "summary": "Populated workbook: block mass 0.347, 30°/60° incline cases, hanging masses and friction coefficients. Mass header says grams although values/formulas use kilograms; the SI mass unit should be kg.",
+    "asset": "12.xlsx",
+    "bytes": 13813,
+    "sha256": "d73156af0eb7b0d11d0087393cb8643833d1bee84947f4099df88620671f6e68"
+  },
+  {
+    "path": "circular-motion-OL-lab.docx",
+    "topic": "Circular",
+    "summary": "Editable centripetal-force experiment using a rotating apparatus, speed, tension and linearization.",
+    "asset": "13.docx",
+    "bytes": 71648,
+    "sha256": "78b16e15ca91c13382cba937754afbe5b58581bd2a3b67699a9ebfb462bc9a2b"
+  },
+  {
+    "path": "circular-motion-lab pdf.pdf",
+    "topic": "Circular",
+    "summary": "Five-page circular-motion PDF with entered explanations. Some text invokes centrifugal force and claims exceeding tension cuts the string; centripetal force is net inward force, not a separate competing force.",
+    "asset": "14.pdf",
+    "bytes": 278216,
+    "sha256": "f1c39d72fe067543491f527b242f33732711b385c27239b78a4ead2bf1aa085b",
+    "pages": 5
+  },
+  {
+    "path": "centripetal-force.xlsx",
+    "topic": "Circular",
+    "summary": "Workbook explicitly labels SAMPLE DATA, with 294 speed/tension pairs, r = 0.085 m and F versus v²/r regression. Fit slope 0.0313463 kg; its confidence-interval unit cells incorrectly say m.",
+    "asset": "15.xlsx",
+    "bytes": 41010,
+    "sha256": "4edb11c65ffa88c828755211eeb1ba0042245d2c94398674e421bd39f07a0a68"
+  },
+  {
+    "path": "p350-collisions-OL-F20.pdf",
+    "topic": "Collisions",
+    "summary": "Seven-page collision lab instructions, photogate velocities and momentum/kinetic-energy comparison for two collision types.",
+    "asset": "16.pdf",
+    "bytes": 452313,
+    "sha256": "1995c10fb6f5b194131916e42a268cd2de7448f14c93dec2ee9d9d77841970f9",
+    "pages": 7
+  },
+  {
+    "path": "collisions lab answer.pdf",
+    "topic": "Collisions",
+    "summary": "Seven-page report with filled responses about conservation, uncertainty and collision types. Distinct from the blank handout; its spreadsheet data match the supplied sample workbook.",
+    "asset": "17.pdf",
+    "bytes": 294205,
+    "sha256": "2aa8beb74bf147b5ef9ad2651fe322051ff4c861374017135a57bbc1eb5ee3eb",
+    "pages": 7
+  },
+  {
+    "path": "Collisions lab data filled.xlsx",
+    "topic": "Collisions",
+    "summary": "Ten analyzed trials, labeled Sample Data. Populated cells, formulas and cached values match the separately supplied SAMPLE DATA workbook; not evidence of an independent second experiment.",
+    "asset": "18.xlsx",
+    "bytes": 17669,
+    "sha256": "62b3f7058f233424e35cf5440e718febc845b19fd5c3e563080eaa16a69220a1"
+  },
+  {
+    "path": "Physics 350 - Collisions SAMPLE DATA F20 EXCEL.xlsx",
+    "topic": "Collisions",
+    "summary": "Explicit collision sample-data workbook; cell/formula/value duplicate of Collisions lab data filled.xlsx, though file bytes can differ. Both originals are retained.",
+    "asset": "19.xlsx",
+    "bytes": 17638,
+    "sha256": "9960b4e1872417857b89113e0fe68f5803bcbda8bf3c2fed851f092093cab1d1"
+  },
+  {
+    "path": "gravitation-lab finished.pdf",
+    "topic": "Gravitation",
+    "summary": "Five-page completed-style report deriving Kepler’s law and discussing mass assumptions, graph linearity and alternative models.",
+    "asset": "20.pdf",
+    "bytes": 225755,
+    "sha256": "4b4f00dafcd9e77816f2366e45a44c3fc4cc38336f232c144c732eb36ed70ef2",
+    "pages": 5
+  },
+  {
+    "path": "gravitation lab excel filled.xlsx",
+    "topic": "Gravitation",
+    "summary": "Five Pluto moon radii/periods, SI conversions, T² versus r³ fit and mass estimate 1.4710e22 kg. Two alternative-model headings disagree with the actual LINEST ranges.",
+    "asset": "21.xlsx",
+    "bytes": 19607,
+    "sha256": "749ef74008d476d9e40a04ec0887048a0206fadf96dc4ecbd487d37decf1d256"
+  },
+  {
+    "path": "p350 SHM Sp22 lab 10 word.pdf",
+    "topic": "Oscillations",
+    "summary": "Six-page spring/pendulum report with entered red responses. Its at-rest explanation incorrectly says gravity is the only force; spring and gravity balance. The fitted-axis interpretation must be checked against the workbook.",
+    "asset": "22.pdf",
+    "bytes": 236373,
+    "sha256": "f39fa194681892b0f6aec6daaee3124446a82ea686a431cc67537cc85618f4cc",
+    "pages": 6
+  },
+  {
+    "path": "P350 SHM lab 10.xlsx",
+    "topic": "Oscillations",
+    "summary": "Two-sheet workbook: Hooke data, four ten-cycle spring times and five pendulum lengths/timings. Hooke LINEST fits x against F, giving 1/k, but period formulas treat the slope as k. Pendulum fits L against T².",
+    "asset": "23.xlsx",
+    "bytes": 27639,
+    "sha256": "1c472e70712af57732965dc8577710d4e9431e88024181261f46097df47ef162"
+  },
+  {
+    "path": "p350 buoyant force Sp22.docx",
+    "topic": "Buoyancy",
+    "summary": "Archimedes-principle handout with simulation procedure and supplied scenarios. No separate filled results workbook is supplied; the showcase’s buoyancy controls are new teaching models.",
+    "asset": "24.docx",
+    "bytes": 82372,
+    "sha256": "102a34c88e69c4fffe6b0d2fdd69bd70b74892d9de296c86fe7ac6429df0e821"
+  },
+  {
+    "path": "more-vector-practice.pdf",
+    "topic": "Vectors",
+    "summary": "Two scanned vector-practice pages: twelve component/vector exercises followed by a provided worked solution key. Instruction/reference material, not an independently established student answer set.",
+    "asset": "25.pdf",
+    "bytes": 1320690,
+    "sha256": "f85198b25a8245878a190b3180d3581341d16b795184557a896c3b5933b77bc9",
+    "pages": 2
+  },
+  {
+    "path": "K D.pdf",
+    "topic": "Exam",
+    "summary": "Four-page graded exam scan including two scantron pages and two long-answer pages. Sled/loop/collision calculations are developed; the bridge problem has an incomplete setup and unanswered subparts. No scantron key is supplied.",
+    "asset": "26.pdf",
+    "bytes": 2468613,
+    "sha256": "7dd9699efdeb07855823601dfd42fbeb5a97d897d0062c4ede5827ea2cb456a7",
+    "pages": 4
+  },
+  {
+    "path": "hw8b answer note.pdf",
+    "topic": "Reference",
+    "summary": "Seven-page worked homework notes on rotation. Source warns that solution numbers may differ from question values; not attributed as original student solutions.",
+    "asset": "27.pdf",
+    "bytes": 623903,
+    "sha256": "1a5b72b5db5e706de1161a625a9956a91b33da2756efd09ef0d6185373583d65",
+    "pages": 7
+  },
+  {
+    "path": "hw11a help.pdf",
+    "topic": "Reference",
+    "summary": "Three-page wave/conceptual homework help; internally labeled HW10a despite filename 11a. Reference material, with filename/body mismatch preserved.",
+    "asset": "28.pdf",
+    "bytes": 98486,
+    "sha256": "49b7fd6ea134429fed96d2332dac7d6f439c6d6e2725cbc70d61b93cb544e4ce",
+    "pages": 3
+  },
+  {
+    "path": "Units Guide.pdf",
+    "topic": "Reference",
+    "summary": "Four-page SI base/derived-unit reference covering mechanics, thermal, electrical and magnetic quantities.",
+    "asset": "29.pdf",
+    "bytes": 710753,
+    "sha256": "7b92c96c7231c26d751f0988e89f012b0a3f74fd270e29e4a2edf422cfabe85e",
+    "pages": 4
+  },
+  {
+    "path": "p350-Sp22-sched REV.pdf",
+    "topic": "Administration",
+    "summary": "One-page Spring 2022 schedule of lectures, labs, homework and exams. Describes the course plan, not proof every listed lab was supplied/completed.",
+    "asset": "30.pdf",
+    "bytes": 555041,
+    "sha256": "d8f781d1419c8908ec8ea09ebaa0ecc37661b0789c5f545e910b5f75011cdbe1",
+    "pages": 1
+  },
+  {
+    "path": "p350QSsp22.pdf",
+    "topic": "Administration",
+    "summary": "One-page ARC Spring 2022 quickstart guide covering syllabus, class setup and course resources.",
+    "asset": "31.pdf",
+    "bytes": 364398,
+    "sha256": "433403d54a482c80d86291408ae3b4d2b1c7aefcbc4849f777a18c9a212be257",
+    "pages": 1
+  },
+  {
+    "path": "p350syllsp22-hybrid ALL REV.pdf",
+    "topic": "Administration",
+    "summary": "Twelve-page American River College Spring 2022 General Physics I hybrid syllabus with course policies, resources and supplemental guidance.",
+    "asset": "32.pdf",
+    "bytes": 956442,
+    "sha256": "3721292a2f7aaea4ba8b9f10612f4b72e35d7498278d6e261cc3cb5caa402aaa",
+    "pages": 12
+  }
+]
