@@ -1,0 +1,512 @@
+[
+  {
+    "id": "foil",
+    "title": "An invisible dimension",
+    "tag": "A · Measurement",
+    "dek": "A thin sheet turns mass and area into thickness.",
+    "question": "How do you measure a dimension too small for a ruler?",
+    "steps": [
+      "Density links mass and volume: ρ = m/V.",
+      "For a uniform sheet, V = area × thickness. Therefore thickness = m/(ρ × area).",
+      "Check units before substituting: g ÷ [(g/cm³) × cm²] = cm.",
+      "The original report contains handwritten measurements, calculations and a conclusion. The explorer uses a clearly labeled hypothetical aluminum sheet to explain the relationship."
+    ],
+    "note": "Experiment A is supplied as a completed scan plus a separate course handout. The new slider does not reproduce measurements from the scan.",
+    "sources": [
+      "exp 1/Answer Exp AThickness of a Metal Sheet.pdf",
+      "exp 1/Exp A Thickness of a metal sheet Spring 2022.pdf",
+      "title/exp a title.pdf"
+    ],
+    "model": "foil",
+    "review": null
+  },
+  {
+    "id": "density",
+    "title": "Measure the same object twice",
+    "tag": "01 · Volume and density",
+    "dek": "Geometry, displacement and a supplied data set.",
+    "question": "Can two ways of finding volume agree?",
+    "steps": [
+      "Geometric volume follows an ideal shape; displacement estimates the space occupied by an object.",
+      "The supplied Data Set 9 gives a cone height of 10.29 cm and diameter of 6.95 cm.",
+      "Use radius = diameter/2, then V = πr²h/3 ≈ 130.1 cm³. Squaring the diameter instead of radius would multiply the answer by four.",
+      "Density = mass/volume. Compare methods using consistent units and keep differences visible rather than choosing a favorite result."
+    ],
+    "note": "The uploaded Experiment 1 record uses an assigned Data Set 9. Those supplied values are not relabeled as personally acquired physical measurements.",
+    "sources": [
+      "exp 1/Exp 01 Volume and Density measurements  Spring 2022.pdf",
+      "exp 1/Experiment #I.pdf",
+      "exp 1/Experiment 1 Data Set 9[1910].pdf",
+      "title/exp 1 title.pdf",
+      "title/exp 1 word title.docx"
+    ],
+    "model": "cone",
+    "review": null
+  },
+  {
+    "id": "nomenclature",
+    "title": "Names encode composition",
+    "tag": "02 · Nomenclature",
+    "dek": "Four handwritten pages of chemical language.",
+    "question": "What is the difference between a coefficient and a subscript?",
+    "steps": [
+      "An ionic formula must have a net charge consistent with the species being named.",
+      "For Mg²⁺ and Cl⁻, the neutral formula is MgCl₂: one magnesium ion and two chloride ions.",
+      "The subscript fixes composition. A coefficient counts multiple formula units and must not be used to repair an incorrect formula.",
+      "Roman numerals identify a variable oxidation state; molecular prefixes indicate atom counts. The source worksheets preserve the original naming responses."
+    ],
+    "note": "The folder called exp 2 contains nomenclature worksheets. Its nested exp 7 folder belongs to the later gas-law project and is grouped there instead.",
+    "sources": [
+      "exp 2/exp 2 answer.pdf"
+    ],
+    "model": "",
+    "review": null
+  },
+  {
+    "id": "limiting",
+    "title": "The reactant that runs out",
+    "tag": "03 · Limiting reactants",
+    "dek": "Zinc and iodine as a stoichiometry reading.",
+    "question": "What sets the maximum possible product?",
+    "steps": [
+      "Begin with a balanced equation: Zn + I₂ → ZnI₂.",
+      "Convert each available reactant amount to moles, then compare it with its coefficient requirement.",
+      "For this 1:1 reaction, the smaller mole amount limits the theoretical product.",
+      "Actual yield would require a measured recovered product mass. The supplied file is a course handout, so no completed yield is claimed."
+    ],
+    "note": "Only the zinc–iodine handout is supplied for Experiment 3. This chapter is a newly written conceptual guide, not an invented submitted report.",
+    "sources": [
+      "exp 3/Exp 03 Zinc and Iodine2022.pdf"
+    ],
+    "model": "",
+    "review": null
+  },
+  {
+    "id": "electrolytes",
+    "title": "When a solution carries charge",
+    "tag": "05 · Electrolytes",
+    "dek": "Solubility, ionic equations and observations.",
+    "question": "Why can a dissolved substance conduct electricity?",
+    "steps": [
+      "Charge carriers must be able to move. Dissolved ions can carry charge through a solution.",
+      "In a simplified complete-dissociation picture, NaCl(aq) contains Na⁺ and Cl⁻ rather than intact NaCl molecules.",
+      "A dissolved molecular nonelectrolyte can remain neutral. “Dissolved” and “ionized” are different statements.",
+      "A net ionic equation removes spectator ions and retains the species that actually change."
+    ],
+    "note": "The 22-page scan is student work; the two other Experiment 5 documents are course handout formats. The particle view is a new ideal schematic, not a conductivity measurement.",
+    "sources": [
+      "exp 5/Exp 05 Solubility and Electrolytes2019 - Tagged.pdf",
+      "exp 5/Exp 05 Solubility and Electrolytes2019.docx",
+      "exp 5/exp 5.pdf",
+      "title/exp5 title .pdf"
+    ],
+    "model": "ions",
+    "review": null
+  },
+  {
+    "id": "copper",
+    "title": "Copper comes full circle",
+    "tag": "06 · Reaction cycle",
+    "dek": "Track one element through different chemical identities.",
+    "question": "Does the copper disappear when the color changes?",
+    "steps": [
+      "Track the copper atoms rather than equating color with the amount of copper present.",
+      "The report follows copper metal through dissolved and solid copper(II) compounds and back to copper metal.",
+      "In an ideal accounting model, chemical reactions change bonding and oxidation state while conserving copper atoms.",
+      "Percent recovery = recovered copper mass / starting copper mass × 100%. Contamination or incomplete recovery can change the measured mass without changing atom conservation."
+    ],
+    "note": "The source includes handwritten observations, a recovery calculation and supplemental work. The explorer summarizes species and oxidation states; it does not invent a new recovery value or reproduce experimental instructions.",
+    "sources": [
+      "exp 6/Exp 6.pdf",
+      "title/exp6 title pdf.pdf",
+      "title/exp6 title.docx"
+    ],
+    "model": "copper",
+    "review": null
+  },
+  {
+    "id": "gas",
+    "title": "One sample, two ledgers",
+    "tag": "07 · Gas laws",
+    "dek": "Compare gravimetric and volumetric composition.",
+    "question": "Do the printed intermediate values follow the raw readings?",
+    "steps": [
+      "The gravimetric method links oxygen mass loss to moles and then to the original sample composition.",
+      "The gas method uses dry-gas pressure P = atmospheric pressure − water-vapor pressure, volume in liters and temperature in kelvin.",
+      "Known-sample trial 1: 860.3 − 415.8 = 444.5 g water, consistent with 0.4445 L at the stated 1 g/mL density.",
+      "Unknown-sample trial 3: the listed beaker readings give 598.3 − 415.6 = 182.7 g, but the derived row says 146.7 g.",
+      "Using 0.1827 L with the other listed trial-3 values gives about 39.3% KClO₃, rather than the reported 31.56%. The archive cannot tell which raw or derived entry was transcribed incorrectly."
+    ],
+    "note": "This report is nested under exp 2/exp 7 in the upload. It is one Experiment 7 record with several templates/merged versions, not multiple separate experiments. Recomputed values are conditional on the printed raw readings.",
+    "sources": [
+      "exp 2/exp 7/EXP 7 Data Table and summary table finished.pdf",
+      "exp 2/exp 7/EXP 7 Data Table.docx",
+      "exp 2/exp 7/EXP 7 Data Table.pdf",
+      "exp 2/exp 7/EXP 7 ending.pdf",
+      "exp 2/exp 7/Experiment #7 start.pdf",
+      "exp 2/exp 7/Experiment #7 start_merged.pdf",
+      "title/exp7 title.pdf"
+    ],
+    "model": "gas",
+    "review": {
+      "source": "EXP 7 Data Table and summary table finished.pdf · PDF p6",
+      "original": "598.3 − 415.6 g is carried forward as 146.7 g.",
+      "checked": "The subtraction is 182.7 g. Recalculate only after confirming which source entry is authoritative."
+    }
+  },
+  {
+    "id": "calorimetry",
+    "title": "Follow the heat",
+    "tag": "08 · Calorimetry",
+    "dek": "A metal, a dissolving salt, neutralization and melting ice.",
+    "question": "Where does energy go when temperature changes?",
+    "steps": [
+      "For a sample whose specific heat is approximately constant, q = mcΔT.",
+      "The surroundings and reaction use opposite heat signs when the combined system is treated as insulated.",
+      "The report lists metal specific heats 0.292, 0.326 and 0.336 J/(g·°C), with mean 0.318 J/(g·°C), and identifies copper.",
+      "The same record reports dissolution near +16.7 kJ/mol, neutralization near −53.2 kJ/mol and fusion near 332 J/g. These are reported summaries, not recomputed from incomplete raw tables here.",
+      "Population and sample standard deviations differ. For the three rounded specific heats, σ ≈ 0.0188 and sample s ≈ 0.0231 J/(g·°C); state the convention instead of calling either a standard error."
+    ],
+    "note": "The Experiment 8 title sheet mistakenly repeats the Experiment 7 gas-law title. Its report content is calorimetry; the mismatch is documented. The summary also repeats “Part D” for two sections. The heat explorer uses a new ideal example.",
+    "sources": [
+      "exp 8/Summary Table for exp8.pdf",
+      "exp 8/exp 8 data 1.docx",
+      "exp 8/exp 8 part 1.pdf",
+      "exp 8/exp 8 part 2.pdf",
+      "title/exp8 title.pdf"
+    ],
+    "model": "heat",
+    "review": null
+  },
+  {
+    "id": "hess",
+    "title": "A reaction can take another route",
+    "tag": "09 · Hess’s law",
+    "dek": "Combine enthalpy changes without losing a sign.",
+    "question": "Why does reversing a reaction reverse ΔH?",
+    "steps": [
+      "Enthalpy is a state function: the net change depends on initial and final states.",
+      "The source summary uses average ΔH values −401 kJ/mol (Part A), −115 kJ/mol (Part B) and −286 kJ/mol for water formation.",
+      "For the chosen reaction combination: ΔH = ΔH_A + ΔH_water − ΔH_B.",
+      "Substitute the rounded source averages: −401 − 286 + 115 = −572 kJ/mol for MgO formation.",
+      "Part A trial 2 shows −901 J but +0.901 kJ. The conversion must preserve the sign: −0.901 kJ. Oxygen in the net formation equation is O₂(g), not O₂(aq)."
+    ],
+    "note": "The −572 kJ/mol result is recombined from rounded reported averages, not a new full calorimeter recalculation. Several source headers say J/mol while their entries are kJ/mol; keep the 1000-fold unit distinction explicit.",
+    "sources": [
+      "exp 9/Summary table for exp 9.docx",
+      "exp 9/exp 9 Summary table.pdf",
+      "education-experiment-hess helping notes.pdf",
+      "title/exp9 title.pdf"
+    ],
+    "model": "hess",
+    "review": {
+      "source": "exp 9 Summary table.pdf · PDF pp1–2",
+      "original": "−901 J is followed by +0.901 kJ; some average headers say J/mol.",
+      "checked": "−901 J = −0.901 kJ. The listed enthalpy averages and final combination are in kJ/mol."
+    }
+  },
+  {
+    "id": "hydrogen",
+    "title": "Light becomes an energy ledger",
+    "tag": "10 · Atomic spectra",
+    "dek": "Calibration curves and quantized transitions.",
+    "question": "Which wavelengths does the calibration actually support?",
+    "steps": [
+      "The workbook supplies 12 spectroscope scale positions and wavelengths in ångströms. Convert Å to nm by dividing by 10.",
+      "The report compares linear, exponential, logarithmic and quadratic fits. Its displayed quadratic has R² = 0.9969; fit quality alone does not establish an accurate calibration outside the data.",
+      "The summary reports hydrogen lines at 660.35, 484.01 and 423.93 nm, assigned to transitions ending at n = 2.",
+      "Using c = 299792458 m/s and E = hc/λ gives frequency; multiply photon energy by Avogadro’s constant and divide by 1000 for kJ/mol.",
+      "For 423.93 nm, the checked energy is about 282.18 kJ/mol; the source lists 282.37. Treat the measured violet line as a calibration result, not an exact theoretical Balmer wavelength."
+    ],
+    "note": "The main calibration data and the spring-energy prelab workbook are different datasets. The original report’s line colors and transition assignments stay visible. New energy calculations use exact SI constants.",
+    "sources": [
+      "exp 10/Data Experiment #10.pdf",
+      "exp 10/Exp 10 data.xlsx",
+      "exp 10/data analysis.pdf",
+      "exp 10/exp 10 charts final.pdf",
+      "exp 10/exp 10 final report.pdf",
+      "exp 10/exponential chart.pdf",
+      "exp 10/linear chart.pdf",
+      "exp 10/logrithmic chart.pdf",
+      "exp 10/polynomial chart.pdf",
+      "exp 10/prelab- linear chart.pdf",
+      "exp 10/prelab- linear chart_merged final.pdf",
+      "exp 10/prelab- polynomial chart.pdf",
+      "exp 10/prelab.xlsx",
+      "exp 10/summary table and conclusion.pdf",
+      "exp 10/supplemental and conclusion.pdf",
+      "title/exp10 title.pdf"
+    ],
+    "model": "hydrogen",
+    "review": null
+  },
+  {
+    "id": "spectra",
+    "title": "Read the light that is missing",
+    "tag": "11 · Colorimetry",
+    "dek": "Five dye exports, a calibration and an unknown.",
+    "question": "Is the color you see the wavelength a dye absorbs most?",
+    "steps": [
+      "A dye’s transmitted appearance and its wavelength of maximum absorption are different ideas.",
+      "The exports contain 2141 wavelength/absorbance readings per dye. The explorer uses their actual numeric rows and reports maxima in the displayed 400–750 nm interval.",
+      "The blue export peaks near 619.986 nm at absorbance 1.210; the summary lists a wavelength of 450 nm. The summary’s peak-position column does not match the raw export peaks.",
+      "The source calibration is A = 0.9897c + 0.019. For unknown D with A = 0.458, c = (0.458 − 0.019)/0.9897 ≈ 0.44357 in the calibration x-axis units.",
+      "The graph labels those units mol/L and the report rounds to 0.444 M. The underlying standard preparation is not sufficiently documented here to certify that unit. Beer–Lambert slope is εl, equal to ε numerically only for a 1 cm optical path."
+    ],
+    "note": "Raw export labels are preserved. No spectra are invented to match the summary. The report’s R² = 0.9907 describes a fit to the calibration data; it does not prove that errors were avoided or that an unknown concentration is accurate.",
+    "sources": [
+      "exp 11/Green data.csv",
+      "exp 11/Summary Table and conclusion.pdf",
+      "exp 11/blue chart final.pdf",
+      "exp 11/blue chart initial.xlsx",
+      "exp 11/blue data.csv",
+      "exp 11/exp 11 final.pdf",
+      "exp 11/exp 11 title-data_analysis.pdf",
+      "exp 11/green chart.pdf",
+      "exp 11/part A data.pdf",
+      "exp 11/part B data.pdf",
+      "exp 11/part C data.pdf",
+      "exp 11/part D Absorbance vs concenration (M).pdf",
+      "exp 11/part D Absorbance vs concenration (ppm).pdf",
+      "exp 11/part D data.pdf",
+      "exp 11/part E data analysis.pdf",
+      "exp 11/part d and e data.pdf",
+      "exp 11/prelab.pdf",
+      "exp 11/purpe chart.pdf",
+      "exp 11/purple data.xlsx",
+      "exp 11/red chart.pdf",
+      "exp 11/red data.csv",
+      "exp 11/yellow chart.pdf",
+      "exp 11/yellow data.csv",
+      "exp 11/yellow data.xlsx",
+      "exp 11 final.pdf",
+      "title/exp 11 title.pdf"
+    ],
+    "model": "spectra",
+    "review": {
+      "source": "Summary Table and conclusion.pdf; raw dye CSV/XLSX exports",
+      "original": "Blue wavelength is listed as 450 nm; slope is described as molar absorptivity.",
+      "checked": "Raw blue data peak at 619.986 nm within 400–750 nm. Calibration slope is ε × path length; x-axis concentration units need source-preparation confirmation."
+    }
+  },
+  {
+    "id": "lewis",
+    "title": "An electron budget on paper",
+    "tag": "12 · Lewis structures",
+    "dek": "Bonds, lone pairs, charges and resonance.",
+    "question": "What must stay constant between resonance structures?",
+    "steps": [
+      "Count total valence electrons, adjusting for the ion’s charge.",
+      "Connect atoms and distribute electrons; track formal charges as bookkeeping, not literal integer atomic charges.",
+      "For nitrate, each resonance contributor has one N=O and two N–O bonds. Formal charges are N +1, double-bonded O 0 and two single-bonded O −1, summing to −1.",
+      "Moving a double bond between contributors changes electron placement, not which atoms are connected. The real ion is not rapidly switching among isolated drawings."
+    ],
+    "note": "The original eight-page scan contains handwritten structures and supplemental work. The nitrate view is a new checkable example, not a claim that all structures in the scan were graded.",
+    "sources": [
+      "exp 12/Experiment #12.pdf",
+      "title/exp 12 title.pdf"
+    ],
+    "model": "lewis",
+    "review": null
+  },
+  {
+    "id": "geometry",
+    "title": "From the page into space",
+    "tag": "13 · Molecular geometry",
+    "dek": "Electron domains shape molecules and polarity.",
+    "question": "Why can polar bonds give a nonpolar molecule?",
+    "steps": [
+      "Begin with a Lewis structure and count electron domains around the central atom.",
+      "Electron-domain geometry includes lone pairs; molecular geometry describes atomic positions.",
+      "Linear CO₂ has opposing equal bond dipoles, so the net molecular dipole cancels. Bent H₂O does not have that symmetry.",
+      "Tetrahedral CH₄ is nonpolar by symmetry. A flat projection in the explorer is a diagram of a 3D arrangement, not a measured structure."
+    ],
+    "note": "The ten-page source has handwritten geometry tables, polarity decisions and supplemental answers. The schematics illustrate selected concepts; original answers remain intact.",
+    "sources": [
+      "exp 13/Experiment 13.pdf"
+    ],
+    "model": "geometry",
+    "review": null
+  },
+  {
+    "id": "cooling",
+    "title": "A plateau with a question",
+    "tag": "14 · Colligative properties",
+    "dek": "Nine cooling traces connect temperature to composition.",
+    "question": "Can the reported molar mass agree while an intermediate value is wrong?",
+    "steps": [
+      "The source interprets freezing points as 43.4 °C for pure lauric acid, 37.8 °C with benzoic acid and 36.7 °C with unknown C8.",
+      "For the calibration: molality = (0.500 g / 122.13 g/mol) / 0.003000 kg ≈ 1.36467 mol/kg.",
+      "Thus Kf = (43.4 − 37.8)/1.36467 ≈ 4.10357 °C·kg/mol.",
+      "For the unknown, molality = (43.4 − 36.7)/Kf ≈ 1.63272 mol/kg. The source lists 0.612 mol/kg, approximately the reciprocal.",
+      "Using 0.6101 g unknown and 2.5023 g solvent gives molar mass ≈ 149.33 g/mol, consistent with the reported 149 g/mol despite the intermediate molality discrepancy."
+    ],
+    "note": "Curves come from the nine individual trial workbooks. Combined workbooks and graph PDFs are additional representations of these records. Freezing-point selections are reported interpretations; no new plateau fit is claimed. Calculations assume a nondissociating solute, i = 1.",
+    "sources": [
+      "exp 14/Summary Table and conclusion.pdf",
+      "exp 14/Summary Table.docx",
+      "exp 14/data analysis.pdf",
+      "exp 14/data.pdf",
+      "exp 14/excel data/part A/part A trial 1 data.xlsx",
+      "exp 14/excel data/part A/part A trial 2 data.xlsx",
+      "exp 14/excel data/part A/part A trial 3 data.xlsx",
+      "exp 14/excel data/part B/part B combined data.xlsx",
+      "exp 14/excel data/part B/part B trail 1 data.xlsx",
+      "exp 14/excel data/part B/part B trail 2 data.xlsx",
+      "exp 14/excel data/part B/part B trail 3 data.xlsx",
+      "exp 14/excel data/part C/part C combined data.xlsx",
+      "exp 14/excel data/part C/part C trail 1 data.xlsx",
+      "exp 14/excel data/part C/part C trail 2 data.xlsx",
+      "exp 14/excel data/part C/part C trail 3 data.xlsx",
+      "exp 14/exp 14 final report.pdf",
+      "exp 14/final graphs and data/part A Graph final.pdf",
+      "exp 14/final graphs and data/part B Graph final.pdf",
+      "exp 14/final graphs and data/part C Graph final.pdf",
+      "exp 14/graphs/part A/part A trail 2 graph.pdf",
+      "exp 14/graphs/part A/part A trail 3 gragh.pdf",
+      "exp 14/graphs/part A/part A trial 1 graph.pdf",
+      "exp 14/graphs/part B/part B trail 1 graph.pdf",
+      "exp 14/graphs/part B/part B trail 2 graph.pdf",
+      "exp 14/graphs/part B/part B trail 3 graph.pdf",
+      "exp 14/graphs/part C/part C trail 1 graph.pdf",
+      "exp 14/graphs/part C/part C trail 2 graph.pdf",
+      "exp 14/graphs/part C/part C trail 3 graph.pdf",
+      "exp 14/prelab.pdf",
+      "title/exp 14 title.pdf"
+    ],
+    "model": "cooling",
+    "review": {
+      "source": "Summary Table and conclusion.pdf · PDF p1",
+      "original": "Part C molality = 0.612 mol/kg; molar mass = 149 g/mol.",
+      "checked": "With the supplied calibration, m ≈ 1.63272 mol/kg and M ≈ 149.33 g/mol. The reported molar mass is consistent; the intermediate molality is not."
+    }
+  },
+  {
+    "id": "antacid",
+    "title": "Measure what the tablet neutralized",
+    "tag": "15 · Acid–base analysis",
+    "dek": "Standardization and a back-titration ledger.",
+    "question": "Why subtract leftover acid from the acid added?",
+    "steps": [
+      "The summary reports HCl at 0.1081 M and NaOH at 0.1589 M.",
+      "Tablet-neutralized acid = initial acid moles − acid remaining. A 1:1 strong acid/base back-titration uses n(remaining acid) = M_base × V_base.",
+      "For trial 1, n = 0.1081 × 0.04212 − 0.1589 × 0.01217 = 0.002619359 mol, close to the source 0.002616 mol after rounding/input choices.",
+      "The report gives whole-tablet estimates 0.01147, 0.01017 and 0.009687 mol and mean 0.01045 mol. Scaling requires the whole-tablet mass, which is not supplied in this summary table.",
+      "For KHP standardization, a larger erroneously recorded titrant volume lowers calculated molarity. Averaging alone does not remove that systematic bias."
+    ],
+    "note": "The tablet slider is an analytical sensitivity model using the printed concentrations and trial-1 acid volume. It does not prescribe medication use or imply the model values are new experimental trials.",
+    "sources": [
+      "exp 15/Summary table and conclusion.pdf",
+      "exp 15/Summary table for results.docx",
+      "exp 15/data analysis.pdf",
+      "exp 15/data.pdf",
+      "exp 15/exp 15 fianl lab report.pdf",
+      "exp 15/pre lab.pdf",
+      "title/exp 15 title.pdf"
+    ],
+    "model": "antacid",
+    "review": null
+  },
+  {
+    "id": "titration",
+    "title": "The steepest change tells a story",
+    "tag": "16 · Titration curve",
+    "dek": "Measured pH and its first numerical derivative.",
+    "question": "Where does the measured curve locate equivalence?",
+    "steps": [
+      "The workbook records buret readings and pH. Added volume is the buret reading minus its initial 0.200 mL.",
+      "Between 17.00 and 17.05 mL added, pH rises from 6.13 to 9.93.",
+      "The finite-difference slope is (9.93 − 6.13)/(17.05 − 17.00) = 76 pH units per mL.",
+      "Place that slope at the interval midpoint, 17.025 mL. It is the largest adjacent-point slope in this dataset and matches the reported equivalence estimate.",
+      "The summary’s calculated 17.014 mL differs by 0.011 mL. The data spacing limits resolution: the derivative midpoint is an estimate, not a proof of an exact pH-7 point."
+    ],
+    "note": "Both plotted pH and the derivative are based on the actual workbook. The summary lists cresol red. This is not an idealized simulation disguised as measured data, and the original Excel formulas remain available read-only.",
+    "sources": [
+      "exp 16/Summary Table of results.docx",
+      "exp 16/Summary.pdf",
+      "exp 16/data analysis.pdf",
+      "exp 16/data main.pdf",
+      "exp 16/data sub.pdf",
+      "exp 16/data.xlsx",
+      "exp 16/final report.pdf",
+      "exp 16/first derivation graph.pdf",
+      "exp 16/pH vs volume of NaOH graph.pdf",
+      "exp 16/prelab.pdf",
+      "title/exp 16 title.pdf"
+    ],
+    "model": "titration",
+    "review": null
+  },
+  {
+    "id": "homework",
+    "title": "The problem-solving shelf",
+    "tag": "Practice · Homework",
+    "dek": "Prompts, handwritten work and revisions in course order.",
+    "question": "What does a good solution make visible?",
+    "steps": [
+      "State the known values and the quantity requested. Keep the problem’s unit and chemical-entity definitions visible.",
+      "Choose the governing relationship before substituting numbers: mass balance, stoichiometry, gas law, energy, electronic structure or acid–base accounting.",
+      "Carry units and guard digits through the calculation; round the final result to justified precision.",
+      "The archive includes original prompts, completed scans and two differently labeled Assignment 11 records. Those filenames are preserved rather than silently merged."
+    ],
+    "note": "This shelf organizes the supplied homework files; no missing Assignment 8 or 10 is reconstructed. New steps are general explanatory framing, not a fabricated solution key or exhaustive grading of the submitted pages.",
+    "sources": [
+      "homework/Chem 400 Spring 2022 Homework Assignment 1.pdf",
+      "homework/Chem 400 Spring 2022 Homework Assignment 2-2.pdf",
+      "homework/Chem 400 Spring 2022 Homework Assignment 3.pdf",
+      "homework/Chem 400 Spring 2022 Homework Assignment 4.pdf",
+      "homework/Chem 400 Spring 2022 Homework Assignment 5.pdf",
+      "homework/Chem 400 Spring 2022 Homework Assignment 7.pdf",
+      "homework/HW 3.pdf",
+      "homework/HW4.pdf",
+      "homework/Homework 1 answer.pdf",
+      "homework/Homework 2 answer.pdf",
+      "homework/Homework Assignment #11.pdf",
+      "homework/Homework Assignment #12.pdf",
+      "homework/Homework Assignment #13.pdf",
+      "homework/Homework Assignment #14.pdf",
+      "homework/Homework Assignment #15.pdf",
+      "homework/Homework Assignment #6.pdf",
+      "homework/Homework Assignment #9.pdf",
+      "homework/Homework Assignment11 answer.pdf",
+      "homework/homework assignment 7.pdf",
+      "homework/hw5.pdf"
+    ],
+    "model": "",
+    "review": null
+  },
+  {
+    "id": "worksheets",
+    "title": "The reasoning between experiments",
+    "tag": "Practice · Worksheets",
+    "dek": "Fifteen worksheets connect the laboratory ideas.",
+    "question": "How do many smaller problems build one chemical toolkit?",
+    "steps": [
+      "Worksheets 1–4 connect dimensions, composition, moles and solution stoichiometry.",
+      "Worksheets 5–6 develop gas-law reasoning; 7–9 connect heat, Hess’s law and energy relations.",
+      "Worksheets 10–12 develop periodic trends, bond energies, resonance and bonding/overlap descriptions.",
+      "Worksheets 13–15 address intermolecular forces, phase behavior and acid–base calculations. Each original remains separately accessible."
+    ],
+    "note": "The supplied worksheet set contains student annotations and one separate Worksheet 1 prompt. No comprehensive grading claim is made. Source wording and historical course conventions remain in the original downloads.",
+    "sources": [
+      "worksheet/Chem 400 Spring 2022 worksheet 1.pdf",
+      "worksheet/Worksheet #1.pdf",
+      "worksheet/Worksheet #10.pdf",
+      "worksheet/Worksheet #11.pdf",
+      "worksheet/Worksheet #12.pdf",
+      "worksheet/Worksheet #13.pdf",
+      "worksheet/Worksheet #14.pdf",
+      "worksheet/Worksheet #15.pdf",
+      "worksheet/Worksheet #2.pdf",
+      "worksheet/Worksheet #3.pdf",
+      "worksheet/Worksheet #4.pdf",
+      "worksheet/Worksheet #5.pdf",
+      "worksheet/Worksheet #6.pdf",
+      "worksheet/Worksheet #7.pdf",
+      "worksheet/Worksheet #8.pdf",
+      "worksheet/Worksheet #9.pdf"
+    ],
+    "model": "",
+    "review": null
+  }
+]
