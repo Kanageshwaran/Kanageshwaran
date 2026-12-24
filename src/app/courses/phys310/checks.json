@@ -1,0 +1,334 @@
+[
+  {
+    "id": "spring-energy",
+    "title": "Energy needs energy units",
+    "topic": "Energy",
+    "pages": [
+      1
+    ],
+    "problem": "Q1: A 0.100 kg mass is attached to a 360 N/m spring stretched 0.10 m. Find its initial spring potential energy.",
+    "submitted": "PE = 1.8 N",
+    "result": "1.8 J",
+    "status": "Unit correction",
+    "steps": [
+      "Use elastic energy: U = ½kx².",
+      "Convert stretch: 10 cm = 0.10 m.",
+      "U = ½ × 360 × (0.10)² = 1.8.",
+      "(N/m) × m² = N·m = J."
+    ],
+    "note": "The numerical value is right. The boxed N is a force unit; spring energy must be in joules. Model: ideal spring, measured from equilibrium.",
+    "kind": "spring",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "spring-speed",
+    "title": "Stored energy becomes speed",
+    "topic": "Energy",
+    "pages": [
+      1
+    ],
+    "problem": "Q2: For the same spring and mass, find the maximum speed after release.",
+    "submitted": "v = 6 m/s",
+    "result": "6 m/s",
+    "status": "Consistent",
+    "steps": [
+      "Assume release from rest and no energy loss.",
+      "½kx² = ½mv² at equilibrium.",
+      "v = x√(k/m) = 0.10√(360/0.100).",
+      "v = 6 m/s."
+    ],
+    "note": "Consistent with an ideal spring oscillator. Maximum speed occurs at equilibrium, not maximum stretch.",
+    "kind": "spring",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "spring-total",
+    "title": "The total stays constant",
+    "topic": "Energy",
+    "pages": [
+      2
+    ],
+    "problem": "Q3: What is the total mechanical energy of that spring system?",
+    "submitted": "E total = 1.8 N",
+    "result": "1.8 J",
+    "status": "Unit correction",
+    "steps": [
+      "Initially the mass is at rest, so K = 0.",
+      "E = K + U = 0 + 1.8 J.",
+      "At equilibrium the same 1.8 J is kinetic energy."
+    ],
+    "note": "The number agrees with Q1. Change N to J. Conservation assumes the ideal oscillator model without friction.",
+    "kind": "spring",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "lift-acceleration",
+    "title": "Add forces before using F = ma",
+    "topic": "Forces",
+    "pages": [
+      2
+    ],
+    "problem": "Q4: A 27.5 N upward tension acts on a 2.5 kg ball. Find its acceleration.",
+    "submitted": "a = 1 m/s²",
+    "result": "1 m/s² upward",
+    "status": "Consistent",
+    "steps": [
+      "Take upward as positive and use the notebook’s g = 10 m/s².",
+      "Weight mg = 2.5 × 10 = 25 N downward.",
+      "F net = 27.5 − 25 = 2.5 N upward.",
+      "a = F net/m = 2.5/2.5 = 1 m/s² upward."
+    ],
+    "note": "The notebook calculation is consistent with g = 10. With g = 9.8, the answer would be 1.2 m/s²; keep the chosen convention explicit.",
+    "kind": "forces",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "lift-net",
+    "title": "Tension is not net force",
+    "topic": "Forces",
+    "pages": [
+      2,
+      3
+    ],
+    "problem": "Q5: Find the net force on the same ball.",
+    "submitted": "F = 2.5 N",
+    "result": "2.5 N upward",
+    "status": "Consistent",
+    "steps": [
+      "Identify tension upward and weight downward.",
+      "F net = T − mg.",
+      "F net = 27.5 − 25 = 2.5 N."
+    ],
+    "note": "The boxed answer continues onto page 3. Direction is upward; the source’s calculation uses g = 10.",
+    "kind": "forces",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "heavy-ball",
+    "title": "Mass times measured acceleration",
+    "topic": "Forces",
+    "pages": [
+      3
+    ],
+    "problem": "Q6: A 2.5 kg ball accelerates at 8.0 m/s². Find the net-force magnitude.",
+    "submitted": "F = 20 N",
+    "result": "20 N",
+    "status": "Consistent",
+    "steps": [
+      "Use the net force, not an individual force.",
+      "F net = ma = 2.5 × 8.0.",
+      "F net = 20 N."
+    ],
+    "note": "The direction of the net force is the acceleration direction; only magnitude is requested.",
+    "kind": "forces",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "graph-area",
+    "title": "Read motion as signed area",
+    "topic": "Motion",
+    "pages": [
+      3,
+      4
+    ],
+    "problem": "Q7: From the hand-drawn velocity graph, find displacement over the first 9 seconds.",
+    "submitted": "d = 3 + 6 + 4.5 − 2 = 11.5 m",
+    "result": "11.5 m under the stated graph reading",
+    "status": "Graph interpretation",
+    "steps": [
+      "Read the sketch as points (0,0), (2,3), (4,3), (7,0), (9,−2).",
+      "Positive area: ½(2)(3) + (2)(3) + ½(3)(3) = 13.5 m.",
+      "Negative area from 7 to 9 s: −½(2)(2) = −2 m.",
+      "Signed displacement = 13.5 − 2 = 11.5 m; total distance = 15.5 m."
+    ],
+    "note": "The hand-drawn axes and plateau are not perfectly straight. The model makes the notebook’s intended area decomposition explicit; it is not a recovered instructor graph or an official grade.",
+    "kind": "graph",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "apex-speed",
+    "title": "A pause in velocity, not gravity",
+    "topic": "Gravity",
+    "pages": [
+      4
+    ],
+    "problem": "Q8: A ball is thrown straight upward at 14 m/s. What is its velocity at maximum height?",
+    "submitted": "v = 0",
+    "result": "0 m/s",
+    "status": "Consistent",
+    "steps": [
+      "Use upward-positive velocity: v(t) = 14 − 10t.",
+      "At the top, the ball changes from rising to falling.",
+      "At that instant v = 0; acceleration remains −10 m/s²."
+    ],
+    "note": "This zero velocity applies to a straight-up throw. A projectile with horizontal motion still has horizontal velocity at its apex.",
+    "kind": "flight",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "apex-height",
+    "title": "How high does 14 m/s go?",
+    "topic": "Gravity",
+    "pages": [
+      4,
+      5
+    ],
+    "problem": "Q9: Find the height gained by the same ball, using g = 10 m/s².",
+    "submitted": "t = 1.4 s; d = 9.8 m",
+    "result": "9.8 m above release",
+    "status": "Consistent",
+    "steps": [
+      "At the top: 0 = 14 − 10t, so t = 1.4 s.",
+      "Δy = v₀t − ½gt².",
+      "Δy = 14(1.4) − 5(1.4)² = 19.6 − 9.8.",
+      "Δy = 9.8 m."
+    ],
+    "note": "Height is measured above the release point. The source’s working continues on page 5.",
+    "kind": "flight",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "block-energy",
+    "title": "Net work changes kinetic energy",
+    "topic": "Energy",
+    "pages": [
+      5
+    ],
+    "problem": "Q10: A 5 N pull and 2 N opposing friction act on a 0.25 kg block over 1.5 m. Find ΔK.",
+    "submitted": "W = 4.5 J",
+    "result": "ΔK = 4.5 J",
+    "status": "Consistent",
+    "steps": [
+      "The displacement is along the pull.",
+      "W pull = 5 × 1.5 = 7.5 J.",
+      "W friction = −2 × 1.5 = −3 J.",
+      "ΔK = W net = 7.5 − 3 = 4.5 J."
+    ],
+    "note": "Use the signed work sum. The normal force and gravity do zero work for horizontal displacement.",
+    "kind": "work",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "friction-work",
+    "title": "Friction removes mechanical energy",
+    "topic": "Energy",
+    "pages": [
+      5
+    ],
+    "problem": "Q11: For the same block, find work done by the 2 N friction force.",
+    "submitted": "W = −3 J",
+    "result": "−3 J",
+    "status": "Consistent",
+    "steps": [
+      "W = Fd cos θ.",
+      "Friction is opposite displacement: θ = 180°.",
+      "W = 2 × 1.5 × (−1) = −3 J."
+    ],
+    "note": "The negative sign is physically meaningful: friction transfers energy out of the block’s mechanical motion.",
+    "kind": "work",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "block-speed",
+    "title": "From net work to final speed",
+    "topic": "Energy",
+    "pages": [
+      6
+    ],
+    "problem": "Q12: If that block starts from rest, what is its speed after 1.5 m?",
+    "submitted": "v = 6 m/s",
+    "result": "6 m/s",
+    "status": "Consistent",
+    "steps": [
+      "K initial = 0 and ΔK = 4.5 J.",
+      "½mv² = 4.5.",
+      "v² = 2(4.5)/0.25 = 36.",
+      "Speed v = √36 = 6 m/s."
+    ],
+    "note": "The final result is right. The source’s extra line KE = PE is unnecessary here: use net work = change in kinetic energy.",
+    "kind": "work",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "pull-work",
+    "title": "The positive part of the work budget",
+    "topic": "Energy",
+    "pages": [
+      6
+    ],
+    "problem": "Q13: Find work done by the 5 N pulling force.",
+    "submitted": "W = 7.5 J",
+    "result": "7.5 J",
+    "status": "Consistent",
+    "steps": [
+      "Pull and displacement point in the same direction.",
+      "W = Fd cos 0°.",
+      "W = 5 × 1.5 = 7.5 J."
+    ],
+    "note": "Do not subtract friction when asked for work by the pull alone. Subtract it for net work.",
+    "kind": "work",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "drop-velocity",
+    "title": "Velocity is not displacement",
+    "topic": "Gravity",
+    "pages": [
+      7
+    ],
+    "problem": "Q14: A steel ball is dropped from rest. Find its velocity after 1.2 s, using g = 10 m/s².",
+    "submitted": "v = 7.2 m/s down, using v = v₀t + ½at²",
+    "result": "12 m/s downward",
+    "status": "Formula correction",
+    "steps": [
+      "Choose downward positive; v₀ = 0.",
+      "Velocity: v = v₀ + at = 0 + 10(1.2) = 12 m/s.",
+      "Displacement: s = v₀t + ½at² = 5(1.2)² = 7.2 m.",
+      "The source calculated a distance and labeled it as velocity."
+    ],
+    "note": "Check dimensions: (m/s²) × s² gives meters; (m/s²) × s gives m/s. With upward positive the same velocity is −12 m/s.",
+    "kind": "drop",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "elevator",
+    "title": "Downward acceleration can have upward tension",
+    "topic": "Forces",
+    "pages": [
+      7
+    ],
+    "problem": "Q15: A 500 kg elevator accelerates downward at 2.0 m/s². Find cable tension, using g = 10 m/s².",
+    "submitted": "F = 4000 N",
+    "result": "4000 N upward",
+    "status": "Consistent",
+    "steps": [
+      "Take upward positive: a = −2.0 m/s².",
+      "T − mg = ma.",
+      "T = m(g + a) = 500(10 − 2).",
+      "T = 4000 N; weight is 5000 N, so net force is 1000 N down."
+    ],
+    "note": "The source’s free-body diagram and signed calculation agree. Tension is smaller than weight.",
+    "kind": "elevator",
+    "source": "Exam 1 corrections.pdf"
+  },
+  {
+    "id": "bridge",
+    "title": "Time reveals the height",
+    "topic": "Gravity",
+    "pages": [
+      8
+    ],
+    "problem": "Q16: A stone is dropped from a bridge and reaches water in 2.0 s. How high is the bridge?",
+    "submitted": "d = 20 m",
+    "result": "20 m for g = 10 m/s²",
+    "status": "Consistent",
+    "steps": [
+      "Assume release from rest and negligible air resistance.",
+      "h = ½gt².",
+      "h = ½ × 10 × (2.0)² = 20 m."
+    ],
+    "note": "The notebook uses a 2.0 s drop. The separate Exam 1 practice sheet instead gives a horizontal throw lasting 2.5 s; those are different inputs.",
+    "kind": "drop",
+    "source": "Exam 1 corrections.pdf"
+  }
+]

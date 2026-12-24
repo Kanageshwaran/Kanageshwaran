@@ -1,0 +1,115 @@
+[
+  {
+    "id": "units",
+    "title": "Convert a 555 ft building",
+    "topic": "Fundamentals",
+    "source": "01_PHYS310_PS_Fundamentals.docx",
+    "problem": "A building is 555 ft high. What is its height in meters?",
+    "steps": [
+      "Use the exact conversion 1 ft = 0.3048 m.",
+      "555 ft × 0.3048 m/ft = 169.164 m.",
+      "To three significant figures: 169 m."
+    ],
+    "result": "169 m",
+    "note": "New worked solution; no submitted answer appears in the typed worksheet."
+  },
+  {
+    "id": "road-speed",
+    "title": "From mph to SI speed",
+    "topic": "Fundamentals",
+    "source": "01_PHYS310_PS_Fundamentals.docx",
+    "problem": "Convert 60.6 miles per hour to meters per second.",
+    "steps": [
+      "1 mph = 0.44704 m/s exactly.",
+      "60.6 × 0.44704 = 27.090624.",
+      "Round to three significant figures."
+    ],
+    "result": "27.1 m/s",
+    "note": "New worked solution, not a correction of a supplied student answer."
+  },
+  {
+    "id": "short-drop",
+    "title": "The worksheet’s 0.6-second drop",
+    "topic": "Gravity",
+    "source": "03_PHYS310_PS_FallingObjectsProjectileMotion.docx",
+    "problem": "With g = 10 m/s², find velocity and distance after a 0.6 s drop from rest.",
+    "steps": [
+      "Downward-positive velocity v = gt = 6 m/s.",
+      "Distance s = ½gt² = 5(0.6)² = 1.8 m."
+    ],
+    "result": "6 m/s down; 1.8 m",
+    "note": "Different time from notebook Q14. These values must not be substituted for the 1.2 s problem."
+  },
+  {
+    "id": "horizontal-bridge",
+    "title": "Horizontal throw, vertical fall",
+    "topic": "Gravity",
+    "source": "07_PHYS310_PS_Exam1.docx",
+    "problem": "A stone is thrown horizontally at 20 m/s and lands 2.5 s later. Find bridge height.",
+    "steps": [
+      "Assume g = 10 m/s² and no air resistance.",
+      "Initial vertical velocity is zero, so h = ½gt².",
+      "h = 5(2.5)² = 31.25 m; horizontal distance is 20(2.5) = 50 m.",
+      "Using g = 9.8 instead gives height 30.625 m."
+    ],
+    "result": "31.25 m (g = 10); 30.625 m (g = 9.8)",
+    "note": "The worksheet does not state g. Both conventions are disclosed. This is not notebook Q16."
+  },
+  {
+    "id": "practice-spring",
+    "title": "Keep the spring inputs together",
+    "topic": "Energy",
+    "source": "07_PHYS310_PS_Exam1.docx",
+    "problem": "A 0.200 kg mass on a 360 N/m spring is released from a 0.14 m stretch. Find initial/total energy and maximum speed.",
+    "steps": [
+      "Ideal oscillator, released from rest: U = E = ½kx².",
+      "E = ½(360)(0.14)² = 3.528 J.",
+      "v max = x√(k/m) = 0.14√(360/0.200) ≈ 5.94 m/s."
+    ],
+    "result": "3.528 J; 5.94 m/s",
+    "note": "The notebook instead uses 0.100 kg and 0.10 m. It is a different case, not conflicting arithmetic."
+  },
+  {
+    "id": "seesaw",
+    "title": "Balance the turning effects",
+    "topic": "Rotation",
+    "source": "07_PHYS310_PS_Exam1.docx",
+    "problem": "A 300 N student sits 1.4 m from a pivot. Robby balances her at 0.7 m. Find Robby’s weight.",
+    "steps": [
+      "Assume a balanced beam with its own torque negligible or balanced.",
+      "Equal opposite torques: 300(1.4) = W(0.7).",
+      "W = 420/0.7 = 600 N."
+    ],
+    "result": "600 N",
+    "note": "A balance problem from the practice sheet; no student solution is supplied."
+  },
+  {
+    "id": "wrench",
+    "title": "A longer lever changes torque",
+    "topic": "Rotation",
+    "source": "06_PHYS100_ProblemSession_RotationalMotion.docx",
+    "problem": "A perpendicular 50 N force is applied 24 cm from a wrench pivot. What is torque, and what if applied halfway along?",
+    "steps": [
+      "τ = rF sin θ and θ = 90°.",
+      "At 0.24 m: τ = 0.24(50) = 12 N·m.",
+      "At 0.12 m: τ = 0.12(50) = 6 N·m."
+    ],
+    "result": "12 N·m; 6 N·m halfway",
+    "note": "Torque has the same dimensions as energy but is written N·m here to distinguish turning effect from work."
+  },
+  {
+    "id": "angular-units",
+    "title": "A question with mismatched units",
+    "topic": "Rotation",
+    "source": "06_PHYS100_LectureSheet_RotationalMotion.docx",
+    "problem": "A merry-go-round starts from rest at 0.005 rev/s² for 1 min. The sheet asks for rotational velocity but lists choices in revolutions.",
+    "steps": [
+      "Convert 1 min = 60 s.",
+      "Angular velocity ω = αt = 0.005(60) = 0.30 rev/s.",
+      "Angular displacement θ = ½αt² = ½(0.005)(60)² = 9.0 rev.",
+      "9.0 rev matches a displacement choice, not the requested velocity."
+    ],
+    "result": "Velocity: 0.30 rev/s; displacement: 9.0 rev",
+    "note": "This is a source-question unit mismatch, not an identified student mistake."
+  }
+]
