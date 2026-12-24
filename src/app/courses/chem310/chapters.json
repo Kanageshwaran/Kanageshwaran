@@ -1,0 +1,319 @@
+[
+  {
+    "id": "measurement",
+    "title": "A number needs a unit",
+    "tag": "01 · Foundations",
+    "dek": "From powers of ten to dimensional analysis.",
+    "question": "How do units keep a calculation honest?",
+    "steps": [
+      "Write the measured quantity with its unit. A conversion factor equals one, so it changes the unit without changing the physical quantity.",
+      "For the new example: 2.50 m × (100 cm / 1 m) = 250. cm. The meter units cancel; 100 cm per m is exact.",
+      "Keep the original three significant figures: 2.50 × 10² cm makes the precision explicit.",
+      "For addition, round to the least precise decimal place; for multiplication, use the fewest significant figures. Carry guard digits until the end."
+    ],
+    "note": "The BW2 scans are handwritten coursework. The two August lecture decks and Chapter 2 review sheets are teaching/reference material. The unit explorer is a new example, not an extracted student answer.",
+    "sources": [
+      "BW2A.pdf",
+      "BW2B.pdf",
+      "BW2C.pdf",
+      "Measurement.pdf",
+      "Math Review.pdf",
+      "8-23-21 (Monday).pptx",
+      "8-25-21 (Wednesday).pptx",
+      "ch02_extra_metric_and_da_practice.docx",
+      "ch02_extra_wp_and_da_practice.docx",
+      "ch02_metric_system_review.docx",
+      "ch02_percents_review-1-1.pdf",
+      "ch02_sig_fig_review.docx",
+      "metric_prefixes_and_exponents.pdf"
+    ],
+    "model": "units"
+  },
+  {
+    "id": "matter",
+    "title": "Change, or a new substance?",
+    "tag": "02 · Matter",
+    "dek": "Sorting physical properties and chemical changes.",
+    "question": "Does a visible change always mean a chemical reaction?",
+    "steps": [
+      "A physical change alters state, size or arrangement without changing chemical identity.",
+      "A chemical change produces different chemical substances. A visible observation alone needs interpretation.",
+      "Melting ice is H₂O(s) → H₂O(l): identity stays H₂O. A balanced reaction describes a change in composition.",
+      "Keep observations separate from conclusions: a bubble can be boiling or a reaction product, depending on context."
+    ],
+    "note": "BW3 contains the student’s matter classifications. The physical/chemical changes lab file is principally an assignment handout; no completed measurement table is inferred.",
+    "sources": [
+      "BW3.pdf",
+      "Ch310Lab03PhysChemChgsF'17.docx"
+    ],
+    "model": ""
+  },
+  {
+    "id": "atoms",
+    "title": "Identity in the nucleus",
+    "tag": "03 · Atoms",
+    "dek": "Protons, neutrons, isotopes and ions.",
+    "question": "What changes when an atom becomes an ion?",
+    "steps": [
+      "Atomic number Z counts protons and fixes element identity.",
+      "Mass number A counts protons plus neutrons. Neutrons = A − Z.",
+      "Electrons determine charge: charge = protons − electrons.",
+      "For the new example ²³Na⁺: 11 protons, 12 neutrons, 10 electrons. Removing one electron changes charge, not the element."
+    ],
+    "note": "The sodium tile is a new explanatory example. The original BW4 isotope/ion tables remain available for comparison; no full grading audit is claimed.",
+    "sources": [
+      "BW4.pdf",
+      "ions_and_elements.pdf"
+    ],
+    "model": "atoms"
+  },
+  {
+    "id": "names",
+    "title": "Read the formula",
+    "tag": "04 · Chemical language",
+    "dek": "Names, charges and subscripts.",
+    "question": "Why is magnesium chloride MgCl₂?",
+    "steps": [
+      "Magnesium forms Mg²⁺; chloride is Cl⁻.",
+      "Two chloride ions balance one magnesium ion: (+2) + 2(−1) = 0.",
+      "A subscript changes the composition of a formula unit. A coefficient changes how many units participate.",
+      "Name ionic compounds by cation then anion. Roman numerals identify a variable-charge metal’s oxidation state."
+    ],
+    "note": "BW5A and BW5B cover ionic, molecular and acid naming. Reference ion lists are preserved; this example does not replace the original handwritten responses.",
+    "sources": [
+      "BW5A.pdf",
+      "BW5B.pdf",
+      "310 (CH 1) PT with solubility rules, activities, Ox #s, and conversions.pdf"
+    ],
+    "model": ""
+  },
+  {
+    "id": "reactions",
+    "title": "Every atom accounted for",
+    "tag": "05 · Reactions",
+    "dek": "Balancing equations and recognizing reaction patterns.",
+    "question": "What may change when balancing an equation?",
+    "steps": [
+      "Write correct formulas first. Balancing changes coefficients, never subscripts.",
+      "In H₂ + O₂ → H₂O, oxygen counts differ: 2 on the left, 1 on the right.",
+      "Use 2H₂ + O₂ → 2H₂O to obtain four H atoms and two O atoms on each side.",
+      "The ratio 2:1:2 is the smallest positive whole-number ratio. Any common multiple is balanced, but not simplest."
+    ],
+    "note": "The interactive water equation is a new atom-accounting model. BW6 and BW7 contain original balancing, solubility and reaction work. Molecule icons are schematic, not an experimental animation.",
+    "sources": [
+      "BW6.pdf",
+      "BW7.pdf"
+    ],
+    "model": "balance"
+  },
+  {
+    "id": "moles",
+    "title": "A bridge between scales",
+    "tag": "06 · Amount of substance",
+    "dek": "Particles become moles; moles become grams.",
+    "question": "Why divide mass by molar mass?",
+    "steps": [
+      "A mole counts 6.02214076 × 10²³ specified entities.",
+      "With molar mass M in g/mol, n = m/M has units mol.",
+      "For 24.305 g Mg and M = 24.305 g/mol, n = 1 mol Mg.",
+      "Always specify the entity: atoms, molecules, ions or formula units are different things."
+    ],
+    "note": "BW8 contains atomic-mass, mole and composition calculations. The explanatory Mg example is newly written; the oxide lab later applies the same bridge to the recorded 0.268 g sample.",
+    "sources": [
+      "BW8.pdf"
+    ],
+    "model": ""
+  },
+  {
+    "id": "stoichiometry",
+    "title": "Let the equation set the ratio",
+    "tag": "07 · Stoichiometry",
+    "dek": "From a measured mass to a predicted product.",
+    "question": "How can an equation predict a mass?",
+    "steps": [
+      "Convert the known mass to moles.",
+      "Use the balanced equation’s coefficient ratio to move to the target substance.",
+      "Convert the target moles to grams using its molar mass.",
+      "Theoretical yield is a model prediction from a limiting reactant. Actual yield is measured; percent yield compares actual/theoretical × 100%."
+    ],
+    "note": "BW9 is the original stoichiometry problem set. The copper–silver report provides a concrete yield check later in the project sequence.",
+    "sources": [
+      "BW9.pdf"
+    ],
+    "model": ""
+  },
+  {
+    "id": "light",
+    "title": "Atoms and light",
+    "tag": "08 · Electronic structure",
+    "dek": "From electromagnetic radiation to electron arrangements.",
+    "question": "What connects wavelength and photon energy?",
+    "steps": [
+      "For light in vacuum, c = λν.",
+      "A photon has E = hν, so E = hc/λ.",
+      "Shorter wavelength means higher frequency and higher photon energy.",
+      "Atomic spectra connect discrete energy differences with absorbed or emitted photons."
+    ],
+    "note": "BW11 contains handwritten electronic-structure and radiation work. The chapter is a conceptual reading path; no missing spectrum or measured emission data are invented.",
+    "sources": [
+      "BW11.pdf"
+    ],
+    "model": ""
+  },
+  {
+    "id": "bonding",
+    "title": "Shape changes the story",
+    "tag": "09 · Bonding",
+    "dek": "Lewis structures, geometry and polarity.",
+    "question": "Why can polar bonds produce a nonpolar molecule?",
+    "steps": [
+      "Count valence electrons and construct a Lewis structure before predicting shape.",
+      "Electron domains arrange to reduce repulsion; lone pairs affect molecular shape.",
+      "CO₂ is linear: its equal bond dipoles cancel. H₂O is bent: its O–H bond dipoles do not cancel.",
+      "The source notes compare CH₄, NH₃, H₂O and CO₂. Molecular polarity depends on both bond polarity and geometry."
+    ],
+    "note": "BW12 and the November 15 notes are student records. The geometry viewer is a new schematic; projected tetrahedral geometry is not a literal flat structure. Angle values are approximate.",
+    "sources": [
+      "BW12.pdf",
+      "Lecture notes 11-15.pdf"
+    ],
+    "model": "bonding"
+  },
+  {
+    "id": "gases",
+    "title": "Pressure has a partner",
+    "tag": "10 · Gases",
+    "dek": "A simple curve for an inverse relationship.",
+    "question": "What happens to pressure when volume doubles?",
+    "steps": [
+      "For an ideal gas, PV = nRT.",
+      "At constant amount and absolute temperature, PV is constant.",
+      "If volume doubles, pressure halves; the graph is a curve, not a straight line.",
+      "Use kelvin for temperature. The explorer fixes PV = 10 L·atm as an illustrative value, not a measured course dataset."
+    ],
+    "note": "BW13 contains gas-law calculations. The plotted curve is a new ideal model at fixed n and T; it is not a reconstructed laboratory result.",
+    "sources": [
+      "BW13.pdf"
+    ],
+    "model": "gas"
+  },
+  {
+    "id": "solutions",
+    "title": "The part and the whole",
+    "tag": "11 · Solutions",
+    "dek": "Composition, concentration and a denominator that matters.",
+    "question": "What does percent by mass actually divide by?",
+    "steps": [
+      "Percent by mass = mass of solute / total solution mass × 100%.",
+      "Total solution mass includes solute plus solvent.",
+      "Molarity is different: moles of solute per liter of solution, not per liter of solvent.",
+      "Keeping those denominators explicit prevents a plausible-looking number from answering the wrong question."
+    ],
+    "note": "BW15 covers solution calculations and concentration. The adjustable mass-fraction bar is a new example; source measurements are not changed.",
+    "sources": [
+      "BW15.pdf"
+    ],
+    "model": "solution"
+  },
+  {
+    "id": "acids",
+    "title": "Count transferable protons",
+    "tag": "12 · Acids and bases",
+    "dek": "Conjugate pairs and neutralization.",
+    "question": "What connects a balanced equation to titration?",
+    "steps": [
+      "A Brønsted–Lowry acid donates a proton; a base accepts one.",
+      "Conjugate partners differ by one H⁺.",
+      "For acetic acid and hydroxide: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.",
+      "At equivalence, this monoprotic acid reacts in a 1:1 mole ratio with hydroxide. An indicator endpoint is an observation, not the definition of equivalence."
+    ],
+    "note": "BW16 contains conjugate-pair, acid–base and pH work. The titration report records an endpoint difficulty; the project page separates that reflection from an ideal stoichiometric model.",
+    "sources": [
+      "BW16.pdf"
+    ],
+    "model": ""
+  },
+  {
+    "id": "oxide",
+    "title": "A formula from three weighings",
+    "tag": "Project 01 · November 2021",
+    "dek": "Magnesium oxide: turn a balance reading into an atom ratio.",
+    "question": "Do the measured masses support a 1:1 Mg:O ratio?",
+    "steps": [
+      "Mg mass = 32.034 − 31.766 = 0.268 g.",
+      "Product mass = 32.185 − 31.766 = 0.419 g; oxygen gain = 0.419 − 0.268 = 0.151 g.",
+      "n(Mg) = 0.268/24.305 = 0.0110265 mol; n(O) = 0.151/15.999 = 0.00943809 mol.",
+      "Divide by the smaller amount: Mg:O ≈ 1.168:1. Expected MgO is 1:1; the measured ratio deviates by about 16.8% relative to that expected ratio.",
+      "The source labels n(O) “0.00944 g.” The numerical value is approximately correct, but the unit should be mol. Keep the measured ratio visible rather than calling the agreement exact."
+    ],
+    "note": "Original raw masses are preserved. MgO is the expected formula; these data have experimental discrepancy. Incomplete reaction, product loss or other measurement effects are hypotheses, not established causes. The report PDF and DOCX are versions of one lab.",
+    "sources": [
+      "chem 310 7a.pdf",
+      "chem 310 7a.docx"
+    ],
+    "model": "oxide"
+  },
+  {
+    "id": "silver",
+    "title": "One copper, two silvers",
+    "tag": "Project 02 · November 2021",
+    "dek": "Single replacement as an electron and mass ledger.",
+    "question": "How close is the measured Ag:Cu mole ratio to 2:1?",
+    "steps": [
+      "Initial Cu = 70.081 − 69.054 = 1.027 g; final Cu = 64.833 − 63.850 = 0.983 g. Cu consumed = 0.044 g.",
+      "Ag collected = 69.197 − 69.054 = 0.143 g.",
+      "With M(Cu)=63.546 and M(Ag)=107.8682 g/mol, n(Cu)=0.000692412 mol and n(Ag)=0.00132569 mol. Measured Ag/Cu ≈ 1.9146.",
+      "Cu + 2Ag⁺ → Cu²⁺ + 2Ag transfers two electrons from copper to two silver ions. Ideal Ag/Cu = 2.",
+      "Assuming consumed Cu determines the yield and Ag⁺ was in excess: theoretical Ag ≈ 0.14938 g; actual/theoretical × 100% ≈ 95.7%."
+    ],
+    "note": "The PDF correctly retains small powers of ten that plain text extraction can lose. Its calculated mole rows are labeled g rather than mol. Its “theoretical yield” repeats the observed Ag amount in moles; a theoretical amount must instead follow the 2:1 ratio. No scale error is inferred from stripped superscripts.",
+    "sources": [
+      "exp8 final.pdf",
+      "exp8 final.docx",
+      "Ch310Lab08SingleReplacementF'17.docx"
+    ],
+    "model": "silver"
+  },
+  {
+    "id": "mixture",
+    "title": "Two methods, one sample",
+    "tag": "Project 03 · November–December 2021",
+    "dek": "A disagreement becomes the most interesting result.",
+    "question": "Why do the heating and filtration calculations disagree?",
+    "steps": [
+      "Initial mixture = 65.980 − 63.835 = 2.145 g. Water lost = 65.980 − 65.815 = 0.165 g.",
+      "Using M(H₂O)=18.01528 and M(BaCl₂·2H₂O)=244.25756 g/mol: n(H₂O)=0.009159 mol and n(hydrate)=n(H₂O)/2.",
+      "Heating therefore gives about 1.1186 g hydrate: 52.15% hydrate and 47.85% sand.",
+      "Filtration gives sand = 103.536 − 101.100 − 1.289 = 1.147 g. Hydrate by difference = 0.998 g: 46.53% hydrate and 53.47% sand.",
+      "The methods differ by about 5.62 percentage points of hydrate. The source’s heating result 31.93% does not follow its raw masses. The 0.998 g filtration difference represents original hydrate contribution, not a directly isolated anhydrous salt mass."
+    ],
+    "note": "The original record does not settle the discrepancy. Do not average the methods into a falsely precise answer. Multiple Lab 10 documents are templates/versions of this one experiment. The PDF cover due date (11/1/2021) conflicts with the DOCX table (12/1/2021); chronology is not silently repaired.",
+    "sources": [
+      "exp10 edit 1.pdf",
+      "exp10 edit 1.docx",
+      "Chem310lab10.docx",
+      "Ch310Lab10-Analysis of MixtureF'17.pdf"
+    ],
+    "model": "mixture"
+  },
+  {
+    "id": "titration",
+    "title": "The endpoint was a lesson",
+    "tag": "Project 04 · December 2021",
+    "dek": "A report about consistency, overshoot and confidence.",
+    "question": "Can averaging a visibly overshot trial make it accurate?",
+    "steps": [
+      "The PDF summary on page 15 reports base B at 0.190 M and vinegar G at 5.53% acetic acid by mass. The DOCX percent field is unfinished.",
+      "The reflection describes three differently pink endpoints, including a dark-pink first trial. It argues that averaging them improved accuracy.",
+      "An overshot endpoint can bias the calculated molarity. Averaging does not automatically remove systematic error; consistent results establish repeatability, not accuracy by themselves.",
+      "The supplied trial mass/volume tables are blank. The 0.190 M and 5.53% are reported results, not independently reproducible results from this archive.",
+      "The new model only illustrates 1:1 acid–base mole accounting. It does not reconstruct the missing trial data or predict a pH curve."
+    ],
+    "note": "This is a completed narrative with reported summary results and incomplete quantitative support. The showcase preserves both that achievement and its evidence limits. An indicator endpoint can differ from stoichiometric equivalence.",
+    "sources": [
+      "Ch310Lab11-ABtitration^J S'19.pdf",
+      "Ch310Lab11-ABtitration, S'19.docx"
+    ],
+    "model": "titration"
+  }
+]
