@@ -99,6 +99,8 @@ import { Artph300 } from "./courses/artph300/Artph300";
 
 import { Artnm328 } from "./courses/artnm328/Artnm328";
 
+import { Artph360 } from "./courses/artph360/Artph360";
+
 function AppShell() {
   const location = useLocation();
 
@@ -206,6 +208,8 @@ function AppShell() {
           <Route path="/course/artph300/assignment/:assignmentSlug" element={<Artph300 />} />
           <Route path="/course/artnm328" element={<Artnm328 />} />
           <Route path="/course/artnm328/assignment/:assignmentSlug" element={<Artnm328 />} />
+          <Route path="/course/artph360" element={<Artph360 />} />
+          <Route path="/course/artph360/assignment/:assignmentSlug" element={<Artph360 />} />
           <Route path="/course/:courseId" element={<CoursePage />} />
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:activityId" element={<ActivityPage />} />

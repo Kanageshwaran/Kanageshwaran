@@ -1,0 +1,280 @@
+{
+  "images": [
+    {
+      "id": "guitar",
+      "caption": "Guitar and styled objects against red.",
+      "group": "collection",
+      "alt": "A guitar above a chair, boots and patterned clothing arranged against a bold red background.",
+      "width": 1600,
+      "height": 2400,
+      "variants": [
+        {
+          "file": "guitar-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 53220
+        },
+        {
+          "file": "guitar-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 196326
+        },
+        {
+          "file": "guitar-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "bytes": 522036
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "caption": "A monochrome five-frame study.",
+      "group": "collection",
+      "alt": "An existing black-and-white five-frame contact study showing different arrangements of a guitar, chair, boots and clothing.",
+      "width": 2400,
+      "height": 2400,
+      "variants": [
+        {
+          "file": "contact-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 40134
+        },
+        {
+          "file": "contact-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 131172
+        },
+        {
+          "file": "contact-1600.webp",
+          "width": 1600,
+          "height": 1600,
+          "bytes": 338884
+        },
+        {
+          "file": "contact-2400.webp",
+          "width": 2400,
+          "height": 2400,
+          "bytes": 710122
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "caption": "A reflective phone in darkness.",
+      "group": "collection",
+      "alt": "The back of a dark phone against a nearly black background, with a narrow highlight along its edge.",
+      "width": 1600,
+      "height": 2400,
+      "variants": [
+        {
+          "file": "phone-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 11044
+        },
+        {
+          "file": "phone-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 32038
+        },
+        {
+          "file": "phone-1600.webp",
+          "width": 1600,
+          "height": 2400,
+          "bytes": 79088
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "caption": "A product study on a dark ground.",
+      "group": "collection",
+      "alt": "A dark cosmetic tube standing on a pale surface against a dark background.",
+      "width": 1066,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "clean-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 11578
+        },
+        {
+          "file": "clean-960.webp",
+          "width": 960,
+          "height": 1441,
+          "bytes": 35254
+        },
+        {
+          "file": "clean-1066.webp",
+          "width": 1066,
+          "height": 1600,
+          "bytes": 42150
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "caption": "The existing editorial version.",
+      "group": "collection",
+      "alt": "The existing editorial product image with the same dark tube and its original orange lettering intact.",
+      "width": 1066,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "editorial-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 19792
+        },
+        {
+          "file": "editorial-960.webp",
+          "width": 960,
+          "height": 1441,
+          "bytes": 55040
+        },
+        {
+          "file": "editorial-1066.webp",
+          "width": 1066,
+          "height": 1600,
+          "bytes": 64806
+        }
+      ]
+    },
+    {
+      "id": "tube",
+      "caption": "A translucent red tube.",
+      "group": "collection",
+      "alt": "A translucent red cosmetic tube against a white background, showing its existing printed lettering.",
+      "width": 1066,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "tube-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 19768
+        },
+        {
+          "file": "tube-960.webp",
+          "width": 960,
+          "height": 1441,
+          "bytes": 55348
+        },
+        {
+          "file": "tube-1066.webp",
+          "width": 1066,
+          "height": 1600,
+          "bytes": 62306
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "caption": "Fruit and reflective objects.",
+      "group": "collection",
+      "alt": "Fruit, a glass bottle, a stemmed glass, rope and reflective objects arranged on a tabletop against red.",
+      "width": 2400,
+      "height": 1530,
+      "variants": [
+        {
+          "file": "still-480.webp",
+          "width": 480,
+          "height": 306,
+          "bytes": 27416
+        },
+        {
+          "file": "still-960.webp",
+          "width": 960,
+          "height": 612,
+          "bytes": 74538
+        },
+        {
+          "file": "still-1600.webp",
+          "width": 1600,
+          "height": 1020,
+          "bytes": 157274
+        },
+        {
+          "file": "still-2400.webp",
+          "width": 2400,
+          "height": 1530,
+          "bytes": 299254
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "caption": "A sports product arrangement.",
+      "group": "collection",
+      "alt": "A labeled container arranged with a racket, shuttlecock, balls and other sports equipment against a muted background.",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "sports-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 27332
+        },
+        {
+          "file": "sports-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 64940
+        },
+        {
+          "file": "sports-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "bytes": 125962
+        },
+        {
+          "file": "sports-2400.webp",
+          "width": 2400,
+          "height": 1600,
+          "bytes": 222660
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "caption": "A dramatic night artwork.",
+      "group": "collection",
+      "alt": "A moonlit-looking night artwork with a house, trees, stars and contrasting blue and red illumination.",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "night-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 33192
+        },
+        {
+          "file": "night-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 156846
+        },
+        {
+          "file": "night-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "bytes": 504226
+        },
+        {
+          "file": "night-2400.webp",
+          "width": 2400,
+          "height": 1600,
+          "bytes": 1258918
+        }
+      ]
+    }
+  ]
+}
