@@ -1,0 +1,208 @@
+{
+  "images": [
+    {
+      "id": "canopy",
+      "caption": "Golden canopy.",
+      "group": "essay",
+      "alt": "A broad tree canopy of bright golden leaves around a dark trunk, with buildings behind it.",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "canopy-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 84286
+        },
+        {
+          "file": "canopy-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 335040
+        },
+        {
+          "file": "canopy-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "bytes": 912154
+        },
+        {
+          "file": "canopy-2400.webp",
+          "width": 2400,
+          "height": 1600,
+          "bytes": 1918916
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "caption": "Autumn walk.",
+      "group": "essay",
+      "alt": "Yellow leaves and bare branches above a lawn and walkway beside a low building.",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "walk-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 84596
+        },
+        {
+          "file": "walk-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 324852
+        },
+        {
+          "file": "walk-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "bytes": 821334
+        },
+        {
+          "file": "walk-2400.webp",
+          "width": 2400,
+          "height": 1600,
+          "bytes": 1685890
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "caption": "Clock at midpoint.",
+      "group": "essay",
+      "alt": "A round white clock with dark hands and numerals against a textured wooden surface.",
+      "width": 2400,
+      "height": 1604,
+      "variants": [
+        {
+          "file": "clock-480.webp",
+          "width": 480,
+          "height": 321,
+          "bytes": 54574
+        },
+        {
+          "file": "clock-960.webp",
+          "width": 960,
+          "height": 642,
+          "bytes": 173162
+        },
+        {
+          "file": "clock-1600.webp",
+          "width": 1600,
+          "height": 1069,
+          "bytes": 398506
+        },
+        {
+          "file": "clock-2400.webp",
+          "width": 2400,
+          "height": 1604,
+          "bytes": 817940
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "caption": "Misty river.",
+      "group": "essay",
+      "alt": "Soft gray mist across a river, with a distant building framed by leaves and dark riverbank foliage.",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "file": "river-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 44978
+        },
+        {
+          "file": "river-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 141280
+        },
+        {
+          "file": "river-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "bytes": 319828
+        },
+        {
+          "file": "river-2400.webp",
+          "width": 2400,
+          "height": 1600,
+          "bytes": 605318
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "caption": "Beneath the bridge.",
+      "group": "essay",
+      "alt": "The underside of a bridge above cool blue-gray water and mist, framed by trees and riverbank plants.",
+      "width": 2400,
+      "height": 1603,
+      "variants": [
+        {
+          "file": "bridge-480.webp",
+          "width": 480,
+          "height": 321,
+          "bytes": 60570
+        },
+        {
+          "file": "bridge-960.webp",
+          "width": 960,
+          "height": 641,
+          "bytes": 221586
+        },
+        {
+          "file": "bridge-1600.webp",
+          "width": 1600,
+          "height": 1069,
+          "bytes": 564022
+        },
+        {
+          "file": "bridge-2400.webp",
+          "width": 2400,
+          "height": 1603,
+          "bytes": 1185026
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "caption": "Self-portrait: the existing before / after comparison.",
+      "group": "comparison",
+      "alt": "An existing side-by-side self-portrait comparison labeled Before and After, showing the same person in a shirt and tie against foliage.",
+      "width": 2400,
+      "height": 1745,
+      "variants": [
+        {
+          "file": "comparison-480.webp",
+          "width": 480,
+          "height": 349,
+          "bytes": 36548
+        },
+        {
+          "file": "comparison-960.webp",
+          "width": 960,
+          "height": 698,
+          "bytes": 98766
+        },
+        {
+          "file": "comparison-1600.webp",
+          "width": 1600,
+          "height": 1163,
+          "bytes": 208238
+        },
+        {
+          "file": "comparison-2400.webp",
+          "width": 2400,
+          "height": 1745,
+          "bytes": 402324
+        }
+      ]
+    }
+  ]
+}
