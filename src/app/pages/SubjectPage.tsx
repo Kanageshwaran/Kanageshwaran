@@ -197,37 +197,39 @@ export function SubjectPage() {
 
                   <CardContent>
                     <div className="mb-4 text-sm text-muted-foreground">
-                      {assignmentCount}{" "}
-                      {assignmentCount === 1 ? "assignment" : "assignments"}
+                      {course.term && <span className="mr-3">{course.term}</span>}
+                      {assignmentCount > 0 ? (
+                        <span>{assignmentCount} {assignmentCount === 1 ? "assignment" : "assignments"}</span>
+                      ) : (
+                        <span>Course overview</span>
+                      )}
                     </div>
 
-                    <div className="mb-4">
-                      <p className="text-sm mb-2 text-muted-foreground">
-                        Tools Used:
-                      </p>
-                      <div className="flex flex-wrap gap-2">
-                        {tools.length ? (
-                          tools.map((tool) => (
+                    {tools.length > 0 && (
+                      <div className="mb-4">
+                        <p className="text-sm mb-2 text-muted-foreground">
+                          Tools Used:
+                        </p>
+                        <div className="flex flex-wrap gap-2">
+                          {tools.map((tool) => (
                             <Badge
                               key={`${course.id}-${tool}`}
                               variant="secondary"
                             >
                               {tool}
                             </Badge>
-                          ))
-                        ) : (
-                          <span className="text-sm text-muted-foreground">
-                            Not listed yet
-                          </span>
-                        )}
+                          ))}
+                        </div>
                       </div>
-                    </div>
+                    )}
 
-                    <Button asChild>
-                      <Link to={`/course/${course.id}`}>
-                        View Assignments
-                      </Link>
-                    </Button>
+                    {assignmentCount > 0 && (
+                      <Button asChild>
+                        <Link to={`/course/${course.id}`}>
+                          View Assignments
+                        </Link>
+                      </Button>
+                    )}
                   </CardContent>
                 </Card>
               );
