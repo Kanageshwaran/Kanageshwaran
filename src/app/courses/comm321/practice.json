@@ -1,0 +1,178 @@
+[
+  {
+    "id": "listening",
+    "title": "Hear before solving.",
+    "label": "Listening",
+    "symbol": "\u2026",
+    "color": "sage",
+    "prompt": "At a fictional community workshop, a volunteer says: \u201cI keep losing track when the instructions change halfway through.\u201d",
+    "question": "What would you say next?",
+    "choices": [
+      {
+        "label": "Offer an immediate fix",
+        "line": "\u201cJust write everything down.\u201d",
+        "feedback": "A solution may help later, but it assumes the problem before checking what the speaker means.",
+        "map": [
+          "Hear a concern",
+          "Assume the cause",
+          "Offer a fix"
+        ]
+      },
+      {
+        "label": "Reflect and check",
+        "line": "\u201cThe changing instructions make it hard to keep up. Which part changed most recently?\u201d",
+        "feedback": "This reflects the concern and asks one concrete question. The speaker can confirm or correct the understanding.",
+        "map": [
+          "Hear a concern",
+          "Reflect the meaning",
+          "Invite correction"
+        ]
+      },
+      {
+        "label": "Change the focus",
+        "line": "\u201cThat happened to me too. Here is my story\u2026\u201d",
+        "feedback": "A shared experience can build connection. Beginning with your own story can also take the turn away before the concern is understood.",
+        "map": [
+          "Hear a concern",
+          "Shift the focus",
+          "Leave meaning unchecked"
+        ]
+      }
+    ],
+    "takeaway": "Reflecting is a check on understanding, not a promise of agreement.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not an uploaded personal experience, submitted answer or lecture excerpt."
+  },
+  {
+    "id": "self-concept",
+    "title": "A label is not the whole self.",
+    "label": "Self-concept",
+    "symbol": "\u2197",
+    "color": "peach",
+    "prompt": "In a fictional design group, a participant thinks: \u201cI asked two questions today. I am bad at explaining ideas.\u201d",
+    "question": "Which lens would you try?",
+    "choices": [
+      {
+        "label": "Stay with the global label",
+        "line": "\u201cI am bad at explaining ideas.\u201d",
+        "feedback": "This turns one moment into a broad identity statement. It leaves little room for context or a changeable skill.",
+        "map": [
+          "One moment",
+          "A fixed label",
+          "Fewer possibilities"
+        ]
+      },
+      {
+        "label": "Name the observable moment",
+        "line": "\u201cI asked two questions while learning an unfamiliar task.\u201d",
+        "feedback": "This separates an observable action from a judgment of the whole person. It does not require pretending the task was easy.",
+        "map": [
+          "One moment",
+          "Specific context",
+          "Room to learn"
+        ]
+      },
+      {
+        "label": "Choose a small next action",
+        "line": "\u201cNext time I will summarize the plan once and ask whether it is clear.\u201d",
+        "feedback": "A specific practice goal focuses on an action that can be tried. It is not a diagnosis or an assessment of the student.",
+        "map": [
+          "One moment",
+          "A practice goal",
+          "A next attempt"
+        ]
+      }
+    ],
+    "takeaway": "Context and a small action can make a self-description more flexible.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not an uploaded personal experience, submitted answer or lecture excerpt."
+  },
+  {
+    "id": "perception",
+    "title": "An observation needs a check.",
+    "label": "Perception",
+    "symbol": "?",
+    "color": "lavender",
+    "prompt": "In a fictional project chat, a message has not received a reply after an afternoon.",
+    "question": "How would you separate observation from interpretation?",
+    "choices": [
+      {
+        "label": "Treat an inference as a fact",
+        "line": "\u201cNo reply means the suggestion was rejected.\u201d",
+        "feedback": "Silence does not establish rejection. The observation is a missing reply; the explanation is still uncertain.",
+        "map": [
+          "No reply yet",
+          "Assume rejection",
+          "Act on an inference"
+        ]
+      },
+      {
+        "label": "Hold more than one possibility",
+        "line": "\u201cThe message may be unseen, or the person may need time.\u201d",
+        "feedback": "These are possibilities, not confirmed explanations. Holding alternatives can reduce premature certainty.",
+        "map": [
+          "No reply yet",
+          "Consider alternatives",
+          "Keep uncertainty visible"
+        ]
+      },
+      {
+        "label": "Ask a neutral check",
+        "line": "\u201cHave you had a chance to look at the suggestion? Would tomorrow work for a reply?\u201d",
+        "feedback": "A neutral question checks the situation and offers a concrete time. It avoids claiming to know another person\u2019s intent.",
+        "map": [
+          "No reply yet",
+          "Ask without blame",
+          "Agree a next step"
+        ]
+      }
+    ],
+    "takeaway": "Keep observation, possible interpretation and a checking question distinct.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not an uploaded personal experience, submitted answer or lecture excerpt."
+  },
+  {
+    "id": "conflict",
+    "title": "Make the next step negotiable.",
+    "label": "Conflict",
+    "symbol": "\u2194",
+    "color": "sage",
+    "prompt": "At a fictional shared workbench, two volunteers both need the same tool during the final half-hour.",
+    "question": "How could the next turn change the conversation?",
+    "choices": [
+      {
+        "label": "Make a demand",
+        "line": "\u201cI need it now. You will have to wait.\u201d",
+        "feedback": "The need is stated, but the other person has no clear opening to explain their constraint or suggest an option.",
+        "map": [
+          "Competing requests",
+          "A fixed demand",
+          "Little room to negotiate"
+        ]
+      },
+      {
+        "label": "State both constraints",
+        "line": "\u201cWe both need this tool before closing. How long does each task take?\u201d",
+        "feedback": "This names the shared problem and asks for useful information. It does not guarantee the disagreement will disappear.",
+        "map": [
+          "Competing requests",
+          "Clarify both needs",
+          "Generate options"
+        ]
+      },
+      {
+        "label": "Offer a checkable agreement",
+        "line": "\u201cCould I use it for ten minutes, then hand it over? We can check whether that leaves enough time.\u201d",
+        "feedback": "A specific proposal can be accepted, revised or declined. Checking feasibility keeps the agreement collaborative.",
+        "map": [
+          "Competing requests",
+          "Offer an option",
+          "Check feasibility"
+        ]
+      }
+    ],
+    "takeaway": "A workable proposal leaves room for consent, revision and follow-through.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not an uploaded personal experience, submitted answer or lecture excerpt."
+  }
+]

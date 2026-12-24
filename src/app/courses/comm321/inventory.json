@@ -1,0 +1,366 @@
+[
+  {
+    "id": "comm321-001",
+    "format": "DOCX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-002",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-003",
+    "format": "DOCX",
+    "category": "Private student reflection or planning",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-004",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-005",
+    "format": "PDF",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-006",
+    "format": "TXT",
+    "category": "Private student reflection or planning",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-007",
+    "format": "DOCX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-008",
+    "format": "PDF",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-009",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-010",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-011",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-012",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-013",
+    "format": "PPTX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-014",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-015",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-016",
+    "format": "PPTX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-017",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-018",
+    "format": "JPEG",
+    "category": "Unapproved image",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-019",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-020",
+    "format": "PPTX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-021",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-022",
+    "format": "JPEG",
+    "category": "Unapproved image",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-023",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-024",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-025",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-026",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-027",
+    "format": "XLSX",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-028",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-029",
+    "format": "JPEG",
+    "category": "Unapproved image",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-030",
+    "format": "JPEG",
+    "category": "Unapproved image",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-031",
+    "format": "TXT",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-032",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-033",
+    "format": "DOCX",
+    "category": "Private student reflection or planning",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-034",
+    "format": "DOCX",
+    "category": "Private student reflection or planning",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-035",
+    "format": "TXT",
+    "category": "Private student reflection or planning",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-036",
+    "format": "PDF",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-037",
+    "format": "TXT",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-038",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-039",
+    "format": "PPTX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-040",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-041",
+    "format": "JPEG",
+    "category": "Unapproved image",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-042",
+    "format": "DOCX",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-043",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-044",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-045",
+    "format": "PDF",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-046",
+    "format": "TXT",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-047",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-048",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-049",
+    "format": "TXT",
+    "category": "Private student reflection or planning",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-050",
+    "format": "TXT",
+    "category": "Restricted transcript",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-051",
+    "format": "PDF",
+    "category": "Instructor or reference material",
+    "status": "inventory-only",
+    "public": false
+  },
+  {
+    "id": "comm321-052",
+    "format": "TXT",
+    "category": "Restricted study material",
+    "status": "inventory-only",
+    "public": false
+  }
+]
