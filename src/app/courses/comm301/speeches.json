@@ -1,0 +1,262 @@
+[
+  {
+    "id": "informative",
+    "title": "Make an unfamiliar idea approachable.",
+    "tag": "01 · Informative speaking",
+    "genre": "Inform",
+    "dek": "A cryptocurrency topic grows from a brief plan into an audience-facing explanation.",
+    "question": "How do you give listeners a route through an unfamiliar subject?",
+    "sourceNote": "The topic sheet, delivery-help document and several outline/deck variants belong to one informative speech. Filename order is not a verified submission timeline. Claims and predictions are historical 2022 speech content, not updated financial analysis.",
+    "studentSections": [
+      {
+        "label": "Opening question",
+        "text": "Hi guys, I wonder how many of you hear about cryptocurrency before? Now tell me, did you saw this before? (Show slide) I believe this is the one of the craziest ideas that some computer people could ever come up with.",
+        "source": "Hi guys informative speech help.docx",
+        "location": "Opening paragraph",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      },
+      {
+        "label": "Signposted preview",
+        "text": "I divided the topic into three different parts for the speech, first I want to talk about the necessity and early history of cryptocurrency, secondly, I want to talk about what’s happening right now in crypto, finally I want to explain my prediction about future of it.",
+        "source": "Hi guys informative speech help.docx",
+        "location": "Introduction preview paragraph",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      }
+    ],
+    "cues": [
+      {
+        "label": "Make contact",
+        "text": "Start with a question that makes prior knowledge visible."
+      },
+      {
+        "label": "Give a route",
+        "text": "History and need → present limitations → future prediction."
+      },
+      {
+        "label": "Keep claims in bounds",
+        "text": "Separate a source-supported statement from a personal prediction."
+      }
+    ],
+    "analysis": [
+      "The opening asks the audience what they already recognize before moving into explanation.",
+      "The preview gives three destinations. Visitors can switch from the original wording to newly written cue cards without pretending those cards were submitted.",
+      "A draft asserts a named founder immediately after describing an unknown person or group. The attribution needs qualification; the source title itself uses “supposedly.” This is a consistency check, not a new investigation of anyone’s identity.",
+      "The source contains a placeholder to explain market data on the day of the speech. No missing price graph or performance recording is reconstructed."
+    ],
+    "sources": [
+      "informative DK.pdf",
+      "Hi guys informative speech help.docx",
+      "Public speaking 2- Outline .pdf",
+      "outline speech 2 final.pdf",
+      "final speech 2/outline 1.docx",
+      "final speech 2/outline final.pdf",
+      "final speech 2/outline final word to word.pdf",
+      "final speech 2/Public speaking- Outline sample Revised (2).docx",
+      "speech 2 Presentation.pptx",
+      "final speech 2/speech 2 final.pptx"
+    ],
+    "model": "audience"
+  },
+  {
+    "id": "persuasive",
+    "title": "Turn attention into a reason to act.",
+    "tag": "02 · Persuasive speaking",
+    "genre": "Persuade",
+    "dek": "A phone-use argument connects a classroom concern with a practical call to action.",
+    "question": "How can a speech invite change without making its evidence say too much?",
+    "sourceNote": "The final outline and topic sheet are student work. Survey totals come from the final outline and match the slide deck’s embedded chart cache: 9 yes, 3 no, 3 depends. No respondent names or individual responses are published.",
+    "studentSections": [
+      {
+        "label": "Opening device",
+        "text": "Tell me, did you guys hear this before? “Put your phone down”. I heard a lot, but I am also sawing this now “Please put your phone down”. Ignore the fact phone affect physical health, it also causes a lot of troubles for us like lack of being Socialized with people.",
+        "source": "Persuasive speech outline final.pdf",
+        "location": "PDF page 1 · opening device",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      },
+      {
+        "label": "Personal credibility",
+        "text": "I chose this topic because I am one of them who overlay on the phone, and it costs me a lot like missing important homework and not socialize with people. Some of you know this I started this class sitting last bench, I believe that was caused by this problem.",
+        "source": "Persuasive speech outline final.pdf",
+        "location": "PDF page 1 · credibility statement",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      }
+    ],
+    "cues": [
+      {
+        "label": "Problem",
+        "text": "Invite listeners to notice their own phone-use habits."
+      },
+      {
+        "label": "Effects + counterpoint",
+        "text": "Discuss social connection while acknowledging that technology also connects people."
+      },
+      {
+        "label": "Action",
+        "text": "Offer a concrete next step and return to the audience’s choices."
+      }
+    ],
+    "analysis": [
+      "The personal credibility statement makes the issue local rather than abstract.",
+      "The outline acknowledges a counterargument: online tools can connect people. That counterpoint is part of the student’s argument, not an objection added later.",
+      "The class poll has 15 responses: 60% yes, 20% no and 20% depends. It represents this small classroom sample, not a population estimate or proof that phone use causes less socialization.",
+      "“Causes” in the draft sometimes means effects of phone use. A clearer signpost distinguishes the behavior, proposed causes, observed/reported effects and possible actions."
+    ],
+    "sources": [
+      "persuasive speech topic.pdf",
+      "Persuasive speech outline 2.pdf",
+      "Persuasive speech outline final.pdf",
+      "speech 3 Presentation.pptx"
+    ],
+    "model": "survey"
+  },
+  {
+    "id": "interpretation",
+    "title": "A personal bridge into someone else’s story.",
+    "tag": "03 · Interpretive speaking",
+    "genre": "Interpret",
+    "dek": "A school-change memory becomes an introduction about adapting and belonging.",
+    "question": "How does a personal connection prepare an audience for an interpretation?",
+    "sourceNote": "The supplied files combine the student’s introduction with an excerpt from Trevor Noah’s Born a Crime (2016), “Outsider.” Only the student-authored introduction is presented here. The book passage and the mixed originals are inventory-only.",
+    "studentSections": [
+      {
+        "label": "Student-authored introduction",
+        "text": "Hi guys. How many of you have seen a lizard in real life? Can I get a raise of hands please? I had one when I was kid, it is fun to have one of them. They are real life cartoon characters. Some lizards can change their color when they want to act as camouflage. They called chameleons. I am one of them, here is why. Since I was in kinder garden, I had to change school very often. Because of that I had to adopt to the new surroundings all the time -for A form of protection, camouflage, just like the lizard. Usually, I pick a random student, go up to them, start conversation. Most of the time, they welcome me and talk to me which is nice. That was my childhood. Last year, in one of my ESL classes at our college, I had to read a book called “Born a crime” by Trevor Noah published in 2016. I started reading this book just because my professor at the time had assigned the reading, but when I read the story titled “Outsider”, I was stunned. Noah was a kid with mixed ethnicity living in South Africa during apartheid. I want to share a short story of Noah with you all today, that resonated with me and my story.",
+        "source": "Interp DK.docx",
+        "location": "Introduction paragraph beginning “Hi guys” · stops before the separate “Outsider” passage",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      }
+    ],
+    "cues": [
+      {
+        "label": "Invite a response",
+        "text": "Open with the chameleon question."
+      },
+      {
+        "label": "Build the personal connection",
+        "text": "Connect changing schools with adapting to new groups."
+      },
+      {
+        "label": "Attribute the source",
+        "text": "Name Trevor Noah and Born a Crime, then distinguish the interpretation from your own story."
+      }
+    ],
+    "analysis": [
+      "The introduction moves from an audience question to a personal memory, then introduces the reading.",
+      "The chameleon image is a rhetorical analogy in the student’s introduction. The showcase does not turn it into a new zoological claim.",
+      "The personal experience and the published author’s words have different ownership. Keeping that boundary visible is part of responsible communication.",
+      "No delivery recording is supplied, so voice, timing, audience reaction and interpretation performance are not inferred."
+    ],
+    "sources": [
+      "Interp DK.docx",
+      "Interp DK.pdf"
+    ],
+    "model": "pace"
+  },
+  {
+    "id": "farewell",
+    "title": "Close with humor. Leave with gratitude.",
+    "tag": "04 · Special occasion speaking",
+    "genre": "Celebrate",
+    "dek": "A farewell speech revisits course expectations and turns them into a running joke.",
+    "question": "How can a closing speech feel personal and still include the room?",
+    "sourceNote": "The PDF and DOCX preserve the student’s farewell writing in two formats. The reading view keeps original wording; the cue view is new portfolio framing. No recording or audience response is claimed.",
+    "studentSections": [
+      {
+        "label": "Farewell speech · original wording",
+        "paragraphs": [
+          "Good morning, guys, first let’s make this clear, I took this class because I want to speak efficiently in public, and not because of it is fulfilling my general education requirements. Clearly, I DO NOT want to finish this class as soon as possible, so I can transfer and enjoy my major classes in Sac State. Oh my god, I can’t even image like that. Who would do that?",
+          "I don’t know about you guys, but I was surprised when I learned about elements of persuasion speech. I almost got up to give a public speech, saying “Hello my fellow Americans, vote for me to solve this problem and pass the bill, let’s do this together.” For some reason, I wanted to do that speech in fish market, and I don’t know why I chose that place. Well, that’s not going to be happened, I can’t go to fish market, I am vegetarian.",
+          "But here is the thing, that’s the level of confidence was given by this class and our professor, I appreciate that. I really thank for that. I have learned something new for sure. I hope you all learned something new, like me.",
+          "While talking about new learning things, until I studied about special occasion speeches, I had no idea that it is a thing! I thought people got so drunk and roast each other for absolutely no specific reason and that was the definition of special occasion speeches for me.",
+          "Jokes apart, learning public speaking was fun at the same time it is important. Beside the nervousness, I am so happy to be here and giving farewell speech for our class. I am excited to study more about speeches and communications in following years. I hope and wish you all for your educations and career plans. Special thanks to our professor, without him we can’t achieve this and thank you guys for helped me to finish GE requirements, no, did I just say GE requirements, I am so sorry, I meant to say thank you for helping me to find ways to speak efficiently in public."
+        ],
+        "text": "Good morning, guys, first let’s make this clear, I took this class because I want to speak efficiently in public, and not because of it is fulfilling my general education requirements. Clearly, I DO NOT want to finish this class as soon as possible, so I can transfer and enjoy my major classes in Sac State. Oh my god, I can’t even image like that. Who would do that?\n\nI don’t know about you guys, but I was surprised when I learned about elements of persuasion speech. I almost got up to give a public speech, saying “Hello my fellow Americans, vote for me to solve this problem and pass the bill, let’s do this together.” For some reason, I wanted to do that speech in fish market, and I don’t know why I chose that place. Well, that’s not going to be happened, I can’t go to fish market, I am vegetarian.\n\nBut here is the thing, that’s the level of confidence was given by this class and our professor, I appreciate that. I really thank for that. I have learned something new for sure. I hope you all learned something new, like me.\n\nWhile talking about new learning things, until I studied about special occasion speeches, I had no idea that it is a thing! I thought people got so drunk and roast each other for absolutely no specific reason and that was the definition of special occasion speeches for me.\n\nJokes apart, learning public speaking was fun at the same time it is important. Beside the nervousness, I am so happy to be here and giving farewell speech for our class. I am excited to study more about speeches and communications in following years. I hope and wish you all for your educations and career plans. Special thanks to our professor, without him we can’t achieve this and thank you guys for helped me to finish GE requirements, no, did I just say GE requirements, I am so sorry, I meant to say thank you for helping me to find ways to speak efficiently in public.",
+        "source": "Special occasion speech.docx",
+        "location": "Speech body · all nonempty body paragraphs after the title",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      }
+    ],
+    "cues": [
+      {
+        "label": "Set up the joke",
+        "text": "Exaggerate the claim that this class had nothing to do with general education."
+      },
+      {
+        "label": "Turn toward appreciation",
+        "text": "Acknowledge the confidence and learning gained in the course."
+      },
+      {
+        "label": "Bring the joke home",
+        "text": "Return to the general-education callback while thanking classmates and wishing them well."
+      }
+    ],
+    "analysis": [
+      "The opening exaggeration sets up a comic contrast between course requirements and a personal desire to speak well.",
+      "The speech shifts from jokes to appreciation, then returns to the opening theme near the ending.",
+      "The callback gives the ending structure; the thanks and good wishes keep the farewell directed toward the class.",
+      "The pace tool estimates reading duration from the supplied written text. It does not measure the actual speech or account for laughter, pauses or audience interaction."
+    ],
+    "sources": [
+      "Special occasion speech.docx",
+      "Special occasion speech.pdf"
+    ],
+    "model": "pace"
+  },
+  {
+    "id": "workshop",
+    "title": "A draft is a set of decisions.",
+    "tag": "05 · Draft workshop",
+    "genre": "Develop",
+    "dek": "An unfinished audience-analysis proposal shows the work before it becomes a finished speech.",
+    "question": "What can an unfinished outline teach about building a stronger message?",
+    "sourceNote": "The audience-analysis draft contains placeholders, an unfinished solution/conclusion and an appended instructor model. Selected student paragraphs are shown here; the full mixed document remains inventory-only. It is a different proposal from the later phone-use speech, not proof that one was revised into the other.",
+    "studentSections": [
+      {
+        "label": "Audience-analysis opening",
+        "text": "How many of you guys thought, this is one of the speaking classes, which we can use presentation and simply by explaining those presentations, thought getting good grades? Me too or that’s for me, but what happened was the opposite of what I thought. Public speaking has lot of compounds, which design the speaking quality such as listening, organizing, outlining and importantly audience analysis.",
+        "source": "Persuasive speech outline 1.docx",
+        "location": "Opening device paragraph",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      },
+      {
+        "label": "Draft thesis",
+        "text": "Audience analysis hugely beneficial in speaking, which is also important to do. Among three audience analysis methods, data sampling is the best because of its benefits, which is stand out of those three.",
+        "source": "Persuasive speech outline 1.docx",
+        "location": "Thesis statement paragraph",
+        "ownership": "student",
+        "kind": "verbatim student extract"
+      }
+    ],
+    "cues": [
+      {
+        "label": "A strong starting point",
+        "text": "Connect the topic to listeners’ experience of giving presentations."
+      },
+      {
+        "label": "A claim that needs support",
+        "text": "Explain which audience-analysis method fits which situation instead of declaring one universally best."
+      },
+      {
+        "label": "Visible unfinished work",
+        "text": "Supply evidence, finish the solution and write the conclusion before calling the outline complete."
+      }
+    ],
+    "analysis": [
+      "The opening connects classroom expectations with the complexity of public speaking.",
+      "The thesis calls data sampling “the best” among methods, but the supporting sections remain placeholders. The showcase identifies that evidence gap rather than completing the missing assignment for the student.",
+      "A polished visual design does not change the completion status of a source. This record is an unfinished proposal.",
+      "This workshop uses new cue cards to explain rhetorical choices. It does not present instructor model text or private peer critiques as the student’s work."
+    ],
+    "sources": [
+      "Persuasive speech outline 1.docx"
+    ],
+    "model": "audience"
+  }
+]
