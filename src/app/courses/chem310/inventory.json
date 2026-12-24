@@ -1,0 +1,516 @@
+[
+  {
+    "path": "310 (CH 1) PT with solubility rules, activities, Ox #s, and conversions.pdf",
+    "topic": "Read the formula",
+    "summary": "Course reference/practice material supporting Read the formula. Retained separately from student-authored results.",
+    "bytes": 275194,
+    "sha256": "725b3dae8efe79ee28170803c9149938fd976cfda66d1b00f936b393ea6e2cfb",
+    "public": true,
+    "pages": 2,
+    "asset": "01.pdf"
+  },
+  {
+    "path": "8-23-21 (Monday).pptx",
+    "topic": "A number needs a unit",
+    "summary": "Teaching/reference slide deck: 5-slide opening numerical review.",
+    "bytes": 1013731,
+    "sha256": "3931d0db7212f229ff193de9c893c858bd28c09890a81439f47d0927590cb9a1",
+    "public": true,
+    "slides": 5,
+    "asset": "02.pptx"
+  },
+  {
+    "path": "8-25-21 (Wednesday).pptx",
+    "topic": "A number needs a unit",
+    "summary": "Teaching/reference slide deck: 33 slides on uncertainty, significant figures and precision. Not a student-authored presentation.",
+    "bytes": 474479,
+    "sha256": "f42d2a6467913b3d5e7091ab94b3be47785e484fdfbce1c4df30f0247a8497b2",
+    "public": true,
+    "slides": 33,
+    "asset": "03.pptx"
+  },
+  {
+    "path": "assumption_of_risk_form_gs_89-1.pdf",
+    "topic": "Private administration",
+    "summary": "Administrative assumption-of-risk form. Inventoried only; excluded from public installation.",
+    "bytes": 290547,
+    "sha256": "dcc004e450013443429cf4ecce9e84018ce2eb1ac52f22c04b9aaa10718e640f",
+    "public": false,
+    "pages": 1
+  },
+  {
+    "path": "BW11.pdf",
+    "topic": "Atoms and light",
+    "summary": "Handwritten student problem set: From electromagnetic radiation to electron arrangements. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 1675620,
+    "sha256": "4e3b0566a82cc58f2f152d85d65a3e73f0d468a78b5c790340fd4ebb05c02932",
+    "public": true,
+    "pages": 4,
+    "asset": "05.pdf"
+  },
+  {
+    "path": "BW12.pdf",
+    "topic": "Shape changes the story",
+    "summary": "Handwritten student problem set: Lewis structures, geometry and polarity. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 1553960,
+    "sha256": "92ff906ac7f2410df11db89fc420dafa741570dcbd5aab24f828e2bd216b6acc",
+    "public": true,
+    "pages": 4,
+    "asset": "06.pdf"
+  },
+  {
+    "path": "BW13.pdf",
+    "topic": "Pressure has a partner",
+    "summary": "Handwritten student problem set: A simple curve for an inverse relationship. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 2887149,
+    "sha256": "f30150a00611f3eae47567572e022d08dc7c5e8b9f4f08895b6e89635a0b1056",
+    "public": true,
+    "pages": 7,
+    "asset": "07.pdf"
+  },
+  {
+    "path": "BW15.pdf",
+    "topic": "The part and the whole",
+    "summary": "Handwritten student problem set: Composition, concentration and a denominator that matters. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 3078970,
+    "sha256": "11e2b76c26af4ba64cfc68ad2a0cecfddece9d61c04f6d6714eb0674fa872fb2",
+    "public": true,
+    "pages": 8,
+    "asset": "08.pdf"
+  },
+  {
+    "path": "BW16.pdf",
+    "topic": "Count transferable protons",
+    "summary": "Handwritten student problem set: Conjugate pairs and neutralization. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 2107055,
+    "sha256": "1c1dd4557f38deaae890940ef421a879282351e331cb3be3ebdb4ec332306580",
+    "public": true,
+    "pages": 5,
+    "asset": "09.pdf"
+  },
+  {
+    "path": "BW2A.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Handwritten student problem set: From powers of ten to dimensional analysis. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 2698591,
+    "sha256": "58fefa4706870a9e32251e0f9478d92c598db8b26d5a1b3a16f12588e86c7ed6",
+    "public": true,
+    "pages": 6,
+    "asset": "10.pdf"
+  },
+  {
+    "path": "BW2B.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Handwritten student problem set: From powers of ten to dimensional analysis. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 2590839,
+    "sha256": "bac8e808a082b9b7e699edcdaba516de94315036f70279ac1ca019b6423cd8c5",
+    "public": true,
+    "pages": 5,
+    "asset": "11.pdf"
+  },
+  {
+    "path": "BW2C.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Handwritten student problem set: From powers of ten to dimensional analysis. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 2632123,
+    "sha256": "b1e470f1a25dcbe9ed2d763287f021599c954710db3e703ecbadc4b34a0559a3",
+    "public": true,
+    "pages": 6,
+    "asset": "12.pdf"
+  },
+  {
+    "path": "BW3.pdf",
+    "topic": "Change, or a new substance?",
+    "summary": "Handwritten student problem set: Sorting physical properties and chemical changes. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 1300131,
+    "sha256": "5fd12abf815910644e1b82690b7421999bdfbd52784f03caee632c2d6a2dc705",
+    "public": true,
+    "pages": 3,
+    "asset": "13.pdf"
+  },
+  {
+    "path": "BW4.pdf",
+    "topic": "Identity in the nucleus",
+    "summary": "Handwritten student problem set: Protons, neutrons, isotopes and ions. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 3341569,
+    "sha256": "2a5b2ce9cd8ec3dc1de7e2f3fb387e14acccef0b6e39c1ecd8dfe74f54a638d2",
+    "public": true,
+    "pages": 7,
+    "asset": "14.pdf"
+  },
+  {
+    "path": "BW5A.pdf",
+    "topic": "Read the formula",
+    "summary": "Handwritten student problem set: Names, charges and subscripts. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 1412451,
+    "sha256": "abfcd3bc44b16fc53cd26dec4408572e9fb571fd0e95a09c7b64fb13933800bf",
+    "public": true,
+    "pages": 3,
+    "asset": "15.pdf"
+  },
+  {
+    "path": "BW5B.pdf",
+    "topic": "Read the formula",
+    "summary": "Handwritten student problem set: Names, charges and subscripts. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 1350115,
+    "sha256": "c754bbf2cd4d06edc62e3b5affea8e11157bac51b58512f10e74a0beafe7aae4",
+    "public": true,
+    "pages": 3,
+    "asset": "16.pdf"
+  },
+  {
+    "path": "BW6.pdf",
+    "topic": "Every atom accounted for",
+    "summary": "Handwritten student problem set: Balancing equations and recognizing reaction patterns. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 1828493,
+    "sha256": "14dafee15e068fef2283c89970c4bcf71507f2dafd1b0d0424d485921a5612e3",
+    "public": true,
+    "pages": 4,
+    "asset": "17.pdf"
+  },
+  {
+    "path": "BW7.pdf",
+    "topic": "Every atom accounted for",
+    "summary": "Handwritten student problem set: Balancing equations and recognizing reaction patterns. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 2073588,
+    "sha256": "c6c01c43923fdd9ce5acf927b8ce8214c6b5416d4affa24ce87973f5f6fee080",
+    "public": true,
+    "pages": 5,
+    "asset": "18.pdf"
+  },
+  {
+    "path": "BW8.pdf",
+    "topic": "A bridge between scales",
+    "summary": "Handwritten student problem set: Particles become moles; moles become grams. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 3509837,
+    "sha256": "4f6a9aca7ccfbdcdff4de983d8e3a165a2920adcf0a53c48cac644f1b01bf936",
+    "public": true,
+    "pages": 8,
+    "asset": "19.pdf"
+  },
+  {
+    "path": "BW9.pdf",
+    "topic": "Let the equation set the ratio",
+    "summary": "Handwritten student problem set: From a measured mass to a predicted product. Original responses and working are preserved; no complete problem-by-problem grading claim.",
+    "bytes": 3344869,
+    "sha256": "47d172fa5328702869ef2c513469f0be76b657c70167ad892add15be58a660ac",
+    "public": true,
+    "pages": 8,
+    "asset": "20.pdf"
+  },
+  {
+    "path": "ch02_extra_metric_and_da_practice.docx",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 22789,
+    "sha256": "165e08564475eb16566d9c0aa1f69160ecafbfd64b4747f9df41e83ac8cf3378",
+    "public": true,
+    "asset": "21.docx"
+  },
+  {
+    "path": "ch02_extra_wp_and_da_practice.docx",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 14864,
+    "sha256": "0f72375f4bcf894ca3f0c488675bc49f3d905ad050341df2d32ef052e667a202",
+    "public": true,
+    "asset": "22.docx"
+  },
+  {
+    "path": "ch02_metric_system_review.docx",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 151024,
+    "sha256": "1bf1fba67f4566d0f87c61bc9d644f8930ef502038dc605843c09fa8c2a409df",
+    "public": true,
+    "asset": "23.docx"
+  },
+  {
+    "path": "ch02_percents_review-1-1.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 97474,
+    "sha256": "b2d221ddca0c9ad474c1b357a46650c7395b263bfb89f08ae6237e98687b1d7f",
+    "public": true,
+    "pages": 2,
+    "asset": "24.pdf"
+  },
+  {
+    "path": "ch02_sig_fig_review.docx",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 137082,
+    "sha256": "96fbbb5ebb733c9595847ffb760afd5164f8a67148ac42839817cb29e4036cbc",
+    "public": true,
+    "asset": "25.docx"
+  },
+  {
+    "path": "Ch310Lab03PhysChemChgsF'17.docx",
+    "topic": "Change, or a new substance?",
+    "summary": "Course lab handout/template for Change, or a new substance?. Do not count the template as an additional completed experiment.",
+    "bytes": 30865,
+    "sha256": "db4823ddc52052ab747b0127a8616c162ed923c7ee9aa6bb0564420f088786fb",
+    "public": true,
+    "asset": "26.docx"
+  },
+  {
+    "path": "Ch310Lab08SingleReplacementF'17.docx",
+    "topic": "One copper, two silvers",
+    "summary": "Course lab handout/template for One copper, two silvers. Do not count the template as an additional completed experiment.",
+    "bytes": 44698,
+    "sha256": "6c6ac0cfd77a79e12060f7de6aa48a5623d389f6f729768e31c7b87978d581b8",
+    "public": true,
+    "asset": "27.docx"
+  },
+  {
+    "path": "Ch310Lab10-Analysis of MixtureF'17.pdf",
+    "topic": "Two methods, one sample",
+    "summary": "Course lab handout/template for Two methods, one sample. Do not count the template as an additional completed experiment.",
+    "bytes": 403251,
+    "sha256": "02065afeabdef70f06bb28f3b2b2ff8c9fad01842b92a2df024c33bfdc650807",
+    "public": true,
+    "pages": 14,
+    "asset": "28.pdf"
+  },
+  {
+    "path": "Ch310Lab11-ABtitration, S'19.docx",
+    "topic": "The endpoint was a lesson",
+    "summary": "Titration report and course instructions: student reflection, base B at 0.190 M, blank trial tables. PDF reports vinegar G at 5.53%; DOCX percent field is blank.",
+    "bytes": 58632,
+    "sha256": "3dbc8a50c3441fb3bc8b00c18b0feb2c629c19878e63e06cd303845b53bc2e23",
+    "public": true,
+    "asset": "29.docx"
+  },
+  {
+    "path": "Ch310Lab11-ABtitration^J S'19.pdf",
+    "topic": "The endpoint was a lesson",
+    "summary": "Titration report and course instructions: student reflection, base B at 0.190 M, blank trial tables. PDF reports vinegar G at 5.53%; DOCX percent field is blank.",
+    "bytes": 326372,
+    "sha256": "52bdeadabd50f3d84395c68472989c4f4bac77a705b1f32f9a8c30228b0d287a",
+    "public": true,
+    "pages": 19,
+    "asset": "30.pdf"
+  },
+  {
+    "path": "Ch310ZLab Manual Appendix F'17.docx",
+    "topic": "Course references",
+    "summary": "Lab-manual appendix/reference material supporting the written reports; not a separate completed project.",
+    "bytes": 661638,
+    "sha256": "f91074703c0941a409f8b7da262bfdb2ab10de3373e7a26903d21a17b54f5832",
+    "public": true,
+    "asset": "31.docx"
+  },
+  {
+    "path": "chem 310 7a.docx",
+    "topic": "A formula from three weighings",
+    "summary": "Student empirical-formula report with raw magnesium/oxygen masses, calculation table and supplemental problems; paired formats of one lab.",
+    "bytes": 37592,
+    "sha256": "9ebf55500052f750a90ce6a4a04656166711784dc5ed7e22e6e21c3157f78fba",
+    "public": true,
+    "asset": "32.docx"
+  },
+  {
+    "path": "chem 310 7a.pdf",
+    "topic": "A formula from three weighings",
+    "summary": "Student empirical-formula report with raw magnesium/oxygen masses, calculation table and supplemental problems; paired formats of one lab.",
+    "bytes": 275075,
+    "sha256": "32a97f1ad321a505f0bf09612d2de74965c44c942e9301cd5bad7b6a9334dc56",
+    "public": true,
+    "pages": 11,
+    "asset": "33.pdf"
+  },
+  {
+    "path": "Chem 310 tentative schedule F21.pdf",
+    "topic": "Course context",
+    "summary": "Tentative Fall 2021 course schedule. Dates are planning references, not proof that every listed exercise was completed.",
+    "bytes": 133376,
+    "sha256": "e7c4e61b6daa0bd4762f7ca518ba82280b4494866894d98a6a6f2c530f474555",
+    "public": true,
+    "pages": 1,
+    "asset": "34.pdf"
+  },
+  {
+    "path": "Chem310lab10.docx",
+    "topic": "Two methods, one sample",
+    "summary": "Course lab handout/template for Two methods, one sample. Do not count the template as an additional completed experiment.",
+    "bytes": 50375,
+    "sha256": "01a01235ef6aadcb8b66d49aad58fabf81fcf9e5e41f57a3264c8855abdd2bbb",
+    "public": true,
+    "asset": "35.docx"
+  },
+  {
+    "path": "exp10 edit 1.docx",
+    "topic": "Two methods, one sample",
+    "summary": "Student mixture-analysis report with heating and filtration data, two composition methods, conclusions and unfinished fields; paired versions with conflicting due dates.",
+    "bytes": 46335,
+    "sha256": "17be39e2e62eb15101a004a21c008da1960d79c2f77b498afc567a8778ac366e",
+    "public": true,
+    "asset": "36.docx"
+  },
+  {
+    "path": "exp10 edit 1.pdf",
+    "topic": "Two methods, one sample",
+    "summary": "Student mixture-analysis report with heating and filtration data, two composition methods, conclusions and unfinished fields; paired versions with conflicting due dates.",
+    "bytes": 380148,
+    "sha256": "cdf3478709bc72433ab03c4aaa4f688930bc2df11839b9ed7270e1f63213661c",
+    "public": true,
+    "pages": 14,
+    "asset": "37.pdf"
+  },
+  {
+    "path": "exp8 final.docx",
+    "topic": "One copper, two silvers",
+    "summary": "Student single-replacement report: copper/silver mass measurements, observed activity comparisons and calculation/summary tables; paired versions.",
+    "bytes": 43698,
+    "sha256": "2c0a65ce80593ccd372e3ffcc549db6a996f0e081b9f30e5045165ec9c400c61",
+    "public": true,
+    "asset": "38.docx"
+  },
+  {
+    "path": "exp8 final.pdf",
+    "topic": "One copper, two silvers",
+    "summary": "Student single-replacement report: copper/silver mass measurements, observed activity comparisons and calculation/summary tables; paired versions.",
+    "bytes": 288229,
+    "sha256": "61ff7e179ed85ea5aa0a2f5012d0fc192cf6084b9563d937921881fedbcd2045",
+    "public": true,
+    "pages": 10,
+    "asset": "39.pdf"
+  },
+  {
+    "path": "fall21_310_syllabus.pdf",
+    "topic": "Course context",
+    "summary": "Syllabus: CHEM 310, Chemical Calculations, Fall 2021, Professor Nicole Mann; course policies and expectations.",
+    "bytes": 342655,
+    "sha256": "b91d3c071d181f1f1282cf8f83bb9670403f548c62e5873207a24cb7a8769e25",
+    "public": true,
+    "pages": 6,
+    "asset": "40.pdf"
+  },
+  {
+    "path": "ions_and_elements.pdf",
+    "topic": "Identity in the nucleus",
+    "summary": "Course reference/practice material supporting Identity in the nucleus. Retained separately from student-authored results.",
+    "bytes": 78848,
+    "sha256": "6671b86bf24a152e163ddd6ab002d1d22eeb58c3aeb79e55073a4f3f665e618b",
+    "public": true,
+    "pages": 1,
+    "asset": "41.pdf"
+  },
+  {
+    "path": "Lecture notes 11-15.pdf",
+    "topic": "Shape changes the story",
+    "summary": "Six pages of handwritten Lewis structures, molecular shapes, bond angles and polarity notes.",
+    "bytes": 1941233,
+    "sha256": "4ccd8fd8cc5e0ee5d06e782cc2235646a902d1defa84407911c8a133ba8557b6",
+    "public": true,
+    "pages": 6,
+    "asset": "42.pdf"
+  },
+  {
+    "path": "Liability Waiver.pdf",
+    "topic": "Private administration",
+    "summary": "Administrative waiver. Inventoried only; excluded from public installation.",
+    "bytes": 889597,
+    "sha256": "7acaf3ae4b6ba8a30f2e906bf6f578cc141370a68153f81b6ca1d2eea2d428fd",
+    "public": false,
+    "pages": 1
+  },
+  {
+    "path": "making a PDF-Fall21.pdf",
+    "topic": "Submission practice",
+    "summary": "Teaching instructions for producing readable PDF submissions.",
+    "bytes": 145279,
+    "sha256": "a3facb4e3f0d07c912d4a3cde41e35c04de853602c0661f382f6b0bab0b73458",
+    "public": true,
+    "pages": 3,
+    "asset": "44.pdf"
+  },
+  {
+    "path": "Math Review.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 25244,
+    "sha256": "9cf75c86ca9ccaedff7961f1d13da4f8e10ab3b5c4a95e22e93b72a959dc9c81",
+    "public": true,
+    "pages": 4,
+    "asset": "45.pdf"
+  },
+  {
+    "path": "Measurement.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Handwritten measurement notes on exact versus measured numbers, averages, deviations and uncertainty.",
+    "bytes": 1635884,
+    "sha256": "3f0e2163e548ff53de1830a5232742c53fbf324a3bd2ffd3c71afe26f1aba749",
+    "public": true,
+    "pages": 4,
+    "asset": "46.pdf"
+  },
+  {
+    "path": "metric_prefixes_and_exponents.pdf",
+    "topic": "A number needs a unit",
+    "summary": "Course reference/practice material supporting A number needs a unit. Retained separately from student-authored results.",
+    "bytes": 175887,
+    "sha256": "d67f7eb531283f3d12c61a24093f91195d897834c74bebb5650be7e42d022df6",
+    "public": true,
+    "pages": 1,
+    "asset": "47.pdf"
+  },
+  {
+    "path": "Pdf Exercise Handwritten.pdf",
+    "topic": "Submission practice",
+    "summary": "Handwritten introductory PDF exercise, preserved as an early submission artifact.",
+    "bytes": 812879,
+    "sha256": "81cb150e63b32eb000b178719eafba864eca85eb75146a443d86c9b44f709ff3",
+    "public": true,
+    "pages": 2,
+    "asset": "48.pdf"
+  },
+  {
+    "path": "PDF exercise part A.pdf",
+    "topic": "Submission practice",
+    "summary": "Combined introductory PDF exercise; overlaps the typed and handwritten source versions rather than representing a new chemistry experiment.",
+    "bytes": 911367,
+    "sha256": "9af1d6f89385129d9f477d2689519e225f6f13a1cef94905d3fd5ed2720cde23",
+    "public": true,
+    "pages": 3,
+    "asset": "49.pdf"
+  },
+  {
+    "path": "PDF exercise part B.pdf",
+    "topic": "Submission practice",
+    "summary": "Alternate combined introductory PDF exercise with overlapping pages; retained as a version, not a separate project.",
+    "bytes": 911374,
+    "sha256": "8dfd711334668dfbdc49c80a2111832ca5dfd98c6893fa927381fbed7eb9a3e9",
+    "public": true,
+    "pages": 3,
+    "asset": "50.pdf"
+  },
+  {
+    "path": "PDF Exercise word.pdf",
+    "topic": "Submission practice",
+    "summary": "Typed introductory exercise dated August 27, 2021; goals and reflections on beginning this chemistry course.",
+    "bytes": 106145,
+    "sha256": "64686407399ca2e095a06dcc13824921a7161e94465e67141e199de841fa72bb",
+    "public": true,
+    "pages": 1,
+    "asset": "51.pdf"
+  },
+  {
+    "path": "SDS.docx",
+    "topic": "Source literacy",
+    "summary": "Student comparison of historical safety-data sources for formaldehyde/formalin and permanganate. Archived reflection; its handling/disposal claims are not adopted as current guidance.",
+    "bytes": 19462,
+    "sha256": "b03cc70ac4ce751e5dd3ade3def49837e12ff5cf0773b1cb4e767b4ec32be39c",
+    "public": true,
+    "asset": "52.docx"
+  },
+  {
+    "path": "Signed Syllabus.pdf",
+    "topic": "Private administration",
+    "summary": "Signed syllabus record. Inventoried only; excluded from public installation to keep signatures private.",
+    "bytes": 3430499,
+    "sha256": "522bf71da0e3ab46fa7df38e7548da069723b1059dc789c474c6e4b9fb74fb0c",
+    "public": false,
+    "pages": 6
+  }
+]
