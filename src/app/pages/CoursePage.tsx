@@ -34,7 +34,7 @@ type AssignmentRow = {
   course_id: string;
   title: string;
   description: string;
-  github_link: string | null;
+  github_url: string | null;
   sort_order: number | null;
   is_visible: boolean;
 };
@@ -93,7 +93,7 @@ export function CoursePage() {
       if (!mounted) return;
 
       if (subjRes.error) {
-        // Not fatal — we can still render the page
+        // Not fatal â€” we can still render the page
         setParentSubject({ id: c.subject_id, name: "Subject" });
       } else {
         setParentSubject(subjRes.data as SubjectRow);
@@ -173,7 +173,7 @@ export function CoursePage() {
         <h2 className="mb-8">Assignments</h2>
 
         {loading ? (
-          <div className="text-muted-foreground">Loading assignments…</div>
+          <div className="text-muted-foreground">Loading assignmentsâ€¦</div>
         ) : assignments.length === 0 ? (
           <Card className="col-span-12">
             <CardContent className="py-12 text-center text-muted-foreground">
@@ -195,10 +195,10 @@ export function CoursePage() {
                 </CardHeader>
 
                 <CardContent>
-                  {safeHttpsUrl(assignment.github_link) ? (
+                  {safeHttpsUrl(assignment.github_url) ? (
                     <Button asChild variant="outline">
                       <a
-                        href={safeHttpsUrl(assignment.github_link)}
+                        href={safeHttpsUrl(assignment.github_url)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2"

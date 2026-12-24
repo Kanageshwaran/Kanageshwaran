@@ -1,29 +1,13 @@
-import { ArrowUp } from 'lucide-react';
+import { ArrowUp, ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export function Footer() {
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
+  const scrollToTop = () => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   return (
-    <footer className="w-full border-t border-border bg-background py-12 mt-24">
-      <div className="container mx-auto px-8">
-        <div className="flex items-center justify-between">
-          <div>
-            <p className="text-muted-foreground">
-              Email: <a href="mailto:kdhakshinamoorthy@csus.edu" className="hover:text-foreground transition-colors">kdhakshinamoorthy@csus.edu</a>
-            </p>
-          </div>
-          
-          <button
-            onClick={scrollToTop}
-            className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
-            aria-label="Back to top"
-          >
-            <span>Back to top</span>
-            <ArrowUp className="w-4 h-4" />
-          </button>
-        </div>
+    <footer className="portfolio-footer">
+      <div className="portfolio-footer-inner">
+        <div><strong>Kanageshwaran Dhakshinamoorthy</strong><p>Academic and professional portfolio</p></div>
+        <div className="portfolio-footer-links"><Link to="/contact">Contact <ArrowUpRight size={15} aria-hidden /></Link><Link to="/academic-work">Academic archive <ArrowUpRight size={15} aria-hidden /></Link><button onClick={scrollToTop} aria-label="Back to top">Back to top <ArrowUp size={16} aria-hidden /></button></div>
       </div>
     </footer>
   );
