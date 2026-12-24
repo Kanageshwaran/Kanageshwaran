@@ -1,0 +1,2 @@
+# Course-local original bytes must not be newline-normalized or filtered.
+originals/** -text -filter -ident -diff -merge

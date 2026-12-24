@@ -1,0 +1,124 @@
+[
+  {
+    "id": "pink-tax",
+    "title": "What makes a price unfair?",
+    "tag": "01 / Policy · team preparation",
+    "claim": "The team proposed passing the Pink Tax Repeal Act by 2024.",
+    "evidence": "The brief organizes gender-based pricing, purchasing power and wage-gap concerns; research notes connect sources to intended uses.",
+    "challenge": "Are the products comparable? Does a wage-gap source demonstrate a price difference?",
+    "response": "New review prompt: compare equivalent products and separate the pricing mechanism from the broader wage argument. No unapproved shopping images are reproduced.",
+    "sources": [
+      "debate 1/breifWords.docx",
+      "debate 1/source for debate1.docx",
+      "debate 1/Debate1BriefbySA.docx"
+    ],
+    "extracts": [],
+    "note": "Shared team work, not solely authored by DK. The source citation pairs the 117th Congress with a 2016 introduction date: a consistency issue to verify, not silently repair."
+  },
+  {
+    "id": "climate",
+    "title": "One claim. Several kinds of evidence.",
+    "tag": "02 / Fact · team preparation",
+    "claim": "The team’s principal claim is that humans are the main cause of global warming. A separate draft argues that warming exists.",
+    "evidence": "DK’s assigned delivery section distinguishes human and natural causes; the archive contains climate references, consensus notes and an unprovided chart cue.",
+    "challenge": "Does agreement among scientists measure the fraction of emissions? Does atmospheric concentration measure an emission rate?",
+    "response": "New review: keep consensus percentage, concentration and emission flow as different quantities. The 97/3 split in the draft cannot serve as an emissions partition; 419 ppm is presented in the uploaded NASA reference as atmospheric concentration. No chart is reconstructed.",
+    "sources": [
+      "debate 2/guide.docx",
+      "debate 2/breif 2.docx",
+      "debate 2/new breif.docx"
+    ],
+    "extracts": [
+      {
+        "label": "DK’s first-reason opening",
+        "text": "Intro – Hello everyone, I think we all agree that global warming is happening, the problem is, is the humans are main cause or nature causes all the climate changes. As my teammate said there are four major causes for global warming, which all are caused by humans. Let’s look at the first causes, we know that pollution causes significant impact on global warming, especially air pollution, land pollution, and thermal pollution. And I want to compare some of the data between humans and nature.",
+        "source": "debate 2/guide.docx",
+        "paragraph": 14,
+        "ownership": "explicit DK section"
+      }
+    ],
+    "note": "Draft dates and filenames do not establish a final submission order. The source documents contain scientific overclaims; the showcase does not certify them as current science."
+  },
+  {
+    "id": "immigration",
+    "title": "An opening becomes a position.",
+    "tag": "03 / Value · negative team",
+    "claim": "The negative team prepares a response to a value proposition about undocumented immigration.",
+    "evidence": "The script explicitly assigns its introduction and two reason slots to DK; other reasons and conclusion are assigned to a teammate.",
+    "challenge": "Do claims about legality, economic effects and security have distinct support?",
+    "response": "New review prompt: define the proposition, test each inference separately, and avoid generalizing from legal status to a person’s character or conduct. The assigned role is historical coursework, not a statement of current belief.",
+    "sources": [
+      "debate 3/word by word.docx",
+      "debate 3/Rough breif .docx",
+      "debate 3/Breif 2.docx"
+    ],
+    "extracts": [],
+    "note": "The script has blank reason slots. They remain blank; no missing speech or opponent exchange is supplied. The personal family-history opening is not excerpted here. The named teammate passage remains inventory-only; the argument structure is summarized instead."
+  },
+  {
+    "id": "rail",
+    "title": "A proposal meets its objection.",
+    "tag": "04 / Policy · shared draft",
+    "claim": "One draft calls for state acceleration by 2025; another calls for $45 billion in additional federal funding by the end of 2025.",
+    "evidence": "A pro/con planner considers efficiency, infrastructure, environmental effects, construction cost and displacement. The developed shared draft anticipates a cost objection.",
+    "challenge": "The draft labels a construction-cost objection a hasty generalization. Is that label enough to answer the objection?",
+    "response": "New review: a fallacy label alone does not rebut a budget concern. Compare costs, benefits, alternatives, funding scope and uncertainty. These are review criteria, not an invented opponent transcript.",
+    "sources": [
+      "debate 4/Planner.docx",
+      "debate 4/rough brief.docx",
+      "debate 4/rough brief (1).docx"
+    ],
+    "extracts": [],
+    "note": "The two policy claims differ in actor, action and funding. Blank dates remain unknown. No completion, funding approval or debate outcome is asserted."
+  },
+  {
+    "id": "reparations",
+    "title": "From evidence to a proposed remedy.",
+    "tag": "05 / Individual affirmative paper",
+    "claim": "The individual paper proposes reserving 30% of federal employment as reparations by 2025.",
+    "evidence": "Four reasons connect need, employment statistics, comparisons with other reparations and a response to inherited responsibility.",
+    "challenge": "The paper lists 331,893,745; 18.2%; and 11,461,912. Do they describe the same population and denominator?",
+    "response": "New review: 18.2% of 331,893,745 is approximately 60,404,662, not 11,461,912. This arithmetic check identifies an internal inconsistency; it does not identify the correct underlying population or validate the policy.",
+    "sources": [
+      "Solo debate/paper.docx"
+    ],
+    "extracts": [
+      {
+        "label": "Original historical claim",
+        "text": "Claim: “The federal government should reserve 30% of federal employment to colored people as a reparation for slavery by 2025.”",
+        "source": "Solo debate/paper.docx",
+        "paragraph": 7,
+        "ownership": "student"
+      },
+      {
+        "label": "Employment-statistics paragraph",
+        "text": "Secondly, the statistic of federal employment shows that there is a problem for colored people in getting federal employment. According to office of personal management, data shows that population of colored people is 331,893,745 and the 18.2% of employee are colored people, which is 11,461,912. Another article by United States Census Bureau, states that 11.6% of colored people are in poverty. Increasing employment opportunity is the way to change the poverty percentage.",
+        "source": "Solo debate/paper.docx",
+        "paragraph": 13,
+        "ownership": "student"
+      },
+      {
+        "label": "Anticipated objection and response",
+        "text": "Finally, the opponent’s point of view on reparations is not convincing for me and a lot of people all around the US. One of the common arguments from opponent’s is “What we have to do for what our ancestors did.” We can easily refute this because the problem is not about what people did for others. The problem is what people are going through because of slavery. The effect of slavery still causes families to suffer, there are still people whose father and grandfather were slave. They are suffering from various problems in society, one example, financial issues of their family.",
+        "source": "Solo debate/paper.docx",
+        "paragraph": 17,
+        "ownership": "student"
+      }
+    ],
+    "note": "Historical wording is retained, including dated racial terminology. The proposal is coursework, not an enacted policy. The attributed opening quotation and wider historical claims are not independently verified."
+  },
+  {
+    "id": "reading",
+    "title": "What makes a reader connect?",
+    "tag": "06 / Reading response",
+    "claim": "The response to Just Mercy reports reading 168 pages, not finishing the book.",
+    "evidence": "The student reflects on unfamiliar nonfiction detail, audience fit and connections with earlier reading.",
+    "challenge": "How does personal preference affect reception of evidence?",
+    "response": "New reflection prompt: distinguish difficulty connecting with a book from a judgment about the strength of its evidence. This is an audience-awareness exercise, not a grade.",
+    "sources": [
+      "reading responce just mercy.docx"
+    ],
+    "extracts": [],
+    "note": "The public original contains the full student response and its brief embedded quotations. No book pages are reproduced in the interactive reader."
+  }
+]
