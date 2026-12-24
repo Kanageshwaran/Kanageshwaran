@@ -1,0 +1,134 @@
+[
+  {
+    "id": "context",
+    "title": "Ask what a pause means.",
+    "label": "Cultural context",
+    "symbol": "?",
+    "color": "sage",
+    "prompt": "At a fictional shared workshop, one participant pauses after a proposal. Another participant is unsure whether to continue.",
+    "question": "What could the next turn do?",
+    "choices": [
+      {
+        "label": "Assign a group explanation",
+        "line": "\u201cPeople from that background always avoid disagreement.\u201d",
+        "feedback": "This makes an unsupported group generalization. A pause alone does not reveal background, intent, agreement or disagreement.",
+        "map": [
+          "Notice a pause",
+          "Assign a group label",
+          "Leave meaning unchecked"
+        ]
+      },
+      {
+        "label": "Keep possibilities open",
+        "line": "\u201cThey may be thinking, waiting for a turn, or deciding what to ask.\u201d",
+        "feedback": "These are possibilities, not facts. Context and personal preferences can matter without determining what anyone means.",
+        "map": [
+          "Notice a pause",
+          "Consider possibilities",
+          "Hold uncertainty"
+        ]
+      },
+      {
+        "label": "Invite a preference",
+        "line": "\u201cWould you like a moment to think, or should we talk through the proposal?\u201d",
+        "feedback": "An invitation lets the person describe what helps. It checks the situation instead of explaining someone through a cultural label.",
+        "map": [
+          "Notice a pause",
+          "Ask without labeling",
+          "Make room for a reply"
+        ]
+      }
+    ],
+    "takeaway": "Context is something to explore with people, not a shortcut for predicting them.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not a private experience, group submission or third-party example."
+  },
+  {
+    "id": "barriers",
+    "title": "Make the message easier to use.",
+    "label": "Communication barriers",
+    "symbol": "\u2194",
+    "color": "peach",
+    "prompt": "In a fictional volunteer briefing, a noisy room and unfamiliar abbreviations make the instructions hard to follow.",
+    "question": "Which change would help check understanding?",
+    "choices": [
+      {
+        "label": "Repeat the same shorthand",
+        "line": "\u201cIt is simple. Just follow the usual procedure.\u201d",
+        "feedback": "Repeating an unexplained phrase leaves the same barriers in place. Difficulty with a message is not evidence of someone\u2019s ability or background.",
+        "map": [
+          "Unclear instructions",
+          "Repeat the shorthand",
+          "Keep the barrier"
+        ]
+      },
+      {
+        "label": "Reduce noise and define terms",
+        "line": "\u201cLet us move to a quieter spot. By \u2018setup check,\u2019 I mean these two steps.\u201d",
+        "feedback": "This changes the environment and makes one term concrete without assuming why the listener found it difficult.",
+        "map": [
+          "Unclear instructions",
+          "Change the conditions",
+          "Explain concretely"
+        ]
+      },
+      {
+        "label": "Check the message together",
+        "line": "\u201cCould we walk through the first step together and see what needs clarifying?\u201d",
+        "feedback": "A collaborative check can reveal missing context. It tests the explanation rather than treating the listener as the problem.",
+        "map": [
+          "Unclear instructions",
+          "Try one step together",
+          "Revise the message"
+        ]
+      }
+    ],
+    "takeaway": "Look for barriers in the message and setting before making assumptions about a person.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not a private experience, group submission or third-party example."
+  },
+  {
+    "id": "proxemics",
+    "title": "Space is a preference to check.",
+    "label": "Proxemics",
+    "symbol": "\u25ce",
+    "color": "lavender",
+    "prompt": "At a fictional display table, two participants need to see the same diagram. One steps back as the other moves closer.",
+    "question": "How could you respond respectfully?",
+    "choices": [
+      {
+        "label": "Infer a fixed rule",
+        "line": "\u201cThat step tells me how everyone in their culture uses space.\u201d",
+        "feedback": "A movement does not establish a rule for a culture or even a stable preference for that person. The task, surroundings and moment may matter.",
+        "map": [
+          "Notice a step back",
+          "Infer a group rule",
+          "Miss the individual"
+        ]
+      },
+      {
+        "label": "Offer room without a diagnosis",
+        "line": "\u201cWe can spread the materials out so there is more room.\u201d",
+        "feedback": "This offers a practical option without claiming to know why someone moved. It does not assume a universal comfortable distance.",
+        "map": [
+          "Notice a step back",
+          "Offer more room",
+          "Leave a choice"
+        ]
+      },
+      {
+        "label": "Ask about the arrangement",
+        "line": "\u201cWould you prefer more space, or would a second copy of the diagram help?\u201d",
+        "feedback": "This makes comfort and access negotiable. Preferences can vary across people and situations; no numerical distance is prescribed.",
+        "map": [
+          "Notice a step back",
+          "Ask about the setup",
+          "Adjust together"
+        ]
+      }
+    ],
+    "takeaway": "Check comfort and access; do not assign universal distances or cultural profiles.",
+    "fictional": true,
+    "provenance": "New fictional portfolio practice; not a private experience, group submission or third-party example."
+  }
+]
