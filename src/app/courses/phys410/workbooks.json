@@ -1,0 +1,3039 @@
+{
+  "LAB7week.xlsx": [
+    {
+      "name": "Sheet1",
+      "rows": [
+        [
+          {
+            "cell": "B1",
+            "source": "t",
+            "cached": "t"
+          },
+          {
+            "cell": "C1",
+            "source": "t^2",
+            "cached": "t^2"
+          },
+          {
+            "cell": "D1",
+            "source": "Radius",
+            "cached": "Radius"
+          }
+        ],
+        [
+          {
+            "cell": "B2",
+            "source": 2.4,
+            "cached": 2.4
+          },
+          {
+            "cell": "C2",
+            "source": "=B2^2",
+            "cached": 5.76
+          },
+          {
+            "cell": "D2",
+            "source": 0.2,
+            "cached": 0.2
+          }
+        ],
+        [
+          {
+            "cell": "B3",
+            "source": 2.3,
+            "cached": 2.3
+          },
+          {
+            "cell": "C3",
+            "source": "=B3^2",
+            "cached": 5.289999999999999
+          },
+          {
+            "cell": "D3",
+            "source": 0.18,
+            "cached": 0.18
+          }
+        ],
+        [
+          {
+            "cell": "B4",
+            "source": 2.2,
+            "cached": 2.2
+          },
+          {
+            "cell": "C4",
+            "source": "=B4^2",
+            "cached": 4.840000000000001
+          },
+          {
+            "cell": "D4",
+            "source": 0.16,
+            "cached": 0.16
+          },
+          {
+            "cell": "G4",
+            "source": "Mass(Kg)",
+            "cached": "Mass(Kg)"
+          },
+          {
+            "cell": "H4",
+            "source": 0.02,
+            "cached": 0.02
+          }
+        ],
+        [
+          {
+            "cell": "B5",
+            "source": 2.1,
+            "cached": 2.1
+          },
+          {
+            "cell": "C5",
+            "source": "=B5^2",
+            "cached": 4.41
+          },
+          {
+            "cell": "D5",
+            "source": 0.14,
+            "cached": 0.14
+          }
+        ],
+        [
+          {
+            "cell": "B6",
+            "source": 2,
+            "cached": 2
+          },
+          {
+            "cell": "C6",
+            "source": "=B6^2",
+            "cached": 4
+          },
+          {
+            "cell": "D6",
+            "source": 0.12,
+            "cached": 0.12
+          }
+        ],
+        [
+          {
+            "cell": "E9",
+            "source": "Fc ",
+            "cached": "Fc "
+          },
+          {
+            "cell": "F9",
+            "source": "=0.0198*9.81",
+            "cached": 0.19423800000000002
+          }
+        ],
+        [
+          {
+            "cell": "E11",
+            "source": "Fc by equation",
+            "cached": "Fc by equation"
+          },
+          {
+            "cell": "F11",
+            "source": "=(0.0454)*4*(PI()^2)*0.2079",
+            "cached": 0.37262336110554434
+          }
+        ],
+        [
+          {
+            "cell": "B18",
+            "source": "Mass ",
+            "cached": "Mass "
+          },
+          {
+            "cell": "C18",
+            "source": "Fc",
+            "cached": "Fc"
+          },
+          {
+            "cell": "D18",
+            "source": "T",
+            "cached": "T"
+          },
+          {
+            "cell": "E18",
+            "source": "T^2",
+            "cached": "T^2"
+          },
+          {
+            "cell": "G18",
+            "source": "1/t^2",
+            "cached": "1/t^2"
+          },
+          {
+            "cell": "H18",
+            "source": "Fc",
+            "cached": "Fc"
+          }
+        ],
+        [
+          {
+            "cell": "B23",
+            "source": 0.03,
+            "cached": 0.03
+          },
+          {
+            "cell": "C23",
+            "source": 0.2943,
+            "cached": 0.2943
+          },
+          {
+            "cell": "D23",
+            "source": 1.8,
+            "cached": 1.8
+          },
+          {
+            "cell": "E23",
+            "source": "=D23^2",
+            "cached": 3.24
+          },
+          {
+            "cell": "G23",
+            "source": "=1/E23",
+            "cached": 0.30864197530864196
+          },
+          {
+            "cell": "H23",
+            "source": 0.48,
+            "cached": 0.48
+          }
+        ],
+        [
+          {
+            "cell": "B24",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "C24",
+            "source": 0.4905,
+            "cached": 0.4905
+          },
+          {
+            "cell": "D24",
+            "source": 1.42,
+            "cached": 1.42
+          },
+          {
+            "cell": "E24",
+            "source": "=D24^2",
+            "cached": 2.0164
+          },
+          {
+            "cell": "G24",
+            "source": "=1/E24",
+            "cached": 0.4959333465582226
+          },
+          {
+            "cell": "H24",
+            "source": 0.59,
+            "cached": 0.59
+          }
+        ],
+        [
+          {
+            "cell": "B25",
+            "source": 0.07,
+            "cached": 0.07
+          },
+          {
+            "cell": "C25",
+            "source": 0.6867,
+            "cached": 0.6867
+          },
+          {
+            "cell": "D25",
+            "source": 1.25,
+            "cached": 1.25
+          },
+          {
+            "cell": "E25",
+            "source": "=D25^2",
+            "cached": 1.5625
+          },
+          {
+            "cell": "G25",
+            "source": "=1/E25",
+            "cached": 0.64
+          },
+          {
+            "cell": "H25",
+            "source": 0.63,
+            "cached": 0.63
+          }
+        ],
+        [
+          {
+            "cell": "B26",
+            "source": 0.1,
+            "cached": 0.1
+          },
+          {
+            "cell": "C26",
+            "source": 0.981,
+            "cached": 0.981
+          },
+          {
+            "cell": "D26",
+            "source": 1.12,
+            "cached": 1.12
+          },
+          {
+            "cell": "E26",
+            "source": "=D26^2",
+            "cached": 1.2544000000000002
+          },
+          {
+            "cell": "G26",
+            "source": "=1/E26",
+            "cached": 0.7971938775510203
+          },
+          {
+            "cell": "H26",
+            "source": 0.84,
+            "cached": 0.84
+          }
+        ],
+        [
+          {
+            "cell": "B27",
+            "source": 0.2,
+            "cached": 0.2
+          },
+          {
+            "cell": "C27",
+            "source": 1.962,
+            "cached": 1.962
+          },
+          {
+            "cell": "D27",
+            "source": 0.95,
+            "cached": 0.95
+          },
+          {
+            "cell": "E27",
+            "source": "=D27^2",
+            "cached": 0.9025
+          },
+          {
+            "cell": "G27",
+            "source": "=1/E27",
+            "cached": 1.10803324099723
+          },
+          {
+            "cell": "H27",
+            "source": 1.16,
+            "cached": 1.16
+          }
+        ]
+      ]
+    }
+  ],
+  "Lab12-06-22.xlsx": [
+    {
+      "name": "Sheet1",
+      "rows": [
+        [
+          {
+            "cell": "I2",
+            "source": "g",
+            "cached": "g"
+          },
+          {
+            "cell": "J2",
+            "source": 9.81,
+            "cached": 9.81
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "source": "mass (g)",
+            "cached": "mass (g)"
+          },
+          {
+            "cell": "B4",
+            "source": "mass (kg)",
+            "cached": "mass (kg)"
+          },
+          {
+            "cell": "C4",
+            "source": "force",
+            "cached": "force"
+          },
+          {
+            "cell": "D4",
+            "source": "angle",
+            "cached": "angle"
+          },
+          {
+            "cell": "E4",
+            "source": "fx",
+            "cached": "fx"
+          },
+          {
+            "cell": "F4",
+            "source": "fy",
+            "cached": "fy"
+          },
+          {
+            "cell": "H4",
+            "source": "CHECK F",
+            "cached": "CHECK F"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "source": 80,
+            "cached": 80
+          },
+          {
+            "cell": "B6",
+            "source": "=A6/1000",
+            "cached": 0.08
+          },
+          {
+            "cell": "C6",
+            "source": "=B6*$J$2",
+            "cached": 0.7848
+          },
+          {
+            "cell": "D6",
+            "source": 30,
+            "cached": 30
+          },
+          {
+            "cell": "E6",
+            "source": "=C6*(COS(30*PI()/180))",
+            "cached": 0.6796567368900276
+          },
+          {
+            "cell": "F6",
+            "source": "=-C6*(SIN(-D6*PI()/180))",
+            "cached": 0.39239999999999997
+          },
+          {
+            "cell": "H6",
+            "source": "=SQRT((E6^2)+(F6^2))",
+            "cached": 0.7848
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "source": 150,
+            "cached": 150
+          },
+          {
+            "cell": "B7",
+            "source": "=A7/1000",
+            "cached": 0.15
+          },
+          {
+            "cell": "C7",
+            "source": "=B7*$J$2",
+            "cached": 1.4715
+          },
+          {
+            "cell": "D7",
+            "source": 30,
+            "cached": 30
+          },
+          {
+            "cell": "E7",
+            "source": "=C7*(COS(D7*PI()/180))",
+            "cached": 1.2743563816688015
+          },
+          {
+            "cell": "F7",
+            "source": "=-C7*(SIN(D7*PI()/180))",
+            "cached": -0.7357499999999999
+          },
+          {
+            "cell": "H7",
+            "source": "=SQRT((E7^2)+(F7^2))",
+            "cached": 1.4715
+          }
+        ],
+        [
+          {
+            "cell": "K8",
+            "source": "Opposited side",
+            "cached": "Opposited side"
+          }
+        ],
+        [
+          {
+            "cell": "D9",
+            "source": "Rx",
+            "cached": "Rx"
+          },
+          {
+            "cell": "E9",
+            "source": "=E6+E7",
+            "cached": 1.9540131185588292
+          },
+          {
+            "cell": "M9",
+            "source": "M",
+            "cached": "M"
+          },
+          {
+            "cell": "N9",
+            "source": "F",
+            "cached": "F"
+          },
+          {
+            "cell": "O9",
+            "source": "Angle",
+            "cached": "Angle"
+          },
+          {
+            "cell": "P9",
+            "source": "Fx",
+            "cached": "Fx"
+          },
+          {
+            "cell": "Q9",
+            "source": "Fy",
+            "cached": "Fy"
+          }
+        ],
+        [
+          {
+            "cell": "D10",
+            "source": "Ry",
+            "cached": "Ry"
+          },
+          {
+            "cell": "E10",
+            "source": "=F6+F7",
+            "cached": -0.34334999999999993
+          }
+        ],
+        [
+          {
+            "cell": "M11",
+            "source": 0.202,
+            "cached": 0.202
+          },
+          {
+            "cell": "N11",
+            "source": "=M11*J2",
+            "cached": 1.9816200000000002
+          },
+          {
+            "cell": "O11",
+            "source": "=180 +F16",
+            "cached": 189.96600647527796
+          },
+          {
+            "cell": "P11",
+            "source": "=M11*(COS(O11*PI()/180))",
+            "cached": -0.19895194220118453
+          },
+          {
+            "cell": "Q11",
+            "source": "=N11*(SIN(O11*PI()/180))",
+            "cached": -0.34294680972490316
+          }
+        ],
+        [
+          {
+            "cell": "D13",
+            "source": "R",
+            "cached": "R"
+          },
+          {
+            "cell": "E13",
+            "source": "=SQRT((E9^2)+(E10^2))",
+            "cached": 1.9839497196249711
+          }
+        ],
+        [
+          {
+            "cell": "K15",
+            "source": "%error",
+            "cached": "%error"
+          },
+          {
+            "cell": "L15",
+            "source": "=ABS((N11-E13)/E13)*100",
+            "cached": 0.11742836030196178
+          }
+        ],
+        [
+          {
+            "cell": "D16",
+            "source": "degree",
+            "cached": "degree"
+          },
+          {
+            "cell": "E16",
+            "source": "=ATAN(ABS(E10/E9))",
+            "cached": 0.17393962626867532
+          },
+          {
+            "cell": "F16",
+            "source": "=E16*180/PI()",
+            "cached": 9.966006475277963
+          }
+        ],
+        [
+          {
+            "cell": "J25",
+            "source": "g",
+            "cached": "g"
+          },
+          {
+            "cell": "K25",
+            "source": 9.81,
+            "cached": 9.81
+          }
+        ],
+        [
+          {
+            "cell": "B27",
+            "source": "mass (g)",
+            "cached": "mass (g)"
+          },
+          {
+            "cell": "C27",
+            "source": "mass (kg)",
+            "cached": "mass (kg)"
+          },
+          {
+            "cell": "D27",
+            "source": "force",
+            "cached": "force"
+          },
+          {
+            "cell": "E27",
+            "source": "angle",
+            "cached": "angle"
+          },
+          {
+            "cell": "F27",
+            "source": "fx",
+            "cached": "fx"
+          },
+          {
+            "cell": "G27",
+            "source": "fy",
+            "cached": "fy"
+          },
+          {
+            "cell": "I27",
+            "source": "CHECK F",
+            "cached": "CHECK F"
+          }
+        ],
+        [
+          {
+            "cell": "B29",
+            "source": 80,
+            "cached": 80
+          },
+          {
+            "cell": "C29",
+            "source": "=B29/1000",
+            "cached": 0.08
+          },
+          {
+            "cell": "D29",
+            "source": "=C29*$J$2",
+            "cached": 0.7848
+          },
+          {
+            "cell": "E29",
+            "source": 60,
+            "cached": 60
+          },
+          {
+            "cell": "F29",
+            "source": "=D29*(COS(E29*PI()/180))",
+            "cached": 0.39240000000000014
+          },
+          {
+            "cell": "G29",
+            "source": "=-D29*(SIN(E29*PI()/180))",
+            "cached": -0.6796567368900275
+          },
+          {
+            "cell": "I29",
+            "source": "=SQRT((F29^2)+(G29^2))",
+            "cached": 0.7848000000000002
+          }
+        ],
+        [
+          {
+            "cell": "B30",
+            "source": 150,
+            "cached": 150
+          },
+          {
+            "cell": "C30",
+            "source": "=B30/1000",
+            "cached": 0.15
+          },
+          {
+            "cell": "D30",
+            "source": "=C30*$J$2",
+            "cached": 1.4715
+          },
+          {
+            "cell": "E30",
+            "source": 120,
+            "cached": 120
+          },
+          {
+            "cell": "F30",
+            "source": "=D30*(COS(E30*PI()/180))",
+            "cached": -0.7357499999999997
+          },
+          {
+            "cell": "G30",
+            "source": "=-D30*(SIN(E30*PI()/180))",
+            "cached": -1.2743563816688015
+          },
+          {
+            "cell": "I30",
+            "source": "=SQRT((F30^2)+(G30^2))",
+            "cached": 1.4714999999999998
+          }
+        ],
+        [
+          {
+            "cell": "L31",
+            "source": "Opposited side",
+            "cached": "Opposited side"
+          }
+        ],
+        [
+          {
+            "cell": "E32",
+            "source": "Rx",
+            "cached": "Rx"
+          },
+          {
+            "cell": "F32",
+            "source": "=F29+F30",
+            "cached": -0.34334999999999954
+          },
+          {
+            "cell": "N32",
+            "source": "M",
+            "cached": "M"
+          },
+          {
+            "cell": "O32",
+            "source": "F",
+            "cached": "F"
+          },
+          {
+            "cell": "P32",
+            "source": "Angle",
+            "cached": "Angle"
+          },
+          {
+            "cell": "Q32",
+            "source": "Fx",
+            "cached": "Fx"
+          },
+          {
+            "cell": "R32",
+            "source": "Fy",
+            "cached": "Fy"
+          }
+        ],
+        [
+          {
+            "cell": "E33",
+            "source": "Ry",
+            "cached": "Ry"
+          },
+          {
+            "cell": "F33",
+            "source": "=G29+G30",
+            "cached": -1.954013118558829
+          }
+        ],
+        [
+          {
+            "cell": "N34",
+            "source": 0.202,
+            "cached": 0.202
+          },
+          {
+            "cell": "O34",
+            "source": "=N34*K25",
+            "cached": 1.9816200000000002
+          },
+          {
+            "cell": "P34",
+            "source": "=180+G39",
+            "cached": 260.03399352472206
+          },
+          {
+            "cell": "Q34",
+            "source": "=N34*(COS(P34*PI()/180))",
+            "cached": -0.03495890007389428
+          },
+          {
+            "cell": "R34",
+            "source": "=O34*(SIN(P34*PI()/180))",
+            "cached": -1.9517185529936205
+          }
+        ],
+        [
+          {
+            "cell": "E36",
+            "source": "R",
+            "cached": "R"
+          },
+          {
+            "cell": "F36",
+            "source": "=SQRT((F32^2)+(F33^2))",
+            "cached": 1.9839497196249707
+          }
+        ],
+        [
+          {
+            "cell": "M38",
+            "source": "Fe",
+            "cached": "Fe"
+          },
+          {
+            "cell": "N38",
+            "source": "=SQRT((Q34^2)+(R34^2))",
+            "cached": 1.952031617262868
+          },
+          {
+            "cell": "Q38",
+            "source": "degree",
+            "cached": "degree"
+          },
+          {
+            "cell": "R38",
+            "source": "=ATAN(ABS(R34/Q34))",
+            "cached": 1.5528863868266483
+          },
+          {
+            "cell": "S38",
+            "source": "=R38*180/PI()",
+            "cached": 88.97383602848672
+          }
+        ],
+        [
+          {
+            "cell": "E39",
+            "source": "degree",
+            "cached": "degree"
+          },
+          {
+            "cell": "F39",
+            "source": "=ATAN(ABS(F33/F32))",
+            "cached": 1.3968567005262216
+          },
+          {
+            "cell": "G39",
+            "source": "=F39*180/PI()",
+            "cached": 80.03399352472205
+          }
+        ],
+        [
+          {
+            "cell": "B43",
+            "source": "dis Rx vs Fx",
+            "cached": "dis Rx vs Fx"
+          },
+          {
+            "cell": "D43",
+            "source": "=((F32-Q34)/F32)*100",
+            "cached": 89.8182903527321
+          }
+        ],
+        [
+          {
+            "cell": "B44",
+            "source": "dis Ry vs Fy",
+            "cached": "dis Ry vs Fy"
+          },
+          {
+            "cell": "D44",
+            "source": "=((F33-R34)/F33)*100",
+            "cached": 0.11742836030194134
+          }
+        ],
+        [
+          {
+            "cell": "B49",
+            "source": "dis R vs Fe",
+            "cached": "dis R vs Fe"
+          },
+          {
+            "cell": "D49",
+            "source": "=((N38-F36)/N38)*100",
+            "cached": -1.6351222019066545
+          }
+        ],
+        [
+          {
+            "cell": "B50",
+            "source": "dis R vs Fe",
+            "cached": "dis R vs Fe"
+          },
+          {
+            "cell": "D50",
+            "source": "=((S38-G39)/S38)*100",
+            "cached": 10.047720659028796
+          }
+        ]
+      ]
+    }
+  ],
+  "lab 12-8-22.xlsx": [
+    {
+      "name": "Sheet1",
+      "rows": [
+        [
+          {
+            "cell": "F3",
+            "source": "xf",
+            "cached": "xf"
+          },
+          {
+            "cell": "G3",
+            "source": 0.654,
+            "cached": 0.654
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "source": "part 1",
+            "cached": "part 1"
+          },
+          {
+            "cell": "F4",
+            "source": "g",
+            "cached": "g"
+          },
+          {
+            "cell": "G4",
+            "source": 9.81,
+            "cached": 9.81
+          }
+        ],
+        [
+          {
+            "cell": "B6",
+            "source": "mass",
+            "cached": "mass"
+          },
+          {
+            "cell": "C6",
+            "source": "x",
+            "cached": "x"
+          },
+          {
+            "cell": "D6",
+            "source": "x-xf",
+            "cached": "x-xf"
+          },
+          {
+            "cell": "E6",
+            "source": "t",
+            "cached": "t"
+          }
+        ],
+        [
+          {
+            "cell": "B7",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "C7",
+            "source": 0.75,
+            "cached": 0.75
+          },
+          {
+            "cell": "D7",
+            "source": "=C7-$G$3",
+            "cached": 0.09599999999999997
+          },
+          {
+            "cell": "E7",
+            "source": "=B7*$G$4*D7",
+            "cached": 0.04708799999999999
+          }
+        ],
+        [
+          {
+            "cell": "B8",
+            "source": 0.02,
+            "cached": 0.02
+          },
+          {
+            "cell": "C8",
+            "source": 0.9,
+            "cached": 0.9
+          },
+          {
+            "cell": "D8",
+            "source": "=C8-$G$3",
+            "cached": 0.246
+          },
+          {
+            "cell": "E8",
+            "source": "=B8*$G$4*D8",
+            "cached": 0.0482652
+          }
+        ],
+        [
+          {
+            "cell": "D10",
+            "source": "t total",
+            "cached": "t total"
+          },
+          {
+            "cell": "E10",
+            "source": "=E7+E8",
+            "cached": 0.0953532
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "source": "part 2",
+            "cached": "part 2"
+          }
+        ],
+        [
+          {
+            "cell": "B16",
+            "source": "mass",
+            "cached": "mass"
+          },
+          {
+            "cell": "C16",
+            "source": "x",
+            "cached": "x"
+          },
+          {
+            "cell": "D16",
+            "source": "x-xf",
+            "cached": "x-xf"
+          },
+          {
+            "cell": "E16",
+            "source": "t",
+            "cached": "t"
+          }
+        ],
+        [
+          {
+            "cell": "B17",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "C17",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "D17",
+            "source": "=C17-$B$21",
+            "cached": -0.263
+          },
+          {
+            "cell": "E17",
+            "source": "=B17*$G$4*D17",
+            "cached": -0.12900150000000002
+          }
+        ],
+        [
+          {
+            "cell": "B18",
+            "source": 0.02,
+            "cached": 0.02
+          },
+          {
+            "cell": "C18",
+            "source": 0.19,
+            "cached": 0.19
+          },
+          {
+            "cell": "D18",
+            "source": "=C18-$B$21",
+            "cached": -0.123
+          },
+          {
+            "cell": "E18",
+            "source": "=B18*$G$4*D18",
+            "cached": -0.0241326
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "source": "xf",
+            "cached": "xf"
+          },
+          {
+            "cell": "B21",
+            "source": 0.313,
+            "cached": 0.313
+          }
+        ],
+        [
+          {
+            "cell": "D23",
+            "source": "t total",
+            "cached": "t total"
+          },
+          {
+            "cell": "E23",
+            "source": "=E17+E18",
+            "cached": -0.15313410000000002
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "source": "part 3",
+            "cached": "part 3"
+          }
+        ],
+        [
+          {
+            "cell": "B29",
+            "source": "mass",
+            "cached": "mass"
+          },
+          {
+            "cell": "C29",
+            "source": "x",
+            "cached": "x"
+          },
+          {
+            "cell": "D29",
+            "source": "x-xf",
+            "cached": "x-xf"
+          },
+          {
+            "cell": "E29",
+            "source": "t",
+            "cached": "t"
+          }
+        ],
+        [
+          {
+            "cell": "B30",
+            "source": 0.1,
+            "cached": 0.1
+          },
+          {
+            "cell": "C30",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "D30",
+            "source": "=C30-$B$34",
+            "cached": -0.20900000000000002
+          },
+          {
+            "cell": "E30",
+            "source": "=B30*$G$4*D30",
+            "cached": -0.20502900000000004
+          }
+        ],
+        [
+          {
+            "cell": "B31",
+            "source": 0.15,
+            "cached": 0.15
+          },
+          {
+            "cell": "C31",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "D31",
+            "source": "=C31-B35",
+            "cached": -0.172
+          },
+          {
+            "cell": "E31",
+            "source": "=B31*$G$4*D31",
+            "cached": -0.253098
+          }
+        ],
+        [
+          {
+            "cell": "A34",
+            "source": "xf100",
+            "cached": "xf100"
+          },
+          {
+            "cell": "B34",
+            "source": 0.259,
+            "cached": 0.259
+          },
+          {
+            "cell": "D34",
+            "source": "t total",
+            "cached": "t total"
+          },
+          {
+            "cell": "E34",
+            "source": "=E30+E31",
+            "cached": -0.45812700000000006
+          }
+        ],
+        [
+          {
+            "cell": "A35",
+            "source": "xf150",
+            "cached": "xf150"
+          },
+          {
+            "cell": "B35",
+            "source": 0.222,
+            "cached": 0.222
+          }
+        ]
+      ]
+    }
+  ],
+  "LAb11-8-22.xlsx": [
+    {
+      "name": "Sheet1",
+      "rows": [
+        [
+          {
+            "cell": "B4",
+            "source": "n",
+            "cached": "n"
+          },
+          {
+            "cell": "C4",
+            "source": 0.5,
+            "cached": 0.5
+          },
+          {
+            "cell": "E4",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "F4",
+            "source": "=2/3",
+            "cached": 0.6666666666666666
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "source": "trails",
+            "cached": "trails"
+          },
+          {
+            "cell": "B6",
+            "source": "v0",
+            "cached": "v0"
+          },
+          {
+            "cell": "C6",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "D6",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "E6",
+            "source": "ave",
+            "cached": "ave"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "source": "a",
+            "cached": "a"
+          },
+          {
+            "cell": "B7",
+            "source": 0.33,
+            "cached": 0.33
+          },
+          {
+            "cell": "C7",
+            "source": -0.19,
+            "cached": -0.19
+          },
+          {
+            "cell": "D7",
+            "source": "=C7/B7",
+            "cached": -0.5757575757575757
+          },
+          {
+            "cell": "E7",
+            "source": "=(D7+D8+D9)/3",
+            "cached": -0.6071180398199341
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "source": "b",
+            "cached": "b"
+          },
+          {
+            "cell": "B8",
+            "source": 0.51,
+            "cached": 0.51
+          },
+          {
+            "cell": "C8",
+            "source": -0.35,
+            "cached": -0.35
+          },
+          {
+            "cell": "D8",
+            "source": "=C8/B8",
+            "cached": -0.6862745098039215
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "source": "c",
+            "cached": "c"
+          },
+          {
+            "cell": "B9",
+            "source": 0.59,
+            "cached": 0.59
+          },
+          {
+            "cell": "C9",
+            "source": -0.33,
+            "cached": -0.33
+          },
+          {
+            "cell": "D9",
+            "source": "=C9/B9",
+            "cached": -0.5593220338983051
+          }
+        ],
+        [
+          {
+            "cell": "B11",
+            "source": "n",
+            "cached": "n"
+          },
+          {
+            "cell": "C11",
+            "source": 2,
+            "cached": 2
+          },
+          {
+            "cell": "E11",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "F11",
+            "source": "=1/5",
+            "cached": 0.2
+          }
+        ],
+        [
+          {
+            "cell": "B12",
+            "source": "V0",
+            "cached": "V0"
+          },
+          {
+            "cell": "C12",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "D12",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "E12",
+            "source": "ave",
+            "cached": "ave"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "source": "a",
+            "cached": "a"
+          },
+          {
+            "cell": "B13",
+            "source": 0.83,
+            "cached": 0.83
+          },
+          {
+            "cell": "C13",
+            "source": -0.19,
+            "cached": -0.19
+          },
+          {
+            "cell": "D13",
+            "source": "=C13/B13",
+            "cached": -0.22891566265060243
+          },
+          {
+            "cell": "E13",
+            "source": "=(D13+D14+D15)/3",
+            "cached": -0.22585099307081577
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "source": "b",
+            "cached": "b"
+          },
+          {
+            "cell": "B14",
+            "source": 0.53,
+            "cached": 0.53
+          },
+          {
+            "cell": "C14",
+            "source": -0.12,
+            "cached": -0.12
+          },
+          {
+            "cell": "D14",
+            "source": "=C14/B14",
+            "cached": -0.22641509433962262
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "source": "c",
+            "cached": "c"
+          },
+          {
+            "cell": "B15",
+            "source": 0.54,
+            "cached": 0.54
+          },
+          {
+            "cell": "C15",
+            "source": -0.12,
+            "cached": -0.12
+          },
+          {
+            "cell": "D15",
+            "source": "=C15/B15",
+            "cached": -0.2222222222222222
+          }
+        ],
+        [
+          {
+            "cell": "B17",
+            "source": "n",
+            "cached": "n"
+          },
+          {
+            "cell": "C17",
+            "source": 1,
+            "cached": 1
+          },
+          {
+            "cell": "E17",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "F17",
+            "source": "=1/3",
+            "cached": 0.3333333333333333
+          }
+        ],
+        [
+          {
+            "cell": "B18",
+            "source": "v0",
+            "cached": "v0"
+          },
+          {
+            "cell": "C18",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "D18",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "E18",
+            "source": "ave",
+            "cached": "ave"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "source": "a",
+            "cached": "a"
+          },
+          {
+            "cell": "B19",
+            "source": 0.83,
+            "cached": 0.83
+          },
+          {
+            "cell": "C19",
+            "source": -0.35,
+            "cached": -0.35
+          },
+          {
+            "cell": "D19",
+            "source": "=C19/B19",
+            "cached": -0.4216867469879518
+          },
+          {
+            "cell": "E19",
+            "source": "=(D19+D20+D21)/3",
+            "cached": -0.35312263546941386
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "source": "b",
+            "cached": "b"
+          },
+          {
+            "cell": "B20",
+            "source": 0.46,
+            "cached": 0.46
+          },
+          {
+            "cell": "C20",
+            "source": -0.14,
+            "cached": -0.14
+          },
+          {
+            "cell": "D20",
+            "source": "=C20/B20",
+            "cached": -0.30434782608695654
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "source": "c",
+            "cached": "c"
+          },
+          {
+            "cell": "B21",
+            "source": 0.66,
+            "cached": 0.66
+          },
+          {
+            "cell": "C21",
+            "source": -0.22,
+            "cached": -0.22
+          },
+          {
+            "cell": "D21",
+            "source": "=C21/B21",
+            "cached": -0.3333333333333333
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "source": "elastic",
+            "cached": "elastic"
+          }
+        ],
+        [
+          {
+            "cell": "B26",
+            "source": "n",
+            "cached": "n"
+          },
+          {
+            "cell": "C26",
+            "source": 2,
+            "cached": 2
+          },
+          {
+            "cell": "G26",
+            "source": "ratio",
+            "cached": "ratio"
+          }
+        ],
+        [
+          {
+            "cell": "B27",
+            "source": "v0",
+            "cached": "v0"
+          },
+          {
+            "cell": "C27",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "D27",
+            "source": "vo",
+            "cached": "vo"
+          },
+          {
+            "cell": "E27",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "F27",
+            "source": "ratio1",
+            "cached": "ratio1"
+          },
+          {
+            "cell": "G27",
+            "source": "ratio2",
+            "cached": "ratio2"
+          },
+          {
+            "cell": "H27",
+            "source": "ave1",
+            "cached": "ave1"
+          },
+          {
+            "cell": "I27",
+            "source": "ave2",
+            "cached": "ave2"
+          }
+        ],
+        [
+          {
+            "cell": "B28",
+            "source": 0.52,
+            "cached": 0.52
+          },
+          {
+            "cell": "C28",
+            "source": -0.08,
+            "cached": -0.08
+          },
+          {
+            "cell": "D28",
+            "source": 0,
+            "cached": 0
+          },
+          {
+            "cell": "E28",
+            "source": -0.21,
+            "cached": -0.21
+          },
+          {
+            "cell": "F28",
+            "source": "=C28/B28",
+            "cached": -0.15384615384615385
+          },
+          {
+            "cell": "G28",
+            "source": "=E28/B28",
+            "cached": -0.4038461538461538
+          },
+          {
+            "cell": "H28",
+            "source": "=(F28+F29+F30)/3",
+            "cached": -0.11091841491841492
+          },
+          {
+            "cell": "I28",
+            "source": "=(G28+G29+G30)/3",
+            "cached": -0.4205345765345765
+          }
+        ],
+        [
+          {
+            "cell": "B29",
+            "source": 0.75,
+            "cached": 0.75
+          },
+          {
+            "cell": "C29",
+            "source": -0.066,
+            "cached": -0.066
+          },
+          {
+            "cell": "D29",
+            "source": 0,
+            "cached": 0
+          },
+          {
+            "cell": "E29",
+            "source": -0.374,
+            "cached": -0.374
+          },
+          {
+            "cell": "F29",
+            "source": "=C29/B29",
+            "cached": -0.08800000000000001
+          },
+          {
+            "cell": "G29",
+            "source": "=E29/B29",
+            "cached": -0.49866666666666665
+          }
+        ],
+        [
+          {
+            "cell": "B30",
+            "source": 0.44,
+            "cached": 0.44
+          },
+          {
+            "cell": "C30",
+            "source": -0.04,
+            "cached": -0.04
+          },
+          {
+            "cell": "D30",
+            "source": 0,
+            "cached": 0
+          },
+          {
+            "cell": "E30",
+            "source": -0.158,
+            "cached": -0.158
+          },
+          {
+            "cell": "F30",
+            "source": "=C30/B30",
+            "cached": -0.09090909090909091
+          },
+          {
+            "cell": "G30",
+            "source": "=E30/B30",
+            "cached": -0.35909090909090907
+          }
+        ],
+        [
+          {
+            "cell": "B32",
+            "source": "n",
+            "cached": "n"
+          },
+          {
+            "cell": "C32",
+            "source": "=1/2",
+            "cached": 0.5
+          },
+          {
+            "cell": "G32",
+            "source": "ratio",
+            "cached": "ratio"
+          },
+          {
+            "cell": "H32",
+            "source": "=1/3",
+            "cached": 0.3333333333333333
+          },
+          {
+            "cell": "I32",
+            "source": "=9/10",
+            "cached": 0.9
+          }
+        ],
+        [
+          {
+            "cell": "B33",
+            "source": "v0",
+            "cached": "v0"
+          },
+          {
+            "cell": "C33",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "D33",
+            "source": "vo",
+            "cached": "vo"
+          },
+          {
+            "cell": "E33",
+            "source": "vf",
+            "cached": "vf"
+          },
+          {
+            "cell": "F33",
+            "source": "ratio1",
+            "cached": "ratio1"
+          },
+          {
+            "cell": "G33",
+            "source": "ratio2",
+            "cached": "ratio2"
+          },
+          {
+            "cell": "H33",
+            "source": "ave1",
+            "cached": "ave1"
+          },
+          {
+            "cell": "I33",
+            "source": "ave2",
+            "cached": "ave2"
+          }
+        ],
+        [
+          {
+            "cell": "B34",
+            "source": 0.375,
+            "cached": 0.375
+          },
+          {
+            "cell": "C34",
+            "source": 0.07,
+            "cached": 0.07
+          },
+          {
+            "cell": "D34",
+            "source": 0,
+            "cached": 0
+          },
+          {
+            "cell": "E34",
+            "source": -0.312,
+            "cached": -0.312
+          },
+          {
+            "cell": "F34",
+            "source": "=C34/B34",
+            "cached": 0.18666666666666668
+          },
+          {
+            "cell": "G34",
+            "source": "=E34/B34",
+            "cached": -0.832
+          },
+          {
+            "cell": "H34",
+            "source": "=(F34+F35+F36)/3",
+            "cached": 0.23199859819095656
+          },
+          {
+            "cell": "I34",
+            "source": "=(G34+G35+G36)/3",
+            "cached": -0.8573007723258051
+          }
+        ],
+        [
+          {
+            "cell": "B35",
+            "source": 0.621,
+            "cached": 0.621
+          },
+          {
+            "cell": "C35",
+            "source": 0.182,
+            "cached": 0.182
+          },
+          {
+            "cell": "D35",
+            "source": 0,
+            "cached": 0
+          },
+          {
+            "cell": "E35",
+            "source": -0.622,
+            "cached": -0.622
+          },
+          {
+            "cell": "F35",
+            "source": "=C35/B35",
+            "cached": 0.2930756843800322
+          },
+          {
+            "cell": "G35",
+            "source": "=E35/B35",
+            "cached": -1.001610305958132
+          }
+        ],
+        [
+          {
+            "cell": "B36",
+            "source": 0.363,
+            "cached": 0.363
+          },
+          {
+            "cell": "C36",
+            "source": 0.0785,
+            "cached": 0.0785
+          },
+          {
+            "cell": "D36",
+            "source": 0,
+            "cached": 0
+          },
+          {
+            "cell": "E36",
+            "source": -0.268,
+            "cached": -0.268
+          },
+          {
+            "cell": "F36",
+            "source": "=C36/B36",
+            "cached": 0.21625344352617082
+          },
+          {
+            "cell": "G36",
+            "source": "=E36/B36",
+            "cached": -0.7382920110192838
+          }
+        ]
+      ]
+    }
+  ],
+  "lab11-29-22.xlsx": [
+    {
+      "name": "Sheet1",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "source": "Trial ",
+            "cached": "Trial "
+          },
+          {
+            "cell": "B1",
+            "source": "Initial Angular Speed (",
+            "cached": "Initial Angular Speed ("
+          },
+          {
+            "cell": "C1",
+            "source": "Final Angular Speed (",
+            "cached": "Final Angular Speed ("
+          }
+        ],
+        [
+          {
+            "cell": "B2",
+            "source": " ) ",
+            "cached": " ) "
+          },
+          {
+            "cell": "C2",
+            "source": " ) ",
+            "cached": " ) "
+          },
+          {
+            "cell": "G2",
+            "source": "R disk",
+            "cached": "R disk"
+          },
+          {
+            "cell": "H2",
+            "source": 0.1125,
+            "cached": 0.1125
+          }
+        ],
+        [
+          {
+            "cell": "B3",
+            "source": "(rad/sec) ",
+            "cached": "(rad/sec) "
+          },
+          {
+            "cell": "C3",
+            "source": "(rad/sec) ",
+            "cached": "(rad/sec) "
+          },
+          {
+            "cell": "G3",
+            "source": "rin",
+            "cached": "rin"
+          },
+          {
+            "cell": "H3",
+            "source": 0.0525,
+            "cached": 0.0525
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "source": 1,
+            "cached": 1
+          },
+          {
+            "cell": "B4",
+            "source": 20.02,
+            "cached": 20.02
+          },
+          {
+            "cell": "C4",
+            "source": 12.39,
+            "cached": 12.39
+          },
+          {
+            "cell": "G4",
+            "source": "r out",
+            "cached": "r out"
+          },
+          {
+            "cell": "H4",
+            "source": 0.0625,
+            "cached": 0.0625
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "source": 2,
+            "cached": 2
+          },
+          {
+            "cell": "B5",
+            "source": 26.43,
+            "cached": 26.43
+          },
+          {
+            "cell": "C5",
+            "source": 16.37,
+            "cached": 16.37
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "source": 3,
+            "cached": 3
+          },
+          {
+            "cell": "B6",
+            "source": 18.22,
+            "cached": 18.22
+          },
+          {
+            "cell": "C6",
+            "source": 11.11,
+            "cached": 11.11
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "source": 4,
+            "cached": 4
+          },
+          {
+            "cell": "B7",
+            "source": 15.53,
+            "cached": 15.53
+          },
+          {
+            "cell": "C7",
+            "source": 9.43,
+            "cached": 9.43
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "source": 5,
+            "cached": 5
+          },
+          {
+            "cell": "B8",
+            "source": 20.93,
+            "cached": 20.93
+          },
+          {
+            "cell": "C8",
+            "source": 12.8,
+            "cached": 12.8
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "source": 6,
+            "cached": 6
+          },
+          {
+            "cell": "B9",
+            "source": 19.02,
+            "cached": 19.02
+          },
+          {
+            "cell": "C9",
+            "source": 11.68,
+            "cached": 11.68
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "source": "ave",
+            "cached": "ave"
+          },
+          {
+            "cell": "B11",
+            "source": "=AVERAGE(B4:B9)",
+            "cached": 20.025
+          },
+          {
+            "cell": "C11",
+            "source": "=AVERAGE(C4:C9)",
+            "cached": 12.296666666666667
+          }
+        ],
+        [
+          {
+            "cell": "G12",
+            "source": "Wf",
+            "cached": "Wf"
+          },
+          {
+            "cell": "H12",
+            "source": "=(H2^2)/((H2^2)+((H3^2)+(H4^2))) * B11",
+            "cached": 13.118934001941119
+          }
+        ],
+        [
+          {
+            "cell": "G15",
+            "source": "%difference",
+            "cached": "%difference"
+          },
+          {
+            "cell": "I15",
+            "source": "=(ABS(C11-H12)/((C11 + H12)/2))*100",
+            "cached": 6.470571724791692
+          }
+        ],
+        [
+          {
+            "cell": "D18",
+            "source": "KE 1",
+            "cached": "KE 1"
+          },
+          {
+            "cell": "E18",
+            "source": "=(1/2)*(H2^2)*(1.4)*(B11^2)",
+            "cached": 3.5526149121093744
+          }
+        ],
+        [
+          {
+            "cell": "D19",
+            "source": "KE 2",
+            "cached": "KE 2"
+          },
+          {
+            "cell": "E19",
+            "source": "=((1/2)*(H2^2)+((H3^2)+(H4^2)))*(1.4)*(C11^2)",
+            "cached": 2.7500011970763887
+          }
+        ],
+        [
+          {
+            "cell": "D21",
+            "source": "%KE LOST",
+            "cached": "%KE LOST"
+          },
+          {
+            "cell": "E21",
+            "source": "=(ABS((E18-E19))/(E19))*100",
+            "cached": 29.185940569272084
+          }
+        ]
+      ]
+    }
+  ],
+  "LAB10.xlsx": [
+    {
+      "name": "Sheet1",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "source": "height h",
+            "cached": "height h"
+          },
+          {
+            "cell": "B1",
+            "source": "Speed v1(m/s)",
+            "cached": "Speed v1(m/s)"
+          },
+          {
+            "cell": "C1",
+            "source": "Speed v2(m/s)",
+            "cached": "Speed v2(m/s)"
+          },
+          {
+            "cell": "D1",
+            "source": "Speed v3(m/s)",
+            "cached": "Speed v3(m/s)"
+          },
+          {
+            "cell": "E1",
+            "source": "Average Speed",
+            "cached": "Average Speed"
+          },
+          {
+            "cell": "F1",
+            "source": "PE (J)",
+            "cached": "PE (J)"
+          },
+          {
+            "cell": "G1",
+            "source": "KE(J)",
+            "cached": "KE(J)"
+          },
+          {
+            "cell": "H1",
+            "source": "% error",
+            "cached": "% error"
+          },
+          {
+            "cell": "I1",
+            "source": "theta",
+            "cached": "theta"
+          }
+        ],
+        [
+          {
+            "cell": "E2",
+            "source": " (m/s)",
+            "cached": " (m/s)"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "source": 0.04404,
+            "cached": 0.04404
+          },
+          {
+            "cell": "B3",
+            "source": 0.94,
+            "cached": 0.94
+          },
+          {
+            "cell": "C3",
+            "source": 0.94,
+            "cached": 0.94
+          },
+          {
+            "cell": "D3",
+            "source": 0.94,
+            "cached": 0.94
+          },
+          {
+            "cell": "E3",
+            "source": "=(B3+C3+D3)/3",
+            "cached": 0.94
+          },
+          {
+            "cell": "F3",
+            "source": "=A3*9.81*$L$6",
+            "cached": 0.08640648000000001
+          },
+          {
+            "cell": "G3",
+            "source": "=((E3)^2)*$L$6*(1/2)",
+            "cached": 0.08836
+          },
+          {
+            "cell": "H3",
+            "source": "mass m(kg)\tMax Speed v",
+            "cached": "mass m(kg)\tMax Speed v"
+          },
+          {
+            "cell": "I3",
+            "source": 25,
+            "cached": 25
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "source": 0.085,
+            "cached": 0.085
+          },
+          {
+            "cell": "B5",
+            "source": 1.32,
+            "cached": 1.32
+          },
+          {
+            "cell": "C5",
+            "source": 1.31,
+            "cached": 1.31
+          },
+          {
+            "cell": "D5",
+            "source": 1.3,
+            "cached": 1.3
+          },
+          {
+            "cell": "E5",
+            "source": "=(B5+C5+D5)/3",
+            "cached": 1.3099999999999998
+          },
+          {
+            "cell": "F5",
+            "source": "=A5*9.81*$L$6",
+            "cached": 0.16677000000000003
+          },
+          {
+            "cell": "G5",
+            "source": "=((E5)^2)*$L$6*(1/2)",
+            "cached": 0.17160999999999996
+          },
+          {
+            "cell": "H5",
+            "source": "=ABS(((F5-G5)/G5))*100",
+            "cached": 2.820348464541652
+          },
+          {
+            "cell": "I5",
+            "source": 35,
+            "cached": 35
+          }
+        ],
+        [
+          {
+            "cell": "K6",
+            "source": "m",
+            "cached": "m"
+          },
+          {
+            "cell": "L6",
+            "source": 0.2,
+            "cached": 0.2
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "source": 0.10996,
+            "cached": 0.10996
+          },
+          {
+            "cell": "B7",
+            "source": 1.5,
+            "cached": 1.5
+          },
+          {
+            "cell": "C7",
+            "source": 1.49,
+            "cached": 1.49
+          },
+          {
+            "cell": "D7",
+            "source": 1.49,
+            "cached": 1.49
+          },
+          {
+            "cell": "E7",
+            "source": "=(B7+C7+D7)/3",
+            "cached": 1.4933333333333334
+          },
+          {
+            "cell": "F7",
+            "source": "=A7*9.81*$L$6",
+            "cached": 0.21574152000000002
+          },
+          {
+            "cell": "G7",
+            "source": "=((E7)^2)*$L$6*(1/2)",
+            "cached": 0.22300444444444448
+          },
+          {
+            "cell": "H7",
+            "source": "=ABS(((F7-G7)/G7))*100",
+            "cached": 3.2568518813775564
+          },
+          {
+            "cell": "I7",
+            "source": 40,
+            "cached": 40
+          },
+          {
+            "cell": "K7",
+            "source": "L",
+            "cached": "L"
+          },
+          {
+            "cell": "L7",
+            "source": 0.47,
+            "cached": 0.47
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "source": "mg",
+            "cached": "mg"
+          },
+          {
+            "cell": "B19",
+            "source": "X",
+            "cached": "X"
+          },
+          {
+            "cell": "C19",
+            "source": "x0",
+            "cached": "x0"
+          },
+          {
+            "cell": "E19",
+            "source": "F",
+            "cached": "F"
+          },
+          {
+            "cell": "F19",
+            "source": "x-x0",
+            "cached": "x-x0"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "source": "=0.2*9.81",
+            "cached": 1.9620000000000002
+          },
+          {
+            "cell": "B20",
+            "source": 0.211,
+            "cached": 0.211
+          },
+          {
+            "cell": "C20",
+            "source": 0.176,
+            "cached": 0.176
+          },
+          {
+            "cell": "E20",
+            "source": "=0.2*9.81",
+            "cached": 1.9620000000000002
+          },
+          {
+            "cell": "F20",
+            "source": "=B20-C20",
+            "cached": 0.035
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "source": "=0.5*9.81",
+            "cached": 4.905
+          },
+          {
+            "cell": "B21",
+            "source": 0.291,
+            "cached": 0.291
+          },
+          {
+            "cell": "C21",
+            "source": 0.176,
+            "cached": 0.176
+          },
+          {
+            "cell": "E21",
+            "source": "=0.5*9.81",
+            "cached": 4.905
+          },
+          {
+            "cell": "F21",
+            "source": "=B21-C21",
+            "cached": 0.11499999999999999
+          }
+        ],
+        [
+          {
+            "cell": "F28",
+            "source": "=1/0.0272",
+            "cached": 36.76470588235294
+          }
+        ],
+        [
+          {
+            "cell": "F42",
+            "source": "mass m",
+            "cached": "mass m"
+          },
+          {
+            "cell": "G42",
+            "source": "Max Speed v(m/s)",
+            "cached": "Max Speed v(m/s)"
+          },
+          {
+            "cell": "H42",
+            "source": "Displacement ",
+            "cached": "Displacement "
+          },
+          {
+            "cell": "I42",
+            "source": "PE (J)",
+            "cached": "PE (J)"
+          },
+          {
+            "cell": "J42",
+            "source": "KE(J)",
+            "cached": "KE(J)"
+          },
+          {
+            "cell": "K42",
+            "source": "% error",
+            "cached": "% error"
+          }
+        ],
+        [
+          {
+            "cell": "H43",
+            "source": "x(m)",
+            "cached": "x(m)"
+          }
+        ],
+        [
+          {
+            "cell": "F44",
+            "source": 0.5,
+            "cached": 0.5
+          },
+          {
+            "cell": "G44",
+            "source": 0.29,
+            "cached": 0.29
+          },
+          {
+            "cell": "H44",
+            "source": 0.04,
+            "cached": 0.04
+          },
+          {
+            "cell": "I44",
+            "source": "=((1/2)*$F$28*(H44^2))",
+            "cached": 0.029411764705882356
+          },
+          {
+            "cell": "J44",
+            "source": "=(1/2)*(F44)*(G44^2)",
+            "cached": 0.021025
+          }
+        ],
+        [
+          {
+            "cell": "G46",
+            "source": 0.27,
+            "cached": 0.27
+          },
+          {
+            "cell": "H46",
+            "source": 0.02,
+            "cached": 0.02
+          },
+          {
+            "cell": "I46",
+            "source": "=((1/2)*$F$28*(H46^2))",
+            "cached": 0.007352941176470589
+          },
+          {
+            "cell": "J46",
+            "source": "=(1/2)*(F47)*(G46^2)",
+            "cached": 0.007290000000000001
+          }
+        ],
+        [
+          {
+            "cell": "F47",
+            "source": 0.2,
+            "cached": 0.2
+          }
+        ],
+        [
+          {
+            "cell": "G48",
+            "source": 0.15,
+            "cached": 0.15
+          },
+          {
+            "cell": "H48",
+            "source": 0.02,
+            "cached": 0.02
+          },
+          {
+            "cell": "I48",
+            "source": "=((1/2)*$F$28*(H48^2))",
+            "cached": 0.007352941176470589
+          },
+          {
+            "cell": "J48",
+            "source": "=(1/2)*(F48)*(G48^2)",
+            "cached": 0
+          }
+        ],
+        [
+          {
+            "cell": "F49",
+            "source": 0.4,
+            "cached": 0.4
+          }
+        ]
+      ]
+    }
+  ],
+  "LAB8.xlsx": [
+    {
+      "name": "Sheet2",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "source": "mass",
+            "cached": "mass"
+          },
+          {
+            "cell": "B1",
+            "source": "w",
+            "cached": "w"
+          },
+          {
+            "cell": "C1",
+            "source": "x",
+            "cached": "x"
+          },
+          {
+            "cell": "D1",
+            "source": "F",
+            "cached": "F"
+          }
+        ],
+        [
+          {
+            "cell": "A2",
+            "source": 0.07,
+            "cached": 0.07
+          },
+          {
+            "cell": "B2",
+            "source": "=A2*9.81",
+            "cached": 0.6867000000000001
+          },
+          {
+            "cell": "C2",
+            "source": 0.15,
+            "cached": 0.15
+          },
+          {
+            "cell": "D2",
+            "source": "=B2",
+            "cached": 0.6867000000000001
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "source": 0.15,
+            "cached": 0.15
+          },
+          {
+            "cell": "B3",
+            "source": "=A3*9.81",
+            "cached": 1.4715
+          },
+          {
+            "cell": "C3",
+            "source": 0.45,
+            "cached": 0.45
+          },
+          {
+            "cell": "D3",
+            "source": "=B3",
+            "cached": 1.4715
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "source": 0.2,
+            "cached": 0.2
+          },
+          {
+            "cell": "B4",
+            "source": "=A4*9.81",
+            "cached": 1.9620000000000002
+          },
+          {
+            "cell": "C4",
+            "source": 0.7,
+            "cached": 0.7
+          },
+          {
+            "cell": "D4",
+            "source": "=B4",
+            "cached": 1.9620000000000002
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "source": 0.25,
+            "cached": 0.25
+          },
+          {
+            "cell": "B5",
+            "source": "=A5*9.81",
+            "cached": 2.4525
+          },
+          {
+            "cell": "C5",
+            "source": 0.95,
+            "cached": 0.95
+          },
+          {
+            "cell": "D5",
+            "source": "=B5",
+            "cached": 2.4525
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "source": 0.3,
+            "cached": 0.3
+          },
+          {
+            "cell": "B6",
+            "source": "=A6*9.81",
+            "cached": 2.943
+          },
+          {
+            "cell": "C6",
+            "source": 1.2,
+            "cached": 1.2
+          },
+          {
+            "cell": "D6",
+            "source": "=B6",
+            "cached": 2.943
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "source": "m",
+            "cached": "m"
+          },
+          {
+            "cell": "B13",
+            "source": "w",
+            "cached": "w"
+          },
+          {
+            "cell": "C13",
+            "source": "x difference",
+            "cached": "x difference"
+          },
+          {
+            "cell": "D13",
+            "source": "F",
+            "cached": "F"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "source": 0.1,
+            "cached": 0.1
+          },
+          {
+            "cell": "B14",
+            "source": "=A14*9.81",
+            "cached": 0.9810000000000001
+          },
+          {
+            "cell": "C14",
+            "source": "=$I$15 -0.332",
+            "cached": 0.02799999999999997
+          },
+          {
+            "cell": "D14",
+            "source": "=B14",
+            "cached": 0.9810000000000001
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "source": 0.2,
+            "cached": 0.2
+          },
+          {
+            "cell": "B15",
+            "source": "=A15*9.81",
+            "cached": 1.9620000000000002
+          },
+          {
+            "cell": "C15",
+            "source": "=$I$15 -0.305",
+            "cached": 0.05499999999999999
+          },
+          {
+            "cell": "D15",
+            "source": "=B15",
+            "cached": 1.9620000000000002
+          },
+          {
+            "cell": "H15",
+            "source": "x at o",
+            "cached": "x at o"
+          },
+          {
+            "cell": "I15",
+            "source": 0.36,
+            "cached": 0.36
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "source": 0.3,
+            "cached": 0.3
+          },
+          {
+            "cell": "B16",
+            "source": "=A16*9.81",
+            "cached": 2.943
+          },
+          {
+            "cell": "C16",
+            "source": "=$I$15 -0.278",
+            "cached": 0.08199999999999996
+          },
+          {
+            "cell": "D16",
+            "source": "=B16",
+            "cached": 2.943
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "source": 0.4,
+            "cached": 0.4
+          },
+          {
+            "cell": "B17",
+            "source": "=A17*9.81",
+            "cached": 3.9240000000000004
+          },
+          {
+            "cell": "C17",
+            "source": "=$I$15 -0.248",
+            "cached": 0.11199999999999999
+          },
+          {
+            "cell": "D17",
+            "source": "=B17",
+            "cached": 3.9240000000000004
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "source": 0.5,
+            "cached": 0.5
+          },
+          {
+            "cell": "B18",
+            "source": "=A18*9.81",
+            "cached": 4.905
+          },
+          {
+            "cell": "C18",
+            "source": "=$I$15 -0.222",
+            "cached": 0.13799999999999998
+          },
+          {
+            "cell": "D18",
+            "source": "=B18",
+            "cached": 4.905
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "source": "m",
+            "cached": "m"
+          },
+          {
+            "cell": "B21",
+            "source": "w",
+            "cached": "w"
+          },
+          {
+            "cell": "C21",
+            "source": "x",
+            "cached": "x"
+          },
+          {
+            "cell": "D21",
+            "source": "F",
+            "cached": "F"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "source": 0.01,
+            "cached": 0.01
+          },
+          {
+            "cell": "B22",
+            "source": "=A22*9.81",
+            "cached": 0.0981
+          },
+          {
+            "cell": "C22",
+            "source": "=$I$22-0.498",
+            "cached": 0.030000000000000027
+          },
+          {
+            "cell": "D22",
+            "source": "=B22",
+            "cached": 0.0981
+          },
+          {
+            "cell": "H22",
+            "source": "x at 0",
+            "cached": "x at 0"
+          },
+          {
+            "cell": "I22",
+            "source": 0.528,
+            "cached": 0.528
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "source": 0.02,
+            "cached": 0.02
+          },
+          {
+            "cell": "B23",
+            "source": "=A23*9.81",
+            "cached": 0.1962
+          },
+          {
+            "cell": "C23",
+            "source": "=$I$22-0.468",
+            "cached": 0.06
+          },
+          {
+            "cell": "D23",
+            "source": "=B23",
+            "cached": 0.1962
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "source": 0.03,
+            "cached": 0.03
+          },
+          {
+            "cell": "B24",
+            "source": "=A24*9.81",
+            "cached": 0.2943
+          },
+          {
+            "cell": "C24",
+            "source": "=$I$22-0.439",
+            "cached": 0.08900000000000002
+          },
+          {
+            "cell": "D24",
+            "source": "=B24",
+            "cached": 0.2943
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "source": 0.04,
+            "cached": 0.04
+          },
+          {
+            "cell": "B25",
+            "source": "=A25*9.81",
+            "cached": 0.3924
+          },
+          {
+            "cell": "C25",
+            "source": "=$I$22-0.408",
+            "cached": 0.12000000000000005
+          },
+          {
+            "cell": "D25",
+            "source": "=B25",
+            "cached": 0.3924
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "source": 0.05,
+            "cached": 0.05
+          },
+          {
+            "cell": "B26",
+            "source": "=A26*9.81",
+            "cached": 0.49050000000000005
+          },
+          {
+            "cell": "C26",
+            "source": "=$I$22-0.379",
+            "cached": 0.14900000000000002
+          },
+          {
+            "cell": "D26",
+            "source": "=B26",
+            "cached": 0.49050000000000005
+          }
+        ]
+      ]
+    }
+  ]
+}
