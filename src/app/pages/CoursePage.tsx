@@ -1,3 +1,4 @@
+import { safeHttpsUrl } from "../../lib/publicUrl.mjs";
 import { useEffect, useMemo, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { ArrowLeft, ExternalLink } from "lucide-react";
@@ -194,10 +195,10 @@ export function CoursePage() {
                 </CardHeader>
 
                 <CardContent>
-                  {assignment.github_link ? (
+                  {safeHttpsUrl(assignment.github_link) ? (
                     <Button asChild variant="outline">
                       <a
-                        href={assignment.github_link}
+                        href={safeHttpsUrl(assignment.github_link)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2"

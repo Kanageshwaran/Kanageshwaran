@@ -157,20 +157,3 @@ export async function fetchContactLinks() {
     .or("label.ilike.%linkedin%,label.ilike.%handshake%,icon.ilike.%linkedin%,icon.ilike.%handshake%")
     .order("sort_order", { ascending: true });
 }
-
-/* ------------------------
-   Contact Messages (INSERT)
------------------------- */
-export async function insertContactMessage(input: {
-  name: string;
-  email: string;
-  subject?: string;
-  message: string;
-}) {
-  return supabase.from("contact_messages").insert({
-    name: input.name,
-    email: input.email,
-    subject: input.subject ?? null,
-    message: input.message,
-  });
-}
