@@ -1,0 +1,223 @@
+[
+  {
+    "path": "01_PHYS410_Lab_GraphingMeasurements - Ocred.pdf",
+    "topic": "Foundations",
+    "summary": "Six-page graphing tutorial on mass, volume, graph coordinates and slope; course reference rather than a completed individual experiment.",
+    "asset": "01.pdf",
+    "bytes": 33219,
+    "sha256": "95c605180d6eecc34dec69fd6d20a9a4ed484c0c3ccc987b9730c6a7c8b2c152",
+    "pages": 6
+  },
+  {
+    "path": "01_PHYS410_LS_UnitsAndMeasurements - Tagged.pdf",
+    "topic": "Foundations",
+    "summary": "Two-page lecture sheet for scientific reasoning, SI units, significant figures and unit conversion. Blank prompt areas remain source material.",
+    "asset": "02.pdf",
+    "bytes": 46504,
+    "sha256": "f8baaa477464ad326333bcafe4e64764c0f7393b8beb11e47a796c52cb1da3e5",
+    "pages": 2
+  },
+  {
+    "path": "01_PHYS410_PS_UnitsAndMeasurements - Tagged.pdf",
+    "topic": "Foundations",
+    "summary": "One-page problem session with 555 ft height, 60.6 mph speed, calorie conversion and image-based measuring prompts.",
+    "asset": "03.pdf",
+    "bytes": 49530,
+    "sha256": "b8eb7b0996eda452992fd3f46d475918e5c1ab750a5b8afaeaa7b4c6ef6c14c7",
+    "pages": 1
+  },
+  {
+    "path": "01_PHYS410_RG_UnitsAndMeasurements - Tagged.pdf",
+    "topic": "Foundations",
+    "summary": "Four-page OpenStax Chapter 1 reading guide covering scale, units, dimensional analysis, uncertainty and significant figures.",
+    "asset": "04.pdf",
+    "bytes": 90318,
+    "sha256": "74cc4ca41aeca43f4dc3722eb814358e83ad3743cc87235486df5ff71ab248a7",
+    "pages": 4
+  },
+  {
+    "path": "02_PHYS410_Lab_VectorsSimulation - Tagged.pdf",
+    "topic": "Vectors",
+    "summary": "Three-page PhET vector-addition activity, with prompts for components, magnitudes and sums. A handout is not evidence that every requested answer was completed.",
+    "asset": "05.pdf",
+    "bytes": 72222,
+    "sha256": "2cfc4d1c3afcf0247e47e22ba5c22355cd1d880646aada063901ff6e26b4297e",
+    "pages": 3
+  },
+  {
+    "path": "02_PHYS410_LS_ReviewVectors - Tagged.pdf",
+    "topic": "Vectors",
+    "summary": "Two-page vector lecture sheet, including embedded diagram content; scalar/vector definitions, components and products.",
+    "asset": "06.pdf",
+    "bytes": 1439709,
+    "sha256": "bc530f66ece540b8e3cc299e2e7b6078b4360216046d56149a51790151b7a89e",
+    "pages": 2
+  },
+  {
+    "path": "02_PHYS410_PS_Vectors - Tagged.pdf",
+    "topic": "Vectors",
+    "summary": "Eleven-page vector problem session with component diagrams, addition, trigonometry and scalar/vector products.",
+    "asset": "07.pdf",
+    "bytes": 642698,
+    "sha256": "3ee7c6e6478d4d1bdc155bbd948f4bed95b93f03ac722860aa34612fa95d05d6",
+    "pages": 11
+  },
+  {
+    "path": "02_PHYS410_RG_Vectors - Tagged.pdf",
+    "topic": "Vectors",
+    "summary": "Three-page OpenStax Chapter 2 reading guide on vector quantities, coordinate systems, components and products.",
+    "asset": "08.pdf",
+    "bytes": 68330,
+    "sha256": "6cae59e0f44d6633d35ded3275c5fa15486f979a838a7dc1c806d83967d851f4",
+    "pages": 3
+  },
+  {
+    "path": "03_PHYS410_Lab_MotionGraphs[3229].pdf",
+    "topic": "Motion",
+    "summary": "Six-page group kinematics report naming Haley with Kirk, Maksym and Kanageshwaran. Includes walking/ramp graphs and acceleration trials; group work rather than sole-authored work.",
+    "asset": "09.pdf",
+    "bytes": 505125,
+    "sha256": "b260e41fada8853d5d71b7ff9adeac5892843bb194f944ab9735eebd6a7b2e35",
+    "pages": 6
+  },
+  {
+    "path": "lab 09-11-2022.pdf",
+    "topic": "Projectile",
+    "summary": "Four-page group projectile simulation report naming Haley, Kirk, Maksym and Kanageshwaran; compares launch angles, mass and ideal no-drag behavior.",
+    "asset": "10.pdf",
+    "bytes": 195000,
+    "sha256": "0ae756a33db5fdb4dfc3d095f6344a18a8152e54ffcffd30f8c91560980e91cd",
+    "pages": 4
+  },
+  {
+    "path": "51d4e49ff093b49e31d96c6758cfc3a4[3254].docx",
+    "topic": "Newton",
+    "summary": "Newton’s second-law group lab. Five total-mass/acceleration rows are filled; the varying-force table has masses but no completed force/acceleration data. Opaque filename is retained.",
+    "asset": "11.docx",
+    "bytes": 36617,
+    "sha256": "994572e8765b2f89c1fa0cc0f82583297330f7f48d530c305836d78513ccdd1c"
+  },
+  {
+    "path": "LAB7week.xlsx",
+    "topic": "Circular",
+    "summary": "Populated circular-motion calculations: five t/radius rows and two hanging-force cases. A timing value is labeled t rather than clearly documented periods, so rotational interpretation remains conditional.",
+    "asset": "12.xlsx",
+    "bytes": 21766,
+    "sha256": "668c8f35f795d8e0fbc50524c0fcc5afb3e1428d2cfd0ab5a3814b13cc6aa450"
+  },
+  {
+    "path": "LAB8.xlsx",
+    "topic": "Springs",
+    "summary": "Three mass/extension series and weight calculations. Extension-unit labels are absent; SI spring constants are conditional on interpreting extension values as meters.",
+    "asset": "13.xlsx",
+    "bytes": 27910,
+    "sha256": "76eef49a638720965c9ba236d87ef8e3f79a3e3098c2a558577f5d30fcf27985"
+  },
+  {
+    "path": "10_PHYS410_Lab_ConservationOfEnergy.docx",
+    "topic": "Energy",
+    "summary": "Conservation-of-energy/spring handout with objectives, procedures and analysis prompts. Header and table blanks are not filled experimental evidence.",
+    "asset": "14.docx",
+    "bytes": 258554,
+    "sha256": "aaa9d899a8c8241941054d765f48c4bfb0bee616c35ce9509b1b3b5a7bdd1e6f"
+  },
+  {
+    "path": "LAB10.xlsx",
+    "topic": "Energy",
+    "summary": "Three height/speed trials and spring-energy calculations. One kinetic-energy formula uses a blank mass cell, so its saved zero is not physical evidence of zero kinetic energy.",
+    "asset": "15.xlsx",
+    "bytes": 19906,
+    "sha256": "1191eae9add34fbbd01f5878fb9134492f24978776aa751bdc2d3128b5bcb316"
+  },
+  {
+    "path": "Screenshot 2022-10-16 102312.jpg",
+    "topic": "Energy",
+    "summary": "Quiz-feedback screenshot: kinetic-energy scaling question is unanswered, and constant-speed sled total-work question shows 84.957 as incorrect. Used as explicit evidence for two new explanations.",
+    "asset": "16.jpg",
+    "bytes": 97941,
+    "sha256": "3b553835c4807b380c6798ad6e4cfc8d03f90363fce345ff2a58f7f554697ef0"
+  },
+  {
+    "path": "12_PHYS410_Lab_CollisionsSimulation.docx",
+    "topic": "Collisions",
+    "summary": "PhET one-dimensional collision handout with prescribed elastic/inelastic cases and tables. Not a completed data report.",
+    "asset": "17.docx",
+    "bytes": 18519,
+    "sha256": "450d531f7e9ba1f541cf07d74d4095606e0383c4af900b927420e8072bc1c2d0"
+  },
+  {
+    "path": "LAb11-8-22.xlsx",
+    "topic": "Collisions",
+    "summary": "Recorded initial/final velocities and ratios across mass-ratio and elastic cases. Sign conventions and some theoretical ratio labels are not fully documented; original signed entries are preserved.",
+    "asset": "18.xlsx",
+    "bytes": 11743,
+    "sha256": "620fb066ac2dfe40973431c3f29eea490eb81d283d8a224dcb466ce3b20ed3a1"
+  },
+  {
+    "path": "15_PHYS410_Lab_ConservationOfAngularMomentum.docx",
+    "topic": "Angular",
+    "summary": "Completed group disk-and-ring report naming Kanageshwaran and Maksym Komarov. Six angular-speed trials, apparatus dimensions and entered conclusions; several summary figures need recalculation.",
+    "asset": "19.docx",
+    "bytes": 33164,
+    "sha256": "064bdb70edd82c97c9bef779aecbe26ae0701fc69b6aa0c11f0533f17e92f109"
+  },
+  {
+    "path": "lab11-29-22.xlsx",
+    "topic": "Angular",
+    "summary": "Six disk/ring angular-speed trials, expected final speed and rotational energy formulas. Energy factors and the denominator in percentage lost need correction.",
+    "asset": "20.xlsx",
+    "bytes": 13709,
+    "sha256": "728062348a584abd188863a3abc37d93d45a5389d7991cc849245a1aa210523e"
+  },
+  {
+    "path": "15_PHYS410_Lecture_AngularMomentum.pptx",
+    "topic": "Angular",
+    "summary": "Twenty-seven-slide lecture/reference deck on angular momentum and conservation, including embedded media and external links. Not presented as a student-authored presentation; no external media is fetched.",
+    "asset": "21.pptx",
+    "bytes": 28922154,
+    "sha256": "cc939d1652c4867a064ecc2105a2d216cedf428719d7c791d9a0defd5b7b671c",
+    "slides": 27
+  },
+  {
+    "path": "16_PHYS410_Lab_StaticEquilibrium.docx",
+    "topic": "Equilibrium",
+    "summary": "Force-table group report naming Kanageshwaran, Haley Estrada and Maksym Komarov. Includes 80 g/150 g force components, resultant/equilibrant values and discrepancy statements.",
+    "asset": "22.docx",
+    "bytes": 73883,
+    "sha256": "7406da2282c3401b58e22146722bf844ccd45a070449ab223e588ab0fa4750b4"
+  },
+  {
+    "path": "Lab12-06-22.xlsx",
+    "topic": "Equilibrium",
+    "summary": "Two force-table configurations. Equilibrant x components multiply mass rather than force; angle/quadrant logic and comparison signs also need a consistent coordinate convention.",
+    "asset": "23.xlsx",
+    "bytes": 10791,
+    "sha256": "9ca85fc601591d2af4582fa9cd5b469b93fedd0bdaaf4e8532b840ee4b5c05a2"
+  },
+  {
+    "path": "lab 12-8-22.xlsx",
+    "topic": "Torque",
+    "summary": "Three torque-sum blocks with masses, positions and pivots. Only listed attached-mass torques are computed; a full beam balance also needs beam weight, supports and a common pivot.",
+    "asset": "24.xlsx",
+    "bytes": 9758,
+    "sha256": "e449973804db3fd7adbc9d27498b50300d5601bf3d21c7f27a585dc0b3302e86"
+  },
+  {
+    "path": "PHYS410_VOLZ_10287.pdf",
+    "topic": "Administration",
+    "summary": "Three-page American River College Fall 2022 Mechanics of Solids and Fluids syllabus naming Professor Christopher Volz. Historical scheduling text is retained, not treated as a current timetable.",
+    "asset": "25.pdf",
+    "bytes": 147792,
+    "sha256": "8021c4cb3670de849a6152f32faefc38225f6591c8ea08f5a073a409350261f4",
+    "pages": 3
+  },
+  {
+    "path": "UniversityPhysics_FormulaSheet_ver11-2.pdf",
+    "topic": "Reference",
+    "summary": "Seventeen-page university physics constants/formula reference spanning mechanics and other topics. Its broad coverage does not prove all those topics have supplied assignments.",
+    "asset": "26.pdf",
+    "bytes": 499286,
+    "sha256": "5ef4cbfd5dbbd8732562daaa050aa029277952f8e5732fd7cc5130a56b8c2f28",
+    "pages": 17
+  }
+]

@@ -1,0 +1,421 @@
+[
+  {
+    "id": "foundations",
+    "title": "A measurement needs a language",
+    "topic": "Units and graphs",
+    "dek": "Units, uncertainty and axes set up the work that follows.",
+    "question": "What does a graph’s slope mean—and what are its units?",
+    "sources": [
+      "01_PHYS410_Lab_GraphingMeasurements - Ocred.pdf",
+      "01_PHYS410_LS_UnitsAndMeasurements - Tagged.pdf",
+      "01_PHYS410_PS_UnitsAndMeasurements - Tagged.pdf",
+      "01_PHYS410_RG_UnitsAndMeasurements - Tagged.pdf"
+    ],
+    "datasets": [],
+    "steps": [
+      "Label both axes with physical quantities and units.",
+      "A slope has units of vertical quantity divided by horizontal quantity.",
+      "For mass versus volume, slope represents density.",
+      "Example from the problem sheet: 555 ft × 0.3048 = 169.164 m, or 169 m to three significant figures."
+    ],
+    "note": "These are source handouts and reading guides. The example solution is newly written; blank prompt space is not treated as submitted work."
+  },
+  {
+    "id": "vectors",
+    "title": "The direction is part of the answer",
+    "topic": "Vector workshop",
+    "dek": "Four source files connect component arithmetic with geometric vector sums.",
+    "question": "How do two components become a resultant and an equilibrant?",
+    "sources": [
+      "02_PHYS410_Lab_VectorsSimulation - Tagged.pdf",
+      "02_PHYS410_LS_ReviewVectors - Tagged.pdf",
+      "02_PHYS410_PS_Vectors - Tagged.pdf",
+      "02_PHYS410_RG_Vectors - Tagged.pdf"
+    ],
+    "datasets": [],
+    "steps": [
+      "Resolve each vector: Fx = F cos θ; Fy = F sin θ.",
+      "Add x components and y components independently.",
+      "Magnitude R = √(Rx² + Ry²).",
+      "Direction requires atan2(Ry,Rx), not an arctangent of absolute values; equilibrant E = −R."
+    ],
+    "note": "The vector activity is a supplied simulation handout. The interactive force vectors below are a new demonstration; they are not recovered answers to blank questions."
+  },
+  {
+    "id": "motion",
+    "title": "Motion leaves three related graphs",
+    "topic": "Group kinematics",
+    "dek": "A six-page group report connects walking and cart motion to slopes and areas.",
+    "question": "What can a position or velocity graph establish?",
+    "sources": [
+      "03_PHYS410_Lab_MotionGraphs[3229].pdf"
+    ],
+    "datasets": [],
+    "steps": [
+      "Slope of position versus time is velocity.",
+      "Slope of velocity versus time is acceleration.",
+      "Signed area under velocity versus time is displacement.",
+      "A nearly constant slope supports approximately constant acceleration over the observed interval."
+    ],
+    "note": "Group record names Haley, Kirk, Maksym and Kanageshwaran. The report’s claim that a future wall impact would give constant deceleration is not established by its ramp data; contact forces need not be constant."
+  },
+  {
+    "id": "projectile",
+    "title": "Separate the two directions",
+    "topic": "Group projectile simulation",
+    "dek": "The report varies launch angle and mass in a no-drag simulation.",
+    "question": "Why does changing mass leave ideal projectile range unchanged?",
+    "sources": [
+      "lab 09-11-2022.pdf"
+    ],
+    "datasets": [],
+    "steps": [
+      "In the ideal model, horizontal acceleration is zero and vertical acceleration is −g.",
+      "For equal launch/landing height: T = 2u sin θ/g.",
+      "Range R = u² sin(2θ)/g.",
+      "Mass cancels; at fixed speed and angle the ideal range and peak height do not depend on projectile mass."
+    ],
+    "note": "The source names Haley, Kirk, Maksym and Kanageshwaran. This is simulation work, not a reconstructed physical launcher experiment. Drag or unequal release/landing heights change the simple range result."
+  },
+  {
+    "id": "newton",
+    "title": "Hold the force. Change the mass.",
+    "topic": "Newton’s second law",
+    "dek": "Five filled mass/acceleration rows provide a limited inverse-mass test.",
+    "question": "Does acceleration follow inverse total mass at approximately fixed force?",
+    "sources": [
+      "51d4e49ff093b49e31d96c6758cfc3a4[3254].docx"
+    ],
+    "datasets": [
+      {
+        "title": "Acceleration versus reciprocal total mass",
+        "xlabel": "1/M (kg⁻¹)",
+        "ylabel": "a (m/s²)",
+        "points": [
+          [
+            2.061855670103093,
+            0.387
+          ],
+          [
+            1.9801980198019802,
+            0.371
+          ],
+          [
+            1.8691588785046729,
+            0.367
+          ],
+          [
+            1.8018018018018016,
+            0.359
+          ],
+          [
+            1.7094017094017095,
+            0.328
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "For constant net force, a = F net/M.",
+      "Plot a against 1/M: slope has units N.",
+      "Compare trends, residuals and apparatus assumptions before claiming agreement.",
+      "For a versus F at constant mass, slope is 1/M, with units kg⁻¹."
+    ],
+    "note": "This is group work with a filled Part I and incomplete Part II. The source prompt asks to compare the slope of a versus F directly with mass; that is dimensionally wrong. Compare its reciprocal with mass, and do not invent the missing Part II accelerations."
+  },
+  {
+    "id": "circular",
+    "title": "A radius changes the timing",
+    "topic": "Circular-motion workbook",
+    "dek": "Five radius/timing rows and two force cases are supplied.",
+    "question": "What can we plot before deciding what the timing represents?",
+    "sources": [
+      "LAB7week.xlsx"
+    ],
+    "datasets": [
+      {
+        "title": "Source radius versus squared timing",
+        "xlabel": "t² (s², if t is seconds)",
+        "ylabel": "r (m, if source radii are meters)",
+        "points": [
+          [
+            5.76,
+            0.2
+          ],
+          [
+            5.289999999999999,
+            0.18
+          ],
+          [
+            4.840000000000001,
+            0.16
+          ],
+          [
+            4.41,
+            0.14
+          ],
+          [
+            4,
+            0.12
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "Keep source t distinct from period T until the timing protocol is known.",
+      "If t is one full period: Fc = 4π²mr/T².",
+      "At fixed Fc and m, radius should be proportional to T².",
+      "The displayed fit is a source trend, not an independently established force measurement."
+    ],
+    "note": "Workbook F11 uses a 0.0454 mass factor while H4 lists 0.020 kg. Without the apparatus notes, these cannot safely be equated or silently replaced. Units and timing protocol remain assumptions."
+  },
+  {
+    "id": "springs",
+    "title": "Let the extension speak",
+    "topic": "Spring series",
+    "dek": "Three recorded mass/extension series give different force slopes.",
+    "question": "How does spring stiffness appear in a force-extension graph?",
+    "sources": [
+      "LAB8.xlsx",
+      "10_PHYS410_Lab_ConservationOfEnergy.docx"
+    ],
+    "datasets": [
+      {
+        "title": "Series 1: weight against source extension",
+        "xlabel": "x (source units; unit not stated)",
+        "ylabel": "F = mg (N)",
+        "points": [
+          [
+            0.15,
+            0.6867000000000001
+          ],
+          [
+            0.45,
+            1.4715
+          ],
+          [
+            0.7,
+            1.9620000000000002
+          ],
+          [
+            0.95,
+            2.4525
+          ],
+          [
+            1.2,
+            2.943
+          ]
+        ]
+      },
+      {
+        "title": "Series 2: weight against extension",
+        "xlabel": "x (m, conditional interpretation)",
+        "ylabel": "F = mg (N)",
+        "points": [
+          [
+            0.02799999999999997,
+            0.9810000000000001
+          ],
+          [
+            0.05499999999999999,
+            1.9620000000000002
+          ],
+          [
+            0.08199999999999996,
+            2.943
+          ],
+          [
+            0.11199999999999999,
+            3.9240000000000004
+          ],
+          [
+            0.13799999999999998,
+            4.905
+          ]
+        ]
+      },
+      {
+        "title": "Series 3: weight against extension",
+        "xlabel": "x (m, conditional interpretation)",
+        "ylabel": "F = mg (N)",
+        "points": [
+          [
+            0.030000000000000027,
+            0.0981
+          ],
+          [
+            0.06,
+            0.1962
+          ],
+          [
+            0.08900000000000002,
+            0.2943
+          ],
+          [
+            0.12000000000000005,
+            0.3924
+          ],
+          [
+            0.14900000000000002,
+            0.49050000000000005
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "At static balance, spring-force magnitude equals weight mg.",
+      "For Hooke behavior F = kx, a force-versus-extension slope is k.",
+      "Check the zero-extension reference and length units before calling a slope N/m.",
+      "A good fit does not by itself prove that all springs, offsets or ranges use the same calibration."
+    ],
+    "note": "The first series has no extension unit label, so its slope is reported in N per source x-unit. Later decimal differences are treated as meters only conditionally. The linked energy handout is context, not proof every table was completed."
+  },
+  {
+    "id": "energy",
+    "title": "A zero is sometimes a cell reference",
+    "topic": "Energy and quiz review",
+    "dek": "Height/speed trials and a quiz screenshot make units and net work visible.",
+    "question": "Does the spreadsheet’s kinetic-energy value follow the actual mass?",
+    "sources": [
+      "LAB10.xlsx",
+      "10_PHYS410_Lab_ConservationOfEnergy.docx",
+      "Screenshot 2022-10-16 102312.jpg"
+    ],
+    "datasets": [
+      {
+        "title": "Speed squared versus height",
+        "xlabel": "h (m)",
+        "ylabel": "average speed squared (m²/s²)",
+        "points": [
+          [
+            0.04404,
+            0.8835999999999999
+          ],
+          [
+            0.085,
+            1.7160999999999995
+          ],
+          [
+            0.10996,
+            2.2300444444444447
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "For ideal gravity-to-motion conversion, v² = 2gh.",
+      "For spring release: ½kx² = ½mv² under the ideal assumptions.",
+      "LAB10!J48 uses blank F48, producing zero from a blank mass reference.",
+      "If the 0.4 kg in F49 belongs to the 0.15 m/s trial, KE = ½(0.4)(0.15)² = 0.0045 J."
+    ],
+    "note": "The mass/trial alignment needs confirmation before editing the original. The quiz’s constant-speed sled has ΔK = 0, so total/net work is 0 J; the entered 84.957 is incorrect. The unanswered scaling question gives ½m(2v)² = 2mv² versus ½(2m)v² = mv², so the first energy is twice the second, not an established wrong selection."
+  },
+  {
+    "id": "collisions",
+    "title": "Keep signs on the same axis",
+    "topic": "Collision ratios",
+    "dek": "The workbook records signed velocity ratios across mass-ratio cases.",
+    "question": "Can the source ratios be compared with ideal collisions without a shared axis?",
+    "sources": [
+      "LAb11-8-22.xlsx",
+      "12_PHYS410_Lab_CollisionsSimulation.docx"
+    ],
+    "datasets": [],
+    "steps": [
+      "For an isolated one-dimensional collision, use one shared positive axis.",
+      "Conserve m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.",
+      "For an elastic collision, kinetic energy is also conserved.",
+      "Before comparing signed source velocities, identify sensor orientations, mass definitions and which ratio is being tested."
+    ],
+    "note": "Some final velocities are both negative despite an initially positive velocity for one cart. This may involve different sensor signs; it is not enough evidence to declare momentum lost or rewrite the signs. The new model below uses one explicit right-positive axis."
+  },
+  {
+    "id": "angular",
+    "title": "Slower spin. Same angular-momentum model.",
+    "topic": "Disk and ring",
+    "dek": "Six group trials show a rotating disk slowing when a ring lands on it.",
+    "question": "How can angular momentum remain approximately conserved while kinetic energy decreases?",
+    "sources": [
+      "15_PHYS410_Lab_ConservationOfAngularMomentum.docx",
+      "lab11-29-22.xlsx",
+      "15_PHYS410_Lecture_AngularMomentum.pptx"
+    ],
+    "datasets": [
+      {
+        "title": "Measured final versus initial angular speed",
+        "xlabel": "ω initial (rad/s)",
+        "ylabel": "ω final (rad/s)",
+        "points": [
+          [
+            20.02,
+            12.39
+          ],
+          [
+            26.43,
+            16.37
+          ],
+          [
+            18.22,
+            11.11
+          ],
+          [
+            15.53,
+            9.43
+          ],
+          [
+            20.93,
+            12.8
+          ],
+          [
+            19.02,
+            11.68
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "For equal component masses: I disk = ½mR²; I ring = ½m(ri² + ro²).",
+      "Mean initial speed = 20.025 rad/s; measured final mean = 12.296667 rad/s.",
+      "Ideal final mean = 13.118934 rad/s with negligible external torque.",
+      "Evaluating at the two mean speeds, K = ½Iω² gives initial 1.776307 J, final 1.022402 J and 42.4423% loss relative to initial energy."
+    ],
+    "note": "Group record names Kanageshwaran and Maksym Komarov. The report’s summary uses first-trial speeds rather than both six-trial means. Workbook kinetic-energy formulas have incorrect moment-of-inertia prefactors, and “percent lost” divides by final energy. Angular momentum conservation does not imply kinetic-energy conservation in the inelastic landing."
+  },
+  {
+    "id": "equilibrium",
+    "title": "Opposite means both components",
+    "topic": "Force-table review",
+    "dek": "The report and workbook let us inspect an equilibrant calculation cell by cell.",
+    "question": "What vector cancels the resultant of the two applied forces?",
+    "sources": [
+      "16_PHYS410_Lab_StaticEquilibrium.docx",
+      "Lab12-06-22.xlsx"
+    ],
+    "datasets": [],
+    "steps": [
+      "Use a standard counterclockwise angle convention from +x: 80 g at 60°, 150 g at 120°.",
+      "Applied-force sum: Rx = −0.34335 N, Ry = +1.954013 N.",
+      "Magnitude R = 1.983950 N; direction = 99.966006°.",
+      "Equilibrant is +0.34335 N in x and −1.954013 N in y, direction 279.966006°."
+    ],
+    "note": "The workbook uses negative y components (a different angle convention). That alone is not a mistake, but resultant and equilibrant must use the same convention. P11/Q34 multiply mass by cosine instead of force; use N11/O34 respectively. ATAN(ABS(y/x)) loses quadrant information. Compare R + E with zero, not R − E, for an equilibrium residual. Group credits: Kanageshwaran, Haley Estrada and Maksym Komarov."
+  },
+  {
+    "id": "torque",
+    "title": "Every moment needs the same pivot",
+    "topic": "Torque sums",
+    "dek": "Three workbook blocks combine hanging masses and signed lever arms.",
+    "question": "What is—and is not—in a listed torque sum?",
+    "sources": [
+      "lab 12-8-22.xlsx"
+    ],
+    "datasets": [],
+    "steps": [
+      "For vertical weights and horizontal lever arms, τ = mg(x − xpivot), using one sign convention.",
+      "Part 1 listed-mass sum: 0.05(9.81)(0.75−0.654) + 0.02(9.81)(0.90−0.654) = 0.0953532 N·m.",
+      "Part 2 listed-mass sum = −0.153036 N·m.",
+      "These are partial sums, not complete equilibrium residuals unless beam weight and all other forces are included."
+    ],
+    "note": "Part 3 uses separate pivot values 0.259 and 0.222 m for its two terms. Those torques cannot establish a single static-balance condition without showing why they share a reference. No unseen beam mass or support geometry is invented."
+  }
+]
