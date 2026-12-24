@@ -1,0 +1,232 @@
+[
+  {
+    "path": "00_PHYS310_FormulaSheet.docx",
+    "title": "Formula sheet",
+    "topic": "Reference",
+    "summary": "Formula reference for kinematics, forces, energy, rotation, fluids, thermal physics and circuits. Equations use Word math objects; plain text alone is incomplete.",
+    "asset": "01.docx",
+    "bytes": 30079,
+    "sha256": "d819ae5d348b7809c0a7cb6c5c0f37fe31fa47f563671f448c4150b569e7d299",
+    "inspectionPages": 2
+  },
+  {
+    "path": "01_PHYS310_IQ_GraphingMeasurements.pdf",
+    "title": "Graphing and measurements",
+    "topic": "Fundamentals",
+    "summary": "Six scanned pages from graphing mass and volume: reading coordinates, choosing scales, rise/run, slope and the meaning of horizontal and vertical graph intervals. Assigned tutorial, not independently established student answers.",
+    "asset": "02.pdf",
+    "bytes": 539563,
+    "sha256": "b8545f49a044ebe337a2a3b46f2837cd683342ba7a21dddf69516f04f25c7795",
+    "pages": 6
+  },
+  {
+    "path": "01_PHYS310_Lecture_FundamentalConcepts_Notes.pdf",
+    "title": "Fundamental concepts lecture",
+    "topic": "Fundamentals",
+    "summary": "Fifty-nine lecture slides introduce scientific reasoning, math tools, measurement, units and graphing. Reference material, not evidence of a submitted solution.",
+    "asset": "03.pdf",
+    "bytes": 4004617,
+    "sha256": "eef59b96acd50697a1f7e83ed4ac8a1756e52580ecccb0f01f7d1f5237f6f590",
+    "pages": 59
+  },
+  {
+    "path": "01_PHYS310_LS_Fundamentals.docx",
+    "title": "Fundamentals lecture sheet",
+    "topic": "Fundamentals",
+    "summary": "Definitions and practice in scientific method, SI units, inch conversions, significant figures and scientific notation. Blank response spaces are preserved.",
+    "asset": "04.docx",
+    "bytes": 17838,
+    "sha256": "7a29be0650a790fd5c58d6ceb9fa5103b79f026ca9936a4d1994d25ac50b1435",
+    "inspectionPages": 2
+  },
+  {
+    "path": "01_PHYS310_PS_Fundamentals.docx",
+    "title": "Fundamentals problem session",
+    "topic": "Fundamentals",
+    "summary": "Five conversion/measurement prompts: building height, car speed, calories, ruler reading and a balance image. No typed student solution supplied.",
+    "asset": "05.docx",
+    "bytes": 83542,
+    "sha256": "7105cf55a8971b26be42c0ede190eff26e4c6f360b2affa0faafddb77160d0f6",
+    "inspectionPages": 1
+  },
+  {
+    "path": "02_PHYS310_IQ_MotionGraphs.pdf",
+    "title": "Motion-graph questions",
+    "topic": "Motion",
+    "summary": "Four scanned question pages about position/velocity graphs, acceleration, displacement and direction. Graph context is retained in the original.",
+    "asset": "06.pdf",
+    "bytes": 234288,
+    "sha256": "dce529295dc40aadad6203affae773a7c4af8346a7faabe2b8fa4f343f689642",
+    "pages": 4
+  },
+  {
+    "path": "02_PHYS310_Lecture_Motion.ppt",
+    "title": "Describing motion lecture",
+    "topic": "Motion",
+    "summary": "Legacy PowerPoint, converted locally to fifty slides for inspection. Covers position, speed, velocity, acceleration and graph interpretation. Original PPT retained.",
+    "asset": "07.ppt",
+    "bytes": 4571648,
+    "sha256": "0280c0ff2b6a92fcc18b02922a9dbd90c7e397e9b5acba2ed8529dfcd22f75f5",
+    "inspectionPages": 50
+  },
+  {
+    "path": "02_PHYS310_LS_DescribingMotion.docx",
+    "title": "Describing motion lecture sheet",
+    "topic": "Motion",
+    "summary": "Definitions and diagrams contrast speed with velocity, position-time slopes, acceleration and constant-acceleration equations.",
+    "asset": "08.docx",
+    "bytes": 535295,
+    "sha256": "16f3ad6bf9afffef2e9c2a7a496de4fc53b44b25f10fa365d83d1131d1cecaab",
+    "inspectionPages": 6
+  },
+  {
+    "path": "02_PHYS310_PS_DescribingMotion.docx",
+    "title": "Describing motion problem session",
+    "topic": "Motion",
+    "summary": "Three graph-based activities on backward motion, slope/acceleration, distance, constant velocity and trip averages. Diagrams are embedded images.",
+    "asset": "09.docx",
+    "bytes": 779875,
+    "sha256": "2daf0669ead0b5d2b06c605ed16e0e786a8b4352656f0d1e91fed86e9b5b611b",
+    "inspectionPages": 3
+  },
+  {
+    "path": "03_PHYS310_Lecture_FallingObjects_Notes1.pdf",
+    "title": "Falling objects lecture",
+    "topic": "Gravity",
+    "summary": "Twenty-four lecture slides on gravitational acceleration, mass/shape and drag, rising/falling motion and projectile components.",
+    "asset": "10.pdf",
+    "bytes": 3136014,
+    "sha256": "a25eef0e6451f1d6aa6b4fcc1e3c970f93cfe2d68bbedca8cd5d726aa4a153cd",
+    "pages": 24
+  },
+  {
+    "path": "03_PHYS310_LS_FallingObjectsProjectileMotion.docx",
+    "title": "Falling objects and projectiles sheet",
+    "topic": "Gravity",
+    "summary": "Five-page converted worksheet on free fall, motion-dot diagrams, mass independence, horizontal/vertical projectile motion and conceptual questions.",
+    "asset": "11.docx",
+    "bytes": 534545,
+    "sha256": "626aa941b75b2b8b6fff0c34bbdb0da08acdceacc66dd8de7ebeaf3181ec8ab4",
+    "inspectionPages": 5
+  },
+  {
+    "path": "03_PHYS310_PS_FallingObjectsProjectileMotion.docx",
+    "title": "Falling objects problem session",
+    "topic": "Gravity",
+    "summary": "Velocity and speed sketches, acceleration at the apex, a 0.6-second drop and a 14 m/s upward throw. Separate from the notebook’s 1.2-second drop.",
+    "asset": "12.docx",
+    "bytes": 20341,
+    "sha256": "6e70d963973abe3ae76ab69acad8e1d079bb2a879f3a1957f15f9e2fee48cddf",
+    "inspectionPages": 2
+  },
+  {
+    "path": "04_PHYS310_Lecture_NewtonsLaws_Notes.pdf",
+    "title": "Newton’s laws lecture",
+    "topic": "Forces",
+    "summary": "Thirty-three lecture slides discuss inertia, net force, acceleration, mass, weight and force interactions.",
+    "asset": "13.pdf",
+    "bytes": 3701194,
+    "sha256": "7cd72b4b1d1bfe2e5fb40c4bb8eede4075f2d2b4ea5c4cd39311bf184317eba9",
+    "pages": 33
+  },
+  {
+    "path": "04_PHYS310_Lecture_NewtonsLaws_Notes2.pdf",
+    "title": "Applications of Newton’s laws",
+    "topic": "Forces",
+    "summary": "Eleven slides apply free-body diagrams to pushing, friction, connected carts and falling/drag scenarios.",
+    "asset": "14.pdf",
+    "bytes": 1108664,
+    "sha256": "b5f153592ba485e6c4380582d6a0272556846adad4e2e670f90665d8cb5dde29",
+    "pages": 11
+  },
+  {
+    "path": "04_PHYS310_LS_NewtonsLaws.docx",
+    "title": "Newton’s laws lecture sheet",
+    "topic": "Forces",
+    "summary": "Eight-page converted worksheet with balanced forces, acceleration, inertia, friction, weight and Newton’s third-law pairs.",
+    "asset": "15.docx",
+    "bytes": 1011680,
+    "sha256": "7e822b3a5860aaaccc085d191faf96c02dd37e41c96bdde1911ff3a7e90cefac",
+    "inspectionPages": 8
+  },
+  {
+    "path": "04_PHYS310_PS_NewtonsLaws.docx",
+    "title": "Newton’s laws problem session",
+    "topic": "Forces",
+    "summary": "Image-based prompts: hanging ball; 40 N on 5 kg; 2.5 kg at 8 m/s²; a 4 kg block with 25 N right and 10 N + 5 N left; 27.5 N upward on 2.5 kg.",
+    "asset": "16.docx",
+    "bytes": 1289574,
+    "sha256": "831cef51edee7f9c7b1cfed306fb08d7d9e03b7041ffa4ec3d17a4ece488479e",
+    "inspectionPages": 3
+  },
+  {
+    "path": "05_PHYS100_LectureSheet_EnergyAndOscillations.docx",
+    "title": "Energy and oscillations sheet",
+    "topic": "Energy",
+    "summary": "Work, power, machines, friction, kinetic/gravitational/spring energy, conservation and oscillations. Filename/body label PHYS 100 is retained; included here because it was supplied in the PHYS 310 archive.",
+    "asset": "17.docx",
+    "bytes": 648529,
+    "sha256": "ccd5e2a909209fca69509283fbaed72c2d7aec1aec4a1f8285f9f6eef8e9f70b",
+    "inspectionPages": 7
+  },
+  {
+    "path": "05_PHYS100_ProblemSession_EnergyAndOscillations.docx",
+    "title": "Energy problem session",
+    "topic": "Energy",
+    "summary": "Five image-based worksheet pages with conceptual work questions, force-distance calculations, friction, a 400 N/m spring stretched 0.40 m, and period/frequency. PHYS 100 source label retained.",
+    "asset": "18.docx",
+    "bytes": 2721380,
+    "sha256": "99898326e343804342222171c6abd45d01776779b655e9695c2df07b1e1029a4",
+    "inspectionPages": 5
+  },
+  {
+    "path": "05_PHYS310_Lecture_EnergyOscillations_Notes.pdf",
+    "title": "Energy and oscillations lecture",
+    "topic": "Energy",
+    "summary": "Twenty slides develop work, simple machines, power, kinetic/potential energy, conservation and spring/pendulum oscillation.",
+    "asset": "19.pdf",
+    "bytes": 2788246,
+    "sha256": "8ef65be1cea619d85cb7c362e0e3d12f04414c483919c2cb4a2baf700812917b",
+    "pages": 20
+  },
+  {
+    "path": "06_PHYS100_LectureSheet_RotationalMotion.docx",
+    "title": "Rotational motion sheet",
+    "topic": "Rotation",
+    "summary": "Seven-page converted sheet on radians, angular kinematics, torque, balance, inertia, angular momentum, rolling and centripetal acceleration. PHYS 100 label retained; a velocity question has displacement-unit answer choices.",
+    "asset": "20.docx",
+    "bytes": 774833,
+    "sha256": "aeff168691638a365558e052cedaa7656d6c87d959b903eadd33966a89fac1d9",
+    "inspectionPages": 7
+  },
+  {
+    "path": "06_PHYS100_ProblemSession_RotationalMotion.docx",
+    "title": "Rotational motion problem session",
+    "topic": "Rotation",
+    "summary": "Four image-based worksheet pages: wrench torque, five revolutions in four seconds, angular acceleration, and children moving inward on a merry-go-round. PHYS 100 source label retained.",
+    "asset": "21.docx",
+    "bytes": 335237,
+    "sha256": "0560faa981876691998bc7e73f0faca1d86cffcf24a2bd46a713cdd9b0ec2eba",
+    "inspectionPages": 4
+  },
+  {
+    "path": "07_PHYS310_PS_Exam1.docx",
+    "title": "Exam 1 practice sheet",
+    "topic": "Review",
+    "summary": "Practice uses a 0.25 kg block, a horizontal 20 m/s bridge throw lasting 2.5 s, a 0.20 kg spring mass stretched 0.14 m and a balancing see-saw. These are not identical to all notebook values.",
+    "asset": "22.docx",
+    "bytes": 18294,
+    "sha256": "2bbb16f5773e7a1cf0755c41e28c1b8bba26afd4674a7f73a45fa07ca9de21e4",
+    "inspectionPages": 2
+  },
+  {
+    "path": "Exam 1 corrections.pdf",
+    "title": "Exam 1 correction notebook",
+    "topic": "Notebook",
+    "summary": "Eight handwritten pages, questions 1–16, on spring energy, forces, graph area, upward motion, work, free fall, an elevator and bridge height. This is the supplied corrected-work notebook; the original graded exam is not supplied.",
+    "asset": "23.pdf",
+    "bytes": 3274618,
+    "sha256": "289fcf45f212d5d2bea6a0c3149dca8c5167e68cbf7ff87f0f5f0393c30745be",
+    "pages": 8
+  }
+]
