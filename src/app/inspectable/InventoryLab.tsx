@@ -46,7 +46,7 @@ export function InventoryLab(){
   {error&&<p role="alert" className="ins-error">{error}</p>}
   {request&&<div className="ins-request-result"><span>{request.item} × {request.quantity}</span><strong>{request.status}</strong></div>}
   {request?.status==="PENDING"&&<button type="button" disabled={loading} onClick={()=>call("/requests/"+encodeURIComponent(request.id)+"/approve","PATCH",{})}>Approve pending request</button>}
-  <p className="ins-caption" role="status">{loading?"Waiting for local API…":ready?"Sandbox connected · session expires after 30 minutes":"No active demo session"}</p>
+  <p className="ins-caption" role="status">{loading?"Waiting for the sandbox API…":ready?"Sandbox connected · session expires after 30 minutes":"No active demo session"}</p>
   </div><div className="ins-request-trace"><div className="ins-kicker">Inspect / actual HTTP response</div><h3>Under the surface.</h3>
    <div className="ins-steps" aria-label="Server operation steps">{["interface","validate","store","respond"].map((name,i)=><div key={name} className={trace?.steps.includes(name)?(trace.error&&name===trace.steps.at(-1)?"failed":"done"):""}><small>{String(i+1).padStart(2,"0")}</small>{name}</div>)}</div>
    <div className="ins-caption">Observed request + response · browser round-trip time</div>
