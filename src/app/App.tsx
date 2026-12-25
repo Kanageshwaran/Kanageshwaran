@@ -14,6 +14,8 @@ import { SettingsPage } from "./pages/SettingsPage";
 import { ActivitiesPage } from "./pages/ActivitiesPage";
 import { ActivityPage } from "./pages/ActivityPage";
 import { ContactPage } from "./pages/ContactPage";
+import { ExhibitPage } from "./inspectable/ExhibitPage";
+import { Skeleton } from "./inspectable/Skeleton";
 
 
 const Cisp300 = lazy(() => import("./courses/cisp300/Cisp300").then(module => ({ default: module.Cisp300 })));
@@ -110,6 +112,8 @@ function NotFound() {
 function AppShell() {
   const location = useLocation();
   const previousPath=useRef(location.pathname);
+  const progress=useRef<HTMLDivElement>(null);
+  useEffect(()=>{let frame=0;const update=()=>{frame=0;const total=document.documentElement.scrollHeight-window.innerHeight;const ratio=total>0?Math.max(0,Math.min(1,window.scrollY/total)):0;if(progress.current)progress.current.style.transform="scaleX("+ratio+")"};const queue=()=>{if(!frame)frame=requestAnimationFrame(update)};window.addEventListener("scroll",queue,{passive:true});window.addEventListener("resize",queue);const resize=typeof ResizeObserver==="function"?new ResizeObserver(queue):null;resize?.observe(document.body);queue();return()=>{window.removeEventListener("scroll",queue);window.removeEventListener("resize",queue);resize?.disconnect();if(frame)cancelAnimationFrame(frame)}},[]);
   useEffect(()=>{
     const pageNames: Record<string,string> = {"/about":"About","/academic-work":"Academic archive","/activities":"Activities","/contact":"Contact","/settings":"Settings"};
     const part=location.pathname.split("/").filter(Boolean);
@@ -120,7 +124,7 @@ function AppShell() {
     document.querySelector('meta[property="og:url"]')?.setAttribute("content","https://kanageshwaran.vercel.app"+location.pathname);
     if(location.hash){
       const id=location.hash.slice(1);
-      if(id==="featured-work") requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:"start",behavior:"auto"}));
+      if(id==="featured-work"||id==="request-lab") requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:"start",behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
     } else if(previousPath.current!==location.pathname){
       window.scrollTo({top:0,behavior:"auto"});
       document.getElementById("main-content")?.focus({preventScroll:true});
@@ -138,12 +142,15 @@ function AppShell() {
       }`}
     >
       <a href="#main-content" className="portfolio-skip">Skip to content</a>
+      {import.meta.env.DEV&&import.meta.env.VITE_PORTFOLIO_LAB==="1"&&<div className="portfolio-local-lab">LOCAL REVIEW / ISOLATED FICTIONAL INVENTORY · NOT A PRODUCTION DEPLOYMENT</div>}
       <Navbar />
+      <div className="portfolio-scroll-progress" aria-hidden="true"><div ref={progress}/></div>
       <main id="main-content" tabIndex={-1} className="flex-1">
-        <Suspense fallback={<div className="portfolio-loading" role="status">Loading the selected page...</div>}>
+        <Suspense fallback={<div className="ins-loading-shell"><div className="ins-wrap"><Skeleton kind="route" label="Loading selected page"/></div></div>}>
         <Routes>
           <Route path="/" element={<Homepage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/exhibit/:id" element={<ExhibitPage />} />
           <Route path="/academic-work" element={<AcademicWorkPage />} />
           <Route path="/subject/:subjectId" element={<SubjectPage />} />
           <Route path="/course/cisp300" element={<Cisp300 />} />
