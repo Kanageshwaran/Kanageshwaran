@@ -4,7 +4,7 @@ import {Skeleton} from "./Skeleton";
 type Item={id:string;name:string;available:number};
 type RequestRow={id:string;itemId:string;item:string;quantity:number;status:"PENDING"|"APPROVED"};
 type Payload={items?:Item[]; request?:RequestRow|null; error?:string; trace?:{steps:string[];message:string}};
-type Trace={path:string;method:string;status:number;elapsed:number;message:string;steps:string[];error?:string;response:Record<string,unknown>};
+type Trace={path:string;method:string;operation?:string;status:number;elapsed:number;message:string;steps:string[];error?:string;response:Record<string,unknown>};
 const api="/api/portfolio-lab";
 const local=import.meta.env.DEV&&import.meta.env.VITE_PORTFOLIO_LAB==="1";
 const publicLab=import.meta.env.VITE_PORTFOLIO_PUBLIC_LAB==="1";
@@ -29,8 +29,7 @@ export function InventoryLab(){
    if(!res.ok){setError(result.error??"The sandbox rejected the operation.");if(res.status===401)setReady(false)}
    else if(result.items){setItems(result.items);setRequest(result.request??null);setReady(true)}
    const sanitized:Record<string,unknown>=res.ok?{request:result.request,items:result.items}:{error:result.error};
-   if(publicLab)sanitized.operation=action;
-   setTrace({path:publicLab?requestPath:api+path.replace(/\/requests\/[^/]+\/approve$/,"/requests/[session request]/approve"),method:requestMethod,status:res.status,elapsed:Math.round(performance.now()-start),message:result.trace?.message??"Response received.",steps:result.trace?.steps??[],error:res.ok?undefined:result.error,response:sanitized});
+   setTrace({path:publicLab?requestPath:api+path.replace(/\/requests\/[^/]+\/approve$/,"/requests/[session request]/approve"),method:requestMethod,operation:publicLab?action:undefined,status:res.status,elapsed:Math.round(performance.now()-start),message:result.trace?.message??"Response received.",steps:result.trace?.steps??[],error:res.ok?undefined:result.error,response:sanitized});
   }catch{if(active.current&&abort.current===controller){setError("The isolated demo service is unavailable. Please retry.");setReady(false);setTrace(null)}}
   finally{clearTimeout(timeout);if(abort.current===controller){working.current=false;if(active.current)setLoading(false)}}
  }
@@ -51,7 +50,7 @@ export function InventoryLab(){
   </div><div className="ins-request-trace"><div className="ins-kicker">Inspect / actual HTTP response</div><h3>Under the surface.</h3>
    <div className="ins-steps" aria-label="Server operation steps">{["interface","validate","store","respond"].map((name,i)=><div key={name} className={trace?.steps.includes(name)?(trace.error&&name===trace.steps.at(-1)?"failed":"done"):""}><small>{String(i+1).padStart(2,"0")}</small>{name}</div>)}</div>
    <div className="ins-caption">Observed request + response · browser round-trip time</div>
-   <pre className="ins-response" aria-live="polite">{trace?trace.method+" "+trace.path+"\n"+trace.status+" · "+trace.elapsed+" ms\n"+JSON.stringify(trace.response,null,2):"Awaiting a response from the isolated service."}</pre>
+   <pre className="ins-response" aria-live="polite">{trace?trace.method+" "+trace.path+(trace.operation?" — "+trace.operation:"")+"\n"+trace.status+" · "+trace.elapsed+" ms\n"+JSON.stringify(trace.response,null,2):"Awaiting a response from the isolated service."}</pre>
    <p className="ins-muted">{trace?.message??"No production logs or credentials are shown."}</p>
   </div></div>}
  </section>
