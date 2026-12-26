@@ -14,6 +14,7 @@ import { SettingsPage } from "./pages/SettingsPage";
 import { ActivitiesPage } from "./pages/ActivitiesPage";
 import { ActivityPage } from "./pages/ActivityPage";
 import { ContactPage } from "./pages/ContactPage";
+import { PrivacyPage } from "./pages/PrivacyPage";
 import { ExhibitPage } from "./inspectable/ExhibitPage";
 import { Skeleton } from "./inspectable/Skeleton";
 
@@ -115,7 +116,7 @@ function AppShell() {
   const progress=useRef<HTMLDivElement>(null);
   useEffect(()=>{let frame=0;const update=()=>{frame=0;const total=document.documentElement.scrollHeight-window.innerHeight;const ratio=total>0?Math.max(0,Math.min(1,window.scrollY/total)):0;if(progress.current)progress.current.style.transform="scaleX("+ratio+")"};const queue=()=>{if(!frame)frame=requestAnimationFrame(update)};window.addEventListener("scroll",queue,{passive:true});window.addEventListener("resize",queue);const resize=typeof ResizeObserver==="function"?new ResizeObserver(queue):null;resize?.observe(document.body);queue();return()=>{window.removeEventListener("scroll",queue);window.removeEventListener("resize",queue);resize?.disconnect();if(frame)cancelAnimationFrame(frame)}},[]);
   useEffect(()=>{
-    const pageNames: Record<string,string> = {"/about":"About","/academic-work":"Academic archive","/activities":"Activities","/contact":"Contact","/settings":"Settings"};
+    const pageNames: Record<string,string> = {"/about":"About","/academic-work":"Academic archive","/activities":"Activities","/contact":"Contact","/privacy":"Privacy","/settings":"Settings"};
     const part=location.pathname.split("/").filter(Boolean);
     const section=pageNames[location.pathname] ?? (part[0]==="course" ? part[1]?.toUpperCase() : part[0]==="subject" ? part[1]?.replace(/_/g," ") : part[0]==="activities" ? "Activity" : "");
     document.title=(section?section+" | ":"")+"Kanageshwaran Dhakshinamoorthy | Portfolio";
@@ -247,6 +248,7 @@ function AppShell() {
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:activityId" element={<ActivityPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
