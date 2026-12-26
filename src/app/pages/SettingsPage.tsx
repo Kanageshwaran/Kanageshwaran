@@ -1,55 +1,7 @@
-import { useNavigate } from 'react-router-dom';
-import { ArrowLeft } from 'lucide-react';
-import { useTheme } from '../contexts/ThemeContext';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
-import { Button } from '../components/ui/button';
-import { Label } from '../components/ui/label';
-import { Switch } from '../components/ui/switch';
-
-export function SettingsPage() {
-  const { theme, toggleTheme } = useTheme();
-  const navigate = useNavigate();
-
-  return (
-    <div className="w-full">
-      <section className="container mx-auto px-8 py-16">
-        <Button
-          variant="ghost"
-          onClick={() => navigate('/')}
-          className="mb-8"
-        >
-          <ArrowLeft className="w-4 h-4 mr-2" />
-          Back to Home
-        </Button>
-
-        <h1 className="mb-12">Settings</h1>
-
-        <div className="max-w-2xl">
-          <Card>
-            <CardHeader>
-              <CardTitle>Appearance</CardTitle>
-              <CardDescription>
-                Customize the appearance of the website
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <div className="flex items-center justify-between">
-                <div className="space-y-1">
-                  <Label htmlFor="theme-toggle">Dark Mode</Label>
-                  <p className="text-sm text-muted-foreground">
-                    Toggle between light and dark theme
-                  </p>
-                </div>
-                <Switch
-                  id="theme-toggle"
-                  checked={theme === 'dark'}
-                  onCheckedChange={toggleTheme}
-                />
-              </div>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-    </div>
-  );
+import {Link} from "react-router-dom";
+import {useTheme} from "../contexts/ThemeContext";
+import "../inspectable/inspectable.css";
+export function SettingsPage(){
+ const {theme,toggleTheme}=useTheme();
+ return <div className="ins-page"><div className="ins-wrap"><nav className="ins-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span>/</span><span>Settings</span></nav><header className="ins-subject-head"><div><p className="ins-kicker">Settings / appearance</p><h1>Make it yours.</h1><p>Choose a light or dark theme. Motion preferences follow your device's reduced-motion setting.</p></div></header><div className="ins-longform"><article><h2>Appearance.</h2><p className="ins-mono">Current theme: {theme}</p><button type="button" aria-pressed={theme==="dark"} onClick={toggleTheme}>Dark mode {theme==="dark"?"on":"off"}</button></article></div><Link className="ins-link" to="/">Back to home →</Link></div></div>
 }

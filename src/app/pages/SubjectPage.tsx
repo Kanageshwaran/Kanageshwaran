@@ -1,248 +1,37 @@
-import { useEffect, useMemo, useState } from "react";
-import { useParams, Link, useNavigate } from "react-router-dom";
-import { ArrowLeft } from "lucide-react";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "../components/ui/card";
-import { Button } from "../components/ui/button";
-import { Badge } from "../components/ui/badge";
-import { supabase } from "../../lib/supabaseClient";
-import {
-  fetchCoursesBySubject,
-  fetchToolsByCourseIds,
-} from "../../services/portfolioService";
-
-type SubjectRow = {
-  id: string;
-  name: string;
-  description: string;
-  icon: string | null;
-};
-
-type CourseRow = {
-  id: string;
-  subject_id: string;
-  name: string;
-  description: string;
-  term: string | null;
-  assignment_count: number | null;
-};
-
-type CourseToolRow = {
-  id: string;
-  course_id: string;
-  tool: string;
-  sort_order: number | null;
-};
-
-export function SubjectPage() {
-  const { subjectId } = useParams<{ subjectId: string }>();
-  const navigate = useNavigate();
-
-  const [subject, setSubject] = useState<SubjectRow | null>(null);
-  const [courses, setCourses] = useState<CourseRow[]>([]);
-  const [toolsByCourse, setToolsByCourse] = useState<Record<string, string[]>>(
-    {},
-  );
-  const [loading, setLoading] = useState(true);
-  const [query, setQuery] = useState("");
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
-
-  const safeSubjectId = useMemo(() => subjectId?.trim() ?? "", [subjectId]);
-
-  useEffect(() => {
-    let mounted = true;
-
-    async function load() {
-      if (!safeSubjectId) {
-        setSubject(null);
-        setCourses([]);
-        setToolsByCourse({});
-        setLoading(false);
-        return;
-      }
-
-      setLoading(true);
-      setQuery("");
-      setErrorMsg(null);
-
-      /* 1) Subject */
-      const subjRes = await supabase
-        .from("subjects")
-        .select("id,name,description,icon")
-        .eq("id", safeSubjectId)
-        .single();
-
-      if (!mounted) return;
-
-      if (subjRes.error) {
-        setErrorMsg(subjRes.error.message);
-        setLoading(false);
-        return;
-      }
-
-      setSubject(subjRes.data as SubjectRow);
-
-      /* 2) Courses */
-      const courseRes = await fetchCoursesBySubject(safeSubjectId);
-
-      if (!mounted) return;
-
-      if (courseRes.error) {
-        setErrorMsg(courseRes.error.message);
-        setLoading(false);
-        return;
-      }
-
-      const courseRows = (courseRes.data ?? []) as CourseRow[];
-      setCourses(courseRows);
-
-      /* 3) Tools per course */
-      const toolsMap: Record<string, string[]> = {};
-
-      if (courseRows.length) {
-        const toolsRes = await fetchToolsByCourseIds(courseRows.map(course => course.id));
-        if (!toolsRes.error) {
-          for (const row of (toolsRes.data ?? []) as CourseToolRow[]) {
-            (toolsMap[row.course_id] ??= []).push(row.tool);
-          }
-        }
-      }
-
-      if (!mounted) return;
-
-      setToolsByCourse(toolsMap);
-      setLoading(false);
-    }
-
-    load();
-    return () => {
-      mounted = false;
-    };
-  }, [safeSubjectId]);
-
-  /* Subject not found */
-  if (!loading && (!safeSubjectId || !subject)) {
-    return (
-      <div className="container mx-auto px-8 py-16 text-center">
-        <h2 className="mb-4">Subject Not Found</h2>
-        {errorMsg && (
-          <p className="text-muted-foreground mb-6 text-sm">{errorMsg}</p>
-        )}
-        <Button asChild>
-          <Link to="/academic-work">Back to Academic Work</Link>
-        </Button>
-      </div>
-    );
-  }
-
-  return (
-    <div className="w-full">
-      <section className="container mx-auto px-8 py-16">
-        <Button
-          variant="ghost"
-          onClick={() => navigate("/academic-work")}
-          className="mb-8"
-        >
-          <ArrowLeft className="w-4 h-4 mr-2" />
-          Back to Subjects
-        </Button>
-
-        {errorMsg && (
-          <div className="mb-8 rounded-md border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm">
-            Failed to load content: {errorMsg}
-          </div>
-        )}
-
-        {/* Subject header */}
-        <div className="mb-12">
-          <div className="text-5xl mb-4">{subject?.icon ?? "ðŸ“˜"}</div>
-          <h1 className="mb-4">{subject?.name}</h1>
-          <p className="text-muted-foreground text-lg">
-            {subject?.description}
-          </p>
-        </div>
-
-        <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-          <h2 className="font-semibold text-2xl">Courses</h2>
-          <div className="flex flex-wrap items-center gap-3">
-            <label htmlFor="course-search" className="text-sm text-muted-foreground">Find a course</label>
-            <input id="course-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Course name or term" className="min-h-11 max-w-full rounded-md border border-border bg-card px-3 text-sm focus-visible:outline-2 focus-visible:outline-offset-2" />
-          </div>
-        </div>
-
-        {loading ? (
-          <div className="text-muted-foreground">Loading coursesâ€¦</div>
-        ) : (
-          <div className="grid grid-cols-12 gap-8">
-            {courses.filter(course => (course.name + " " + (course.term ?? "")).toLowerCase().includes(query.trim().toLowerCase())).map((course) => {
-              const tools = (toolsByCourse[course.id] ?? []).slice(0, 3);
-              const assignmentCount = course.assignment_count ?? 0;
-
-              return (
-                <Card
-                  key={course.id}
-                  className="col-span-12 hover:shadow-lg transition-shadow"
-                >
-                  <CardHeader>
-                    <CardTitle>{course.name}</CardTitle>
-                    <CardDescription className="text-base">
-                      {course.description}
-                    </CardDescription>
-                  </CardHeader>
-
-                  <CardContent>
-                    <div className="mb-4 text-sm text-muted-foreground">
-                      {course.term && <span className="mr-3">{course.term}</span>}
-                      {assignmentCount > 0 ? (
-                        <span>{assignmentCount} {assignmentCount === 1 ? "assignment" : "assignments"}</span>
-                      ) : (
-                        <span>Course overview</span>
-                      )}
-                    </div>
-
-                    {tools.length > 0 && (
-                      <div className="mb-4">
-                        <p className="text-sm mb-2 text-muted-foreground">
-                          Tools Used:
-                        </p>
-                        <div className="flex flex-wrap gap-2">
-                          {tools.map((tool) => (
-                            <Badge
-                              key={`${course.id}-${tool}`}
-                              variant="secondary"
-                            >
-                              {tool}
-                            </Badge>
-                          ))}
-                        </div>
-                      </div>
-                    )}
-
-                    {assignmentCount > 0 && (
-                      <Button asChild>
-                        <Link to={`/course/${course.id}`}>
-                          View Assignments
-                        </Link>
-                      </Button>
-                    )}
-                  </CardContent>
-                </Card>
-              );
-            })}
-
-            {!courses.filter(course => (course.name+" "+(course.term??"")).toLowerCase().includes(query.trim().toLowerCase())).length && !errorMsg && (
-              <div className="col-span-12 text-muted-foreground">
-                No matching courses found.
-              </div>
-            )}
-          </div>
-        )}
-      </section>
-    </div>
-  );
+import {useEffect,useMemo,useState} from "react";
+import {Link,useParams} from "react-router-dom";
+import {fetchSubjects,fetchCoursesBySubject,fetchToolsByCourseIds} from "../../services/portfolioService";
+import {familyFor,groupFor,courseName} from "../inspectable/catalog";
+import {Skeleton} from "../inspectable/Skeleton";
+import {exhibits} from "../inspectable/exhibits";
+import "../inspectable/inspectable.css";
+type Subject={id:string;name:string;description:string;course_count:number|null};
+type Course={id:string;name:string;description:string;term:string|null;assignment_count:number|null};
+const math=[{title:"Calculus II",tag:"Integration & series",href:"/course/math401"},{title:"Linear algebra",tag:"Vectors & transformations",href:"/course/math410"},{title:"Differential equations",tag:"Models & change",href:"/course/math420"}];
+const photo=[{title:"Light, held still.",tag:"ARTPH 300 / Film",href:"/course/artph300"},{title:"Where time turns.",tag:"ARTNM 328 / Digital imagery",href:"/course/artnm328"},{title:"Light takes shape.",tag:"ARTPH 360 / Studio",href:"/course/artph360"}];
+export function SubjectPage(){
+ const {subjectId}=useParams<{subjectId:string}>();const id=subjectId?.trim()??"";
+ const [subjects,setSubjects]=useState<Subject[]>([]),[courses,setCourses]=useState<Course[]>([]),[tools,setTools]=useState<Record<string,string[]>>({}),[query,setQuery]=useState(""),[area,setArea]=useState(""),[loaded,setLoaded]=useState(""),[error,setError]=useState(false),[toolsError,setToolsError]=useState(false);
+ useEffect(()=>{
+  let active=true;setLoaded("");setError(false);setToolsError(false);setQuery("");setArea("");setCourses([]);setTools({});
+  async function load(){try{const [s,c]=await Promise.all([fetchSubjects(),fetchCoursesBySubject(id)]);if(!active)return;if(s.error||c.error){setError(true);return}const rows=(c.data??[]) as Course[];setSubjects((s.data??[]) as Subject[]);setCourses(rows);
+    if(rows.length){try{let t=await fetchToolsByCourseIds(rows.map(r=>r.id));if(!active)return;if(t.error)setToolsError(true);else{let map:Record<string,string[]>={};for(const row of (t.data??[]) as {course_id:string;tool:string}[])(map[row.course_id]??=[]).push(row.tool);setTools(map)}}catch{if(active)setToolsError(true)}}
+  }catch{if(active)setError(true)}finally{if(active)setLoaded(id)}}
+  if(id)load();else {setError(true);setLoaded(id)}
+  return()=>{active=false};
+ },[id]);
+ const subject=subjects.find(s=>s.id===id);
+ const groups=useMemo(()=>[...new Set(courses.map(c=>groupFor(c.id)))],[courses]);
+ const visible=courses.filter(c=>(!area||groupFor(c.id)===area)&&(c.name+" "+(c.term??"")+" "+(c.description??"")+" "+(tools[c.id]??[]).join(" ")).toLowerCase().includes(query.trim().toLowerCase()));
+ const feature=id==="computer_science"?exhibits.slice(0,3).map(p=>({title:p.title,tag:p.category,href:"/exhibit/"+p.id})):id==="mathematics"?math:id==="art_photography"?photo:[];
+ return <div className="ins-page"><div className="ins-wrap"><nav className="ins-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span>/</span><Link to="/academic-work">Academic archive</Link><span>/</span><span>{subject?.name??"Subject"}</span></nav>
+ {loaded!==id?<Skeleton kind="subject" label="Loading subject courses"/>:error?<p className="ins-error" role="alert">The subject could not load. <Link to="/academic-work">Return to the academic archive.</Link></p>:!subject?<><h1 className="ins-title">Subject not found.</h1><Link to="/academic-work">Back to academic archive</Link></>:<>
+ <header className="ins-subject-head"><div><p className="ins-kicker">Field {String(subjects.indexOf(subject)+1).padStart(2,"0")} / {familyFor(id)}</p><h1>{subject.name}.</h1><p>{subject.description}</p></div><div className="ins-head-count"><strong>{courses.length}</strong><span>courses</span></div></header>
+ <div className="ins-subject-layout"><aside className="ins-field-nav"><h2>Subject index</h2>{subjects.map(s=><Link key={s.id} to={"/subject/"+s.id} aria-current={s.id===id?"page":undefined}><span>{s.name}</span><span>{s.course_count??0}</span></Link>)}</aside>
+ <div>{feature.length>0&&<><div className="ins-rule ins-no-margin">Start with selected work</div><div className="ins-feature-strip">{feature.map(p=><Link key={p.href} to={p.href}><span className="ins-caption">{p.tag}</span><h3>{p.title}</h3><span>Explore evidence ↗</span></Link>)}</div></>}
+ <div className="ins-search"><label htmlFor="course-search">Find a course</label><input type="search" id="course-search" value={query} placeholder="Course, term, topic or tool" onChange={e=>setQuery(e.target.value)}/><label className="ins-sr" htmlFor="topic-filter">Filter by topic</label><select id="topic-filter" value={area} onChange={e=>setArea(e.target.value)}><option value="">All topics</option>{groups.map(g=><option key={g}>{g}</option>)}</select><span role="status">{visible.length} of {courses.length} courses</span></div>
+ {toolsError&&<p role="status" className="ins-muted">Course tools are temporarily unavailable. Course records are still visible.</p>}
+ {visible.length===0?<p>No matching courses.</p>:groups.map(g=>{const rows=visible.filter(c=>groupFor(c.id)===g);return rows.length?<section className="ins-course-group" key={g}><h2>{g}</h2>{rows.map(c=>{const {code,title}=courseName(c.name,c.id);return <article className="ins-course" key={c.id}><div className="ins-course-row"><span className="ins-mono ins-course-code">{code}</span><strong>{title}</strong><span className="ins-course-term">{c.term??"Term not listed"}</span>{(c.assignment_count??0)>0?<Link to={"/course/"+c.id} aria-label={"Open "+c.name}>Open course ↗</Link>:<span className="ins-caption">Overview only</span>}</div><details><summary>Course details{(c.assignment_count??0)>0?" · "+c.assignment_count+" posted "+(c.assignment_count===1?"assignment":"assignments"):""}</summary><p>{c.description}</p>{(tools[c.id]??[]).length>0&&<p className="ins-mono">Tools: {(tools[c.id]??[]).join(" · ")}</p>}</details></article>})}</section>:null})}
+ </div></div></>}
+ </div></div>
 }

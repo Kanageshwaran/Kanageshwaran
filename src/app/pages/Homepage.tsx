@@ -1,145 +1,51 @@
-import { Link } from "react-router-dom";
-import { useEffect, useState } from "react";
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Download, Github, Linkedin, Mail, Handshake } from "lucide-react";
-import { safeHttpsUrl } from "../../lib/publicUrl.mjs";
-import { fetchProfile, fetchSocialLinks, fetchSubjects, fetchActivitiesPreview } from "../../services/portfolioService";
-import { featuredProjects } from "./featuredProjects";
-import "./homepage.css";
-
-type Profile = { full_name: string; resume_url: string | null; profile_image?: { public_url: string; alt_text: string | null } | null };
-type Social = { id: string; label: string; url: string; icon: string | null };
-type Subject = { id: string; name: string; course_count: number | null; description: string };
-type Activity = { id: string; title: string; description: string | null; start_date: string | null };
-
-const firstSubjects = ["computer_science", "mathematics", "art_photography", "electrical_engineering", "physics", "communication"];
-const furtherWork = [
-  { no: "01", title: "Database design", detail: "SQL, relational modeling and queries", href: "/course/csc134" },
-  { no: "02", title: "Computer architecture", detail: "Assembly, memory and systems fundamentals", href: "/course/cisp310" },
-  { no: "03", title: "Security studies", detail: "Systems security and defensive concepts", href: "/course/csc154" },
-];
-
-function socialIcon(link: Social) {
-  const text = (link.icon ?? link.label).toLowerCase();
-  if (text.includes("github")) return <Github size={17} aria-hidden />;
-  if (text.includes("linkedin")) return <Linkedin size={17} aria-hidden />;
-  if (text.includes("handshake")) return <Handshake size={17} aria-hidden />;
-  return <ArrowUpRight size={17} aria-hidden />;
-}
-
-function ProjectSlider() {
-  const [index, setIndex] = useState(0);
-  const item = featuredProjects[index];
-  const go = (direction: number) => setIndex(i => (i + direction + featuredProjects.length) % featuredProjects.length);
-  return (
-    <section id="featured-work" className="home-feature" aria-label="Selected work" aria-roledescription="carousel"
-      onKeyDown={e => {
-        if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
-          e.preventDefault(); go(e.key === "ArrowLeft" ? -1 : 1);
-        }
-      }}>
-      <div className="home-feature-top">
-        <div className="home-feature-kicker"><span className="home-status-dot" /> SELECTED WORK</div>
-        <div className="home-feature-controls">
-          <span aria-hidden className="home-feature-count">{String(index + 1).padStart(2,"0")} / {String(featuredProjects.length).padStart(2,"0")}</span>
-          <button type="button" onClick={() => go(-1)} aria-label="Previous featured project"><ArrowLeft size={19} aria-hidden /></button>
-          <button type="button" onClick={() => go(1)} aria-label="Next featured project"><ArrowRight size={19} aria-hidden /></button>
-        </div>
-      </div>
-      <div className="home-feature-heading" aria-live="polite" aria-atomic="true">
-        <div><div className="home-feature-cat">{item.category}</div><h2>{item.title}</h2></div>
-        <Link to={item.href} className="home-project-link">Explore project <ArrowUpRight size={19} aria-hidden /></Link>
-      </div>
-      <div className="home-feature-image" key={item.id}>
-        <img src={item.image} srcSet={item.smallImage ? item.smallImage + " 480w, " + item.image + " 960w" : undefined} sizes={item.smallImage ? "(max-width: 850px) 92vw, 56vw" : undefined} alt={item.alt} width={960} height={560} decoding="async" />
-        <span className="home-feature-caption">{item.caption}</span>
-      </div>
-      <div className="home-feature-copy">
-        <p>{item.summary}</p>
-        <p className="home-contribution">{item.contribution}</p>
-      </div>
-      <div className="home-feature-bottom">
-        <div className="home-tags">{item.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
-      </div>
-      <div className="home-feature-tabs" aria-label="Choose a featured project">
-        {featuredProjects.map((project, i) => (
-          <button key={project.id} type="button" aria-pressed={i === index} aria-label={"Show " + project.title} onClick={() => setIndex(i)}>
-            <span className="home-slide-indicator">{String(i + 1).padStart(2, "0")}</span>{project.id === "sol" ? "Capstone" : project.id === "gpu" ? "GPU computing" : "Photography"}
-          </button>
-        ))}
-      </div>
-    </section>
-  );
-}
-
-export function Homepage() {
-  const [profile, setProfile] = useState<Profile | null>(null);
-  const [socials, setSocials] = useState<Social[]>([]);
-  const [subjects, setSubjects] = useState<Subject[]>([]);
-  const [activities, setActivities] = useState<Activity[]>([]);
-  const [subjectState, setSubjectState] = useState<"loading"|"ready"|"error">("loading");
-  useEffect(() => {
-    let active = true;
-    fetchProfile().then(r => { if (active && !r.error) setProfile(r.data as Profile); }).catch(() => {});
-    fetchSocialLinks().then(r => { if (active && !r.error) setSocials((r.data ?? []) as Social[]); }).catch(() => {});
-    fetchSubjects().then(r => { if (active) { setSubjects((r.data ?? []) as Subject[]); setSubjectState(r.error ? "error" : "ready"); } }).catch(() => { if (active) setSubjectState("error"); });
-    fetchActivitiesPreview(3).then(r => { if (active && !r.error) setActivities((r.data ?? []) as Activity[]); }).catch(() => {});
-    return () => { active = false; };
-  }, []);
-  const photo = safeHttpsUrl(profile?.profile_image?.public_url);
-  const resume = safeHttpsUrl(profile?.resume_url);
-  const total = subjects.reduce((sum, s) => sum + (s.course_count ?? 0), 0);
-  const previewSubjects = firstSubjects.map(id => subjects.find(s => s.id === id)).filter((s): s is Subject => !!s);
-  return (
-    <div className="home-portfolio">
-      <div className="home-wrap">
-        <section className="home-hero" aria-label="Introduction">
-          <div className="home-intro">
-            <div className="home-overline"><span/> PORTFOLIO <span className="home-overline-slash">/</span> SACRAMENTO, CA</div>
-            <div className="home-person">
-              {photo ? <img src={photo} alt={profile?.profile_image?.alt_text ?? "Profile photograph"} width={64} height={64} decoding="async" /> : <span className="home-person-initial" aria-hidden>DK</span>}
-              <div><strong>{profile?.full_name ?? "Kanageshwaran Dhakshinamoorthy"}</strong><span>Computer Science graduate</span></div>
-            </div>
-            <h1>Building software.<br/><span>Thinking in systems.</span></h1>
-            <p className="home-lede">I focus on practical software, databases and cybersecurity. Explore the projects and coursework behind my skills.</p>
-            <div className="home-main-actions">
-              <a href="#featured-work" className="home-button home-button-primary">See selected work <ArrowDown size={18} aria-hidden /></a>
-              {resume ? <a href={resume} target="_blank" rel="noopener noreferrer" className="home-button home-button-outline"><Download size={18} aria-hidden /> Résumé</a> : <Link to="/contact" className="home-button home-button-outline">Résumé &amp; contact <ArrowUpRight size={18} aria-hidden /></Link>}
-            </div>
-            <div className="home-socials">
-              {socials.filter(link => safeHttpsUrl(link.url)).map(link => <a key={link.id} href={safeHttpsUrl(link.url)} target="_blank" rel="noopener noreferrer">{socialIcon(link)} {link.label}</a>)}
-              <Link to="/contact"><Mail size={17} aria-hidden /> Contact</Link>
-            </div>
-            <div className="home-skills"><span>React / TypeScript</span><span>PostgreSQL / Supabase</span><span>Linux / Networking</span></div>
-          </div>
-          <ProjectSlider />
-        </section>
-
-        <section className="home-more" aria-labelledby="more-title">
-          <div className="home-section-head"><div><p className="home-overline">01 / EXPLORE</p><h2 id="more-title">More technical work</h2></div><Link to="/academic-work">View academic archive <ArrowUpRight size={17} aria-hidden /></Link></div>
-          <div className="home-more-grid">{furtherWork.map(item => <Link to={item.href} key={item.no} className="home-more-card"><span className="home-more-number">{item.no}</span><div><h3>{item.title}</h3><p>{item.detail}</p></div><ArrowUpRight size={22} aria-hidden /></Link>)}</div>
-        </section>
-
-        <section className="home-archive" aria-labelledby="archive-title">
-          <div className="home-section-head"><div><p className="home-overline">02 / THE ARCHIVE</p><h2 id="archive-title">A broader education.</h2></div><Link to="/academic-work" className="home-button home-button-outline">Browse all coursework <ArrowUpRight size={18} aria-hidden /></Link></div>
-          <div className="home-archive-detail">
-            <div><p>Coursework from Sacramento State and American River College, organized by subject. The full collection stays available without overwhelming the selected projects.</p>
-              {subjectState === "ready" && <div className="home-stats"><div><strong>{subjects.length}</strong><span>subjects</span></div><div><strong>{total}</strong><span>courses</span></div></div>}
-              {subjectState === "loading" && <p role="status" className="home-subtle">Loading archive counts…</p>}
-              {subjectState === "error" && <p role="status" className="home-subtle">Archive counts unavailable. Browse the full catalog instead.</p>}
-            </div>
-            <div className="home-subject-grid">{previewSubjects.map(s => <Link key={s.id} to={"/subject/"+s.id}><span>{s.name}</span><span>{s.course_count ?? 0}<ArrowUpRight size={15} aria-hidden /></span></Link>)}</div>
-          </div>
-        </section>
-
-        <section className="home-activities" aria-labelledby="activity-title">
-          <div className="home-section-head"><div><p className="home-overline">03 / BEYOND CODE</p><h2 id="activity-title">Photography &amp; ongoing learning</h2></div><Link to="/activities">All activities <ArrowUpRight size={17} aria-hidden /></Link></div>
-          <div className="home-activity-grid">
-            <Link className="home-photo-card" to="/subject/art_photography"><div><span>Photography portfolio</span><h3>Three collections.<br/>Three ways to see.</h3><p>Film, digital imagery and studio lighting.</p></div><ArrowUpRight size={25} aria-hidden /></Link>
-            <div className="home-activity-list">{activities.map(a => <Link key={a.id} to={"/activities/"+a.id}><div><h3>{a.title}</h3>{a.description && <p>{a.description}</p>}</div><ArrowUpRight size={17} aria-hidden /></Link>)}</div>
-          </div>
-        </section>
-        <section className="home-cta"><div><p className="home-overline">LET’S CONNECT</p><h2>See what I can bring to your team.</h2></div><Link to="/contact" className="home-button home-button-primary">Get in touch <ArrowUpRight size={19} aria-hidden /></Link></section>
-      </div>
-    </div>
-  );
+import {Link} from "react-router-dom";
+import {useEffect,useState} from "react";
+import {ArrowUpRight} from "lucide-react";
+import {safeHttpsUrl} from "../../lib/publicUrl.mjs";
+import {fetchProfile,fetchSocialLinks,fetchSubjects,fetchActivitiesPreview} from "../../services/portfolioService";
+import {Architecture} from "../inspectable/Architecture";
+import {InventoryLab} from "../inspectable/InventoryLab";
+import {Skeleton} from "../inspectable/Skeleton";
+import {exhibits} from "../inspectable/exhibits";
+import "../inspectable/inspectable.css";
+type Profile={full_name:string;resume_url:string|null};
+type Social={id:string;label:string;url:string};
+type Subject={id:string;name:string;course_count:number|null;description:string};
+type Activity={id:string;title:string;description:string|null};
+const firstSubjects=["computer_science","mathematics","art_photography","electrical_engineering","physics","communication"];
+export function Homepage(){
+ const [profile,setProfile]=useState<Profile|null>(null),[socials,setSocials]=useState<Social[]>([]),[subjects,setSubjects]=useState<Subject[]>([]),[activities,setActivities]=useState<Activity[]>([]);
+ const [profileState,setProfileState]=useState<"loading"|"ready"|"error">("loading"),[subjectState,setSubjectState]=useState<"loading"|"ready"|"error">("loading"),[activityState,setActivityState]=useState<"loading"|"ready"|"error">("loading"),[inspect,setInspect]=useState(false);
+ const [width,setWidth]=useState(()=>window.innerWidth);
+ useEffect(()=>{
+   let active=true;
+   const fallback=window.setTimeout(()=>{if(active)setProfileState(s=>s==="loading"?"error":s)},5000);
+   fetchProfile().then(r=>{if(!active)return;clearTimeout(fallback);if(r.error)setProfileState("error");else{setProfile(r.data as Profile);setProfileState("ready")}}).catch(()=>{if(active){clearTimeout(fallback);setProfileState("error")}});
+   fetchSocialLinks().then(r=>{if(active&&!r.error)setSocials((r.data??[]) as Social[])}).catch(()=>{});
+   fetchSubjects().then(r=>{if(active){setSubjects((r.data??[]) as Subject[]);setSubjectState(r.error?"error":"ready")}}).catch(()=>{if(active)setSubjectState("error")});
+   fetchActivitiesPreview(3).then(r=>{if(active){setActivities((r.data??[]) as Activity[]);setActivityState(r.error?"error":"ready")}}).catch(()=>{if(active)setActivityState("error")});
+   return()=>{active=false;clearTimeout(fallback)};
+ },[]);
+ useEffect(()=>{if(!inspect)return;const resize=()=>setWidth(window.innerWidth);resize();window.addEventListener("resize",resize);return()=>window.removeEventListener("resize",resize)},[inspect]);
+ const resume=safeHttpsUrl(profile?.resume_url);
+ const total=subjects.reduce((n,s)=>n+(s.course_count??0),0);
+ const preview=firstSubjects.map(id=>subjects.find(s=>s.id===id)).filter((s):s is Subject=>!!s);
+ function scroll(id:string){document.getElementById(id)?.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})}
+ return <div className="ins-page"><div className="ins-wrap">
+ {profileState==="loading"?<Skeleton kind="home" label="Loading profile"/>:<section className="ins-hero" aria-label="Introduction">
+   <div><p className="ins-kicker">Portfolio / Sacramento, California</p><h1>Software beneath<br/>the <em>surface.</em></h1><p className="ins-mono">{profile?.full_name??"Kanageshwaran Dhakshinamoorthy"} / Computer Science graduate</p><p className="ins-lead">Backend development, databases and systems. Explore what I have built, how it works, and the evidence behind it.</p>
+   <div className="ins-actions"><button type="button" className="ins-primary" onClick={()=>scroll("request-lab")}>Run a request →</button><button type="button" aria-expanded={inspect} aria-controls="portfolio-inspector" onClick={()=>setInspect(v=>!v)}>{inspect?"Close inspection ×":"Inspect this page +"}</button></div>
+   <div className="ins-socials">{resume?<a href={resume} target="_blank" rel="noopener noreferrer">Résumé <ArrowUpRight size={13} aria-hidden/></a>:<Link to="/contact">Résumé &amp; contact <ArrowUpRight size={13} aria-hidden/></Link>}{socials.filter(x=>safeHttpsUrl(x.url)).map(x=><a key={x.id} href={safeHttpsUrl(x.url)} target="_blank" rel="noopener noreferrer">{x.label} <ArrowUpRight size={13} aria-hidden/></a>)}<Link to="/contact">Contact <ArrowUpRight size={13} aria-hidden/></Link></div>
+   <p className="ins-caption">Selected projects · original coursework · engineering notes</p></div><Architecture/>
+ </section>}
+ {inspect&&<section id="portfolio-inspector" className="ins-inspector"><p className="ins-kicker">Inspect this page / observed data</p><h2>How this page works.</h2><div className="ins-inspect-grid"><div><strong>Browser / observed state</strong><pre>{'React interface\nViewport: '+width+' CSS px\nProfile: '+profileState+'\nCatalog: '+(subjectState==="ready"?subjects.length+" subjects / "+total+" courses":subjectState)}</pre></div><div><strong>Architecture</strong><pre>Public portfolio → read-only Supabase API{"\n"}Isolated lab → validated HTTP API{"\n"}→ {import.meta.env.VITE_PORTFOLIO_PUBLIC_LAB==="1"?"PostgreSQL":"SQLite"} fictional data → bounded response</pre></div></div><p className="ins-caption">No credentials, raw server logs or private database records are exposed.</p></section>}
+ <InventoryLab/>
+ <section id="featured-work" className="ins-section" aria-labelledby="ins-featured-heading">
+  <div className="ins-rule">02 / Selected systems</div><h2 id="ins-featured-heading" className="ins-title">Evidence, not decoration.</h2><p className="ins-intro-copy">Three doors into my technical work: capstone evidence, image processing and relational databases.</p>
+  <div className="ins-exhibit-grid">{exhibits.slice(0,3).map((p,i)=><Link className="ins-exhibit" key={p.id} to={"/exhibit/"+p.id}><figure><img src={p.image} alt={p.alt} width="960" height="560" loading="lazy" decoding="async"/></figure><p className="ins-caption">{String(i+1).padStart(2,"0")} / {p.category}</p><h3>{p.title}</h3><p>{p.summary}</p><span className="ins-link">Enter exhibit →</span></Link>)}</div>
+ </section>
+ <section className="ins-section"><div className="ins-rule">03 / Field notes</div><div className="ins-archive-preview"><div><h2 className="ins-title">A broader education.</h2><p>Coursework from Sacramento State and American River College. The full collection stays available without overwhelming the engineering work.</p><Link className="ins-link" to="/academic-work">Explore the complete index →</Link>{subjectState==="ready"&&<p className="ins-mono">{subjects.length} subjects / {total} courses</p>}</div><div>{subjectState==="loading"?<Skeleton kind="list" label="Loading academic archive"/>:subjectState==="error"?<p role="status">Archive counts unavailable. <Link to="/academic-work">Browse the catalog.</Link></p>:<div className="ins-mini-index">{preview.map(s=><Link key={s.id} to={"/subject/"+s.id}>{s.name}<span>{s.course_count??0} ↗</span></Link>)}</div>}</div></div></section>
+ <section className="ins-section"><div className="ins-rule">04 / Creative practice</div><div className="ins-creative"><Link to="/exhibit/photography"><img src={exhibits[3].image} alt={exhibits[3].alt} width="960" height="560" loading="lazy" decoding="async"/></Link><div><div className="ins-kicker">Photography / original coursework</div><h2 className="ins-title">Light takes shape.</h2><p>Three collections. Film, digital imagery and studio lighting.</p><Link className="ins-link" to="/subject/art_photography">Explore the photography collection →</Link><div className="ins-activities">{activityState==="loading"?<Skeleton kind="list" label="Loading activities"/>:activities.map(a=><Link key={a.id} to={"/activities/"+a.id}><strong>{a.title}</strong>{a.description&&<span>{a.description}</span>}</Link>)}<Link to="/activities">All activities ↗</Link></div></div></div></section>
+ <section className="ins-section ins-cta"><div><p className="ins-kicker">Let's connect</p><h2 className="ins-title">See what I can bring to your team.</h2></div><Link className="ins-primary" to="/contact">Contact <ArrowUpRight size={13} aria-hidden/></Link></section>
+ </div></div>
 }

@@ -8,7 +8,7 @@ export function Navbar() {
   const trigger = useRef<HTMLButtonElement>(null);
   useEffect(() => { setOpen(false); }, [location.key]);
   const links = [
-    { href: "/#featured-work", label: "Selected work", active: location.pathname === "/" && location.hash === "#featured-work" },
+    { href: "/#featured-work", label: "Selected work", active: location.pathname.startsWith("/exhibit/") || location.pathname === "/" && location.hash === "#featured-work" },
     { href: "/academic-work", label: "Academic Work", active: ["/academic-work", "/subject/", "/course/"].some(path => location.pathname === path || location.pathname.startsWith(path) && path.endsWith("/")) },
     { href: "/about", label: "About", active: location.pathname === "/about" },
     { href: "/activities", label: "Activities", active: location.pathname === "/activities" || location.pathname.startsWith("/activities/") },

@@ -5,13 +5,16 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "dev": "vite"
+    "dev": "vite",
+    "dev:lab": "node scripts/preview-lab.mjs",
+    "test:lab": "node --test sandbox/inventory-server.test.mjs sandbox/public-lab.test.mjs"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
     "@mui/icons-material": "7.3.5",
     "@mui/material": "7.3.5",
+    "@neondatabase/serverless": "1.2.2",
     "@popperjs/core": "2.11.8",
     "@radix-ui/react-accordion": "1.2.3",
     "@radix-ui/react-alert-dialog": "1.1.6",
@@ -65,6 +68,7 @@
     "vaul": "1.1.2"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
     "@tailwindcss/vite": "4.3.5",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "4.7.0",
