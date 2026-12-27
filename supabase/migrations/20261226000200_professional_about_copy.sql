@@ -1,13 +1,14 @@
 -- Formalize the existing three public About sections without changing their story or order.
 -- Run through the normal database migration process after reviewing the pull request.
 -- This migration is idempotent and fails closed if any existing section differs.
+-- Canonicalize approved multiline text to LF; CRLF is an equivalent paragraph boundary.
 DO $migration$
 DECLARE
   section record;
   current_row record;
 BEGIN
   FOR section IN
-    SELECT * FROM (VALUES
+    SELECT id, old_title, new_title, sort_order, old_content, replace(new_content, chr(13)||chr(10), chr(10)) AS new_content FROM (VALUES
     ('5d66a10b-c915-4569-b4d6-9ea6cea306f6'::uuid, $copy$Who I Am$copy$, $copy$Professional Profile$copy$, 1, $copy$I am Kanageshwaran Dhakshinamoorthy, a Computer Science graduate with a strong interest in building reliable, well-structured software systems. My approach to technology is grounded in fundamentals, clarity, and long-term maintainability. I value writing code that is not only functional, but also readable, consistent, and easy to extend. Over time, I have learned that strong engineering practices matter just as much as technical knowledge, especially when projects grow in size and complexity. I am someone who prefers to understand how systems work beneath the surface rather than relying solely on abstractions. This has guided my academic path and the projects I choose to work on. I focus on developing a solid foundation in areas such as data structures, algorithms, databases, operating systems, and networking, because these skills remain relevant across technologies and domains. I am detail-oriented and disciplined in my work, paying close attention to structure, naming, and organization. I enjoy working in environments where learning is continuous and expectations are clear. Collaboration is important to me, and I make an effort to communicate clearly, document decisions, and contribute in ways that support the entire team. My goal is to continue growing as a professional engineer who can be trusted to design, build, and maintain software systems that are dependable, secure, and thoughtfully engineered.$copy$, $copy$I am Kanageshwaran Dhakshinamoorthy, a Computer Science graduate focused on developing reliable, well-structured software systems. My approach is grounded in sound technical fundamentals, clear design, and long-term maintainability. I value code that is readable, consistent, and extensible, and I recognize the importance of disciplined engineering practices as systems grow in complexity.
 
 My academic studies and project work have been guided by an interest in understanding how systems operate beyond their abstractions. I have developed a foundation in data structures, algorithms, databases, operating systems, and networking. I approach my work with attention to detail, organization, and accountability, while valuing clear communication, documentation, and collaboration. My professional goal is to contribute to the development of dependable, secure, and maintainable software systems while continuing to strengthen my technical capabilities.$copy$),
@@ -34,7 +35,7 @@ Team-based projects strengthened my appreciation for communication, accountabili
           AND current_row.content IS NOT DISTINCT FROM section.old_content)
          OR
          (current_row.title IS NOT DISTINCT FROM section.new_title
-          AND current_row.content IS NOT DISTINCT FROM section.new_content)
+          AND replace(current_row.content, chr(13)||chr(10), chr(10)) IS NOT DISTINCT FROM section.new_content)
        ) THEN
       RAISE EXCEPTION 'About section % is missing or differs from the reviewed baseline', section.id;
     END IF;
