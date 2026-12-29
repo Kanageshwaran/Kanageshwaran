@@ -52,3 +52,32 @@ test('persistent rate cap and missing configuration fail closed',async()=>{
   const r=await makePublicHandler({enabled:false})(new Request(origin+'/api/portfolio-lab'));assert.equal(r.status,503);
  }finally{await db.close()}
 });
+
+test('admission guard rejects malformed, cross-site and unauthorized requests before executing the database',async()=>{
+ let calls=0;
+ const handler=makePublicHandler({execute:async()=>{calls++;throw Error('must not execute')},origins:[origin],ipSecret:'a'.repeat(64)});
+ const valid={'content-type':'application/json',origin,'x-forwarded-for':ip};
+ const request=(body,headers={},method='POST',path='/api/portfolio-lab')=>handler(new Request(origin+path,{method,headers:{...valid,...headers},...(method==='POST'?{body}: {})}));
+ for(const [body,headers,status] of [
+  ['{',{},400],['[]',{},400],['{"action":"state","role":"admin"}',{},400],
+  ['{"action":"request","itemId":"mic","quantity":"1"}',{},400],
+  ['{"action":"approve","requestId":"not-a-uuid"}',{},400],
+  ['{"action":"state"}',{'sec-fetch-site':'cross-site'},403],
+  ['{"action":"state"}',{'origin':'null'},403],
+  ['{"action":"reset"}',{cookie:'__Host-portfolio_lab='+'a'.repeat(64)+'; __Host-portfolio_lab='+'b'.repeat(64)},401],
+ ]) assert.equal((await request(body,headers)).status,status);
+ assert.equal((await request(undefined,{},'GET')).status,405);
+ assert.equal((await request('{"action":"state"}',{},'POST','/api/portfolio-lab?extra=1')).status,404);
+ assert.equal(calls,0);
+});
+test('public response contract blocks unexpected database content and strips extra fields',async()=>{
+ const item=(id,name,available)=>({id,name,available,internal:'NEVER_RETURN'});
+ const good={status:200,newSession:true,items:[item('mic','Wireless microphone',4),item('camera','Demo camera',2),item('tripod','Tripod',0)],request:null,trace:{steps:['interface','validate','store','respond'],message:'Read your isolated PostgreSQL records.',internal:'NEVER_RETURN'},internal:'NEVER_RETURN'};
+ let value=good;
+ const handler=makePublicHandler({execute:async()=>value,origins:[origin],ipSecret:'a'.repeat(64)});
+ const call=()=>handler(new Request(origin+'/api/portfolio-lab',{method:'POST',headers:{'content-type':'application/json',origin,'x-forwarded-for':ip},body:'{"action":"state"}'}));
+ let r=await call();assert.equal(r.status,200);assert.doesNotMatch(await r.text(),/NEVER_RETURN/);
+ value={...good,items:[...good.items.slice(0,2),item('tripod','unexpected private data',0)]};
+ r=await call();assert.equal(r.status,503);assert.doesNotMatch(await r.text(),/unexpected private data/);
+ value={status:400,error:'private database details'};r=await call();assert.equal(r.status,400);assert.doesNotMatch(await r.text(),/private database details/);
+});

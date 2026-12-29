@@ -72,7 +72,7 @@ export function CoursePage() {
       if (!mounted) return;
 
       if (courseRes.error) {
-        setErrorMsg(courseRes.error.message);
+        setErrorMsg("The requested course could not be loaded.");
         setCourse(null);
         setParentSubject(null);
         setAssignments([]);
@@ -105,7 +105,7 @@ export function CoursePage() {
       if (!mounted) return;
 
       if (assignRes.error) {
-        setErrorMsg(assignRes.error.message);
+        setErrorMsg("Assignments are temporarily unavailable.");
         setAssignments([]);
         setLoading(false);
         return;
@@ -115,7 +115,12 @@ export function CoursePage() {
       setLoading(false);
     }
 
-    load();
+    load().catch(() => {
+      if (mounted) {
+        setErrorMsg("Course information is temporarily unavailable.");
+        setLoading(false);
+      }
+    });
     return () => {
       mounted = false;
     };
