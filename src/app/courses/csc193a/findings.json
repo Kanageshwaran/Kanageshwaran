@@ -30,5 +30,9 @@
   {
     "title": "Native storage and browser storage differ",
     "detail": "hw10/helper.txt gives a small AsyncStorage example and discusses notification preferences. The showcase uses a separate browser localStorage key with explicit save/restore controls. It illustrates persistence without claiming to run AsyncStorage or synchronize to Supabase."
+  },
+  {
+    "title": "Security-hardened archive teaching servers",
+    "detail": "The current AJAX Pets development server uses exact asset routes and an in-memory local rate-limit bucket, with a localhost-only listener. The greeting endpoint returns escaped JSON with nosniff and validates bounded string inputs. Historical source is retained in Git history; the browser replays do not execute these servers."
   }
 ]

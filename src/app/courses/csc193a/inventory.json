@@ -6817,18 +6817,18 @@
     "bytes": 52,
     "sha256": "f3dee37c3a5a1214c8b6bb2099697560d7c8d8be6e21cbb0d60920d7083cdb6c",
     "group": "hw7",
-    "role": "Dependency manifest",
+    "role": "Dependency manifest / hardened revision",
     "duplicateOf": null,
-    "summary": "Dependency manifest associated with hw7."
+    "summary": "Security-hardened archive dependency manifest: the official rate-limiter dependency and lockfile are new; original manifest bytes remain in Git history. Inventory size and hash refer to the original ingestion."
   },
   {
     "path": "hw7/ajaxpets-solution/ajaxpets/server.cjs",
     "bytes": 2373,
     "sha256": "d7244c7043f79a2cf74e9defaf2d0faaca67749a157249b02e39e666c0ee7c5b",
     "group": "hw7",
-    "role": "Course code",
+    "role": "Course code / hardened revision",
     "duplicateOf": null,
-    "summary": "Saved editable exercise source; reviewed individually in the code viewer."
+    "summary": "Security-hardened supplied reference: exact public file routes, fixed local rate limit and localhost-only listener. The original supplied exercise bytes remain in Git history; individual authorship is not inferred. Inventory size and hash refer to the original ingestion."
   },
   {
     "path": "hw8/Intro to Databases.pptx",
@@ -6880,9 +6880,9 @@
     "bytes": 1333,
     "sha256": "90e6725b4bcb5e9eada9683012b4e4a62d318ebc8810ecf3c8631ab0a39c06e1",
     "group": "hw8",
-    "role": "Course code",
+    "role": "Course code / hardened revision",
     "duplicateOf": null,
-    "summary": "Saved editable exercise source; reviewed individually in the code viewer."
+    "summary": "Security-hardened greeting endpoint: bounded string inputs, escaped application/json response and nosniff header. The original coursework source remains in Git history; the circle exercise behavior is retained. Inventory size and hash refer to the original ingestion."
   },
   {
     "path": "hw8/node_modules/.package-lock.json",

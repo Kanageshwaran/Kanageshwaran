@@ -91,13 +91,13 @@
   },
   {
     "name": "activity20.cpp",
-    "status": "syntax check passed",
-    "code": "#include<iostream>\r\n#include<iomanip>\r\nusing namespace std;\r\nint sumOfNum(char serialNum[]);\r\n\r\nint main()\r\n{\r\n    char serialNum[25]={0};\r\n    int total=0;\r\n    cout<<\"Enter a series of digits with no spaces between them :\";\r\n    cin >>serialNum;\r\n\r\n    total = sumOfNum(serialNum);\r\n    cout << total;\r\n    return 0;\r\n\r\n}\r\nint sumOfNum(char serialNum[])\r\n{\r\n    int len = 0 ,num[25],sum = 0 ;;\r\n    for(int i =0;serialNum[i] != '\\0' && i < 25;i++)\r\n        len++;\r\n\r\n     for(int i=0;i<= (len-1) ;i++){\r\n        if(isdigit(serialNum[i]))\r\n        {\r\n        num[i] = static_cast<int>(serialNum[i])-48;\r\n        sum += num[i];\r\n        }\r\n     }\r\n     return sum;\r\n}\r\n",
+    "status": "Security-hardened revision; prior archived source remains in Git history",
+    "code": "// Security-hardened coursework revision. Original bytes remain in Git history.\n#include <cctype>\n#include <iostream>\n#include <string>\n\nconstexpr std::size_t maxTokenLength = 24;\nint sumOfNum(const std::string& serialNum);\n\nint main()\n{\n    std::string serialNum;\n    serialNum.reserve(maxTokenLength);\n    char ch;\n    std::cout << \"Enter a series of digits with no spaces between them :\";\n\n    // Read one character at a time, preserving token-based input while\n    // refusing a token that exceeds the original 24-character capacity.\n    while (std::cin.get(ch)) {\n        const unsigned char byte = static_cast<unsigned char>(ch);\n        if (std::isspace(byte)) {\n            if (!serialNum.empty()) break;\n            continue;\n        }\n        if (serialNum.size() == maxTokenLength || byte < 0x21 || byte > 0x7e) {\n            std::cerr << \"Error: enter 1-24 printable ASCII characters without spaces.\\n\";\n            return 1;\n        }\n        serialNum.push_back(ch);\n    }\n    if (std::cin.bad() || serialNum.empty()) {\n        std::cerr << \"Error: an input token is required.\\n\";\n        return 1;\n    }\n    std::cout << sumOfNum(serialNum);\n    return 0;\n}\n\nint sumOfNum(const std::string& serialNum)\n{\n    int sum = 0;\n    for (char ch : serialNum) {\n        if (ch >= '0' && ch <= '9') sum += ch - '0';\n    }\n    return sum;\n}\n",
     "functions": [
       "main",
       "sumOfNum"
     ],
-    "summary": "Sums digit characters in an input token, ignoring non-digits. Original sample A12b3 verified as 6."
+    "summary": "Sums digit characters in an input token, ignoring non-digits. The reviewed revision bounds input at 24 printable ASCII characters and rejects missing or oversized input. The historical sample A12b3 sums to 6."
   },
   {
     "name": "activity21.cpp",
