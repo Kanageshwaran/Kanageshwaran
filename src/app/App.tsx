@@ -55,6 +55,8 @@ const Csc163 = lazy(() => import("./courses/csc163/Csc163").then(module => ({ de
 const Csc192 = lazy(() => import("./courses/csc192/Csc192").then(module => ({ default: module.Csc192 })));
 
 const Csc193a = lazy(() => import("./courses/csc193a/Csc193a").then(module => ({ default: module.Csc193a })));
+const CapstoneCourse = lazy(() => import("./courses/capstone/CapstoneRoutes").then(module => ({ default: module.CapstoneCourse })));
+const SolCapstone = lazy(() => import("./courses/capstone/CapstoneRoutes").then(module => ({ default: module.SolCapstone })));
 
 const Stat300 = lazy(() => import("./courses/stat300/Stat300").then(module => ({ default: module.Stat300 })));
 
@@ -116,7 +118,7 @@ function AppShell() {
   const progress=useRef<HTMLDivElement>(null);
   useEffect(()=>{let frame=0;const update=()=>{frame=0;const total=document.documentElement.scrollHeight-window.innerHeight;const ratio=total>0?Math.max(0,Math.min(1,window.scrollY/total)):0;if(progress.current)progress.current.style.transform="scaleX("+ratio+")"};const queue=()=>{if(!frame)frame=requestAnimationFrame(update)};window.addEventListener("scroll",queue,{passive:true});window.addEventListener("resize",queue);const resize=typeof ResizeObserver==="function"?new ResizeObserver(queue):null;resize?.observe(document.body);queue();return()=>{window.removeEventListener("scroll",queue);window.removeEventListener("resize",queue);resize?.disconnect();if(frame)cancelAnimationFrame(frame)}},[]);
   useEffect(()=>{
-    const pageNames: Record<string,string> = {"/about":"About","/academic-work":"Academic archive","/activities":"Activities","/contact":"Contact","/privacy":"Privacy","/settings":"Settings"};
+    const pageNames: Record<string,string> = {"/about":"About","/academic-work":"Academic archive","/activities":"Activities","/contact":"Contact","/privacy":"Privacy","/settings":"Settings","/project/sol":"SOL capstone"};
     const part=location.pathname.split("/").filter(Boolean);
     const section=pageNames[location.pathname] ?? (part[0]==="course" ? part[1]?.toUpperCase() : part[0]==="subject" ? part[1]?.replace(/_/g," ") : part[0]==="activities" ? "Activity" : "");
     document.title=(section?section+" | ":"")+"Kanageshwaran Dhakshinamoorthy | Portfolio";
@@ -256,6 +258,9 @@ function AppShell() {
           <Route path="/course/artnm328/assignment/:assignmentSlug" element={<Artnm328 />} />
           <Route path="/course/artph360" element={<Artph360 />} />
           <Route path="/course/artph360/assignment/:assignmentSlug" element={<Artph360 />} />
+          <Route path="/course/csc190" element={<CapstoneCourse key="csc190" phase="csc190" />} />
+          <Route path="/course/csc191" element={<CapstoneCourse key="csc191" phase="csc191" />} />
+          <Route path="/project/sol" element={<SolCapstone />} />
           <Route path="/course/:courseId" element={<CoursePage />} />
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:activityId" element={<ActivityPage />} />
