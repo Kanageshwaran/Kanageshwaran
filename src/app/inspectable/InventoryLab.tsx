@@ -13,7 +13,7 @@ const service=publicLab?"public PostgreSQL sandbox":"local SQLite demo";
 export function InventoryLab(){
  const [items,setItems]=useState<Item[]>([]),[request,setRequest]=useState<RequestRow|null>(null),[item,setItem]=useState("mic"),[qty,setQty]=useState("1");
  const [resetConfirm,setResetConfirm]=useState(false),[pendingAction,setPendingAction]=useState("");
- const [loading,setLoading]=useState(local),[error,setError]=useState(""),[trace,setTrace]=useState<Trace|null>(null),[ready,setReady]=useState(false);
+ const [loading,setLoading]=useState(false),[error,setError]=useState(""),[trace,setTrace]=useState<Trace|null>(null),[ready,setReady]=useState(false);
  const working=useRef(false),active=useRef(true),abort=useRef<AbortController|null>(null);
  async function call(path:string,method="GET",body?:object){
   if(!enabled||working.current)return;
@@ -35,7 +35,7 @@ export function InventoryLab(){
   }catch{if(active.current&&abort.current===controller){setError("The isolated demo service is unavailable. Please retry.");setReady(false);setTrace(null)}}
   finally{clearTimeout(timeout);if(abort.current===controller){working.current=false;if(active.current){setLoading(false);setPendingAction("")}}}
  }
- useEffect(()=>{active.current=true;if(local&&!publicLab)call("/state");return()=>{active.current=false;abort.current?.abort();working.current=false;abort.current=null}},[]);
+ useEffect(()=>{active.current=true;return()=>{active.current=false;abort.current?.abort();working.current=false;abort.current=null}},[]);
  const quantity=Number(qty);
  const quantityValid=qty.trim()!==""&&Number.isInteger(quantity)&&quantity>=1&&quantity<=8;
  const available=items.find(x=>x.id===item)?.available;

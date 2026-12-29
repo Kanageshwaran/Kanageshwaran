@@ -1,0 +1,23 @@
+.portfolio-notice{
+  position:fixed;z-index:1000;right:clamp(.75rem,3vw,2rem);bottom:clamp(.75rem,3vw,2rem);
+  width:min(29rem,calc(100% - 1.5rem));max-height:calc(100dvh - 1.5rem);overflow:auto;
+  padding:1.3rem;border:1px solid var(--ex-edge,#607893);border-radius:1.1rem;
+  color:var(--ex-on,#f5f5f0);background:var(--ex-bg,#101b2b);
+  background:linear-gradient(135deg,var(--ex-bg,#101b2b),color-mix(in srgb,var(--ex-bg,#101b2b) 85%,var(--ex-glow,#304f82)));
+  box-shadow:0 18px 65px #0007;line-height:1.45;
+}
+.portfolio-notice-top{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.portfolio-notice-top p{margin:0;font:600 .67rem/1.45 ui-monospace,monospace;letter-spacing:.12em;color:var(--ex-accent,#a9c5ff)}
+.portfolio-notice h2{font-size:clamp(1.45rem,4vw,1.85rem);font-weight:650;line-height:1.15;margin:.45rem 0 1rem;letter-spacing:-.035em}
+.portfolio-notice section{border-top:1px solid var(--ex-edge,#607893);padding:.85rem 0 .75rem}
+.portfolio-notice h3{display:flex;align-items:center;gap:.5rem;font-size:.91rem;font-weight:650;margin:0 0 .35rem;color:var(--ex-accent,#a9c5ff)}
+.portfolio-notice section p,.portfolio-notice-fine{font-size:.83rem;color:var(--ex-dim,#c5d1e5);margin:0;line-height:1.5}
+.portfolio-notice-badge{display:inline-flex;margin-top:.55rem;border:1px solid var(--ex-edge,#607893);padding:.25rem .5rem;border-radius:.4rem;color:var(--ex-on,#f5f5f0);font-size:.7rem}
+.portfolio-notice-actions{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap;margin-top:.5rem}
+.portfolio-notice-actions a{font-size:.82rem;text-decoration:underline;text-underline-offset:.25em;color:var(--ex-accent,#a9c5ff)}
+.portfolio-notice-action,.portfolio-notice-close{cursor:pointer;border:1px solid var(--ex-accent,#a9c5ff);border-radius:.5rem;padding:.7rem 1.1rem;font-weight:650;color:var(--ex-bg,#101b2b);background:var(--ex-accent,#a9c5ff);min-height:44px}
+.portfolio-notice-close{display:grid;place-items:center;min-width:44px;padding:.35rem;background:transparent;color:var(--ex-on,#f5f5f0)}
+.portfolio-notice :is(button,a):focus-visible,.portfolio-notice h2:focus-visible{outline:2px solid var(--ex-on,#f5f5f0);outline-offset:3px}
+.portfolio-notice-fine{margin-top:.75rem;font-size:.72rem}
+@media(max-width:480px){.portfolio-notice{left:.75rem;right:.75rem;width:auto;padding:1rem;max-height:calc(100dvh - 1.5rem)}.portfolio-notice h2{margin-bottom:.65rem}.portfolio-notice section{padding:.65rem 0}.portfolio-notice section p{font-size:.78rem}}
+@media(prefers-reduced-motion:no-preference){.portfolio-notice{animation:portfolio-notice-in .2s ease-out}@keyframes portfolio-notice-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
