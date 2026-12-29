@@ -1,10 +1,11 @@
-import { lazy, Suspense, useEffect, useRef } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { portfolioTone } from "./portfolioTheme.mjs";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
+import { PrivacyNotices, initialNotice, type NoticeKind } from "./components/PrivacyNotices";
 
 import { Homepage } from "./pages/Homepage";
 import { AboutPage } from "./pages/AboutPage";
@@ -115,6 +116,7 @@ function NotFound() {
 
 function AppShell() {
   const location = useLocation();
+  const [notice, setNotice] = useState<NoticeKind|null>(initialNotice);
   const previousPath=useRef(location.pathname);
   const progress=useRef<HTMLDivElement>(null);
   useEffect(()=>{let frame=0;const update=()=>{frame=0;const total=document.documentElement.scrollHeight-window.innerHeight;const ratio=total>0?Math.max(0,Math.min(1,window.scrollY/total)):0;if(progress.current)progress.current.style.transform="scaleX("+ratio+")"};const queue=()=>{if(!frame)frame=requestAnimationFrame(update)};window.addEventListener("scroll",queue,{passive:true});window.addEventListener("resize",queue);const resize=typeof ResizeObserver==="function"?new ResizeObserver(queue):null;resize?.observe(document.body);queue();return()=>{window.removeEventListener("scroll",queue);window.removeEventListener("resize",queue);resize?.disconnect();if(frame)cancelAnimationFrame(frame)}},[]);
@@ -273,7 +275,8 @@ function AppShell() {
         </Routes>
         </Suspense>
       </main>
-      <Footer />
+      <Footer onNotice={setNotice} />
+      <PrivacyNotices kind={notice} onClose={()=>setNotice(null)} />
     </div>
   );
 }
