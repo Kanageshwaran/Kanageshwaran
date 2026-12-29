@@ -18,6 +18,10 @@ jobs:
       - run: npm ci
       - run: node --test src/lib/publicUrl.test.mjs src/app/inspectable/architectureScene.test.mjs src/app/courses/capstone/inventory-model.test.mjs src/app/courses/capstone/capstone-migration.test.mjs
       - run: npm run test:lab
+      - run: npm ci --prefix src/app/courses/csc193a/originals/hw7/ajaxpets-solution/ajaxpets --ignore-scripts --no-audit --no-fund
+      - run: npm audit --prefix src/app/courses/csc193a/originals/hw7/ajaxpets-solution/ajaxpets --package-lock-only --audit-level=moderate
+      - run: NODE_PATH="$PWD/src/app/courses/csc193a/originals/hw7/ajaxpets-solution/ajaxpets/node_modules" node --test scripts/archive-security.test.cjs
+      - run: python3 scripts/test-archive-input.py
       - run: python3 scripts/check-image-metadata.py
       - run: npm audit --audit-level=moderate
       - run: npm run build

@@ -1,5 +1,5 @@
 {
-  "scope": "Original saved JavaScript executed in bounded Node VM contexts with DOM and Express request/response test doubles. No real HTTP server, installed archived dependencies, Expo runtime, original Jest suite or live Supabase is used. Circle JSON checks serialize through JSON.stringify/parse. SOL models are new reference behavior, not execution of absent app source.",
+  "scope": "Original saved JavaScript executed in bounded Node VM contexts with DOM and Express request/response test doubles. No real HTTP server, installed archived dependencies, Expo runtime, original Jest suite or live Supabase is used. Circle JSON checks serialize through JSON.stringify/parse. SOL models are new reference behavior, not execution of absent app source. These are historical original-source checks before the later archive security repairs. The current hardened files have separate loopback and native input regression tests.",
   "checks": [
     {
       "name": "Fancify HTML points to a missing differently spelled JS filename",
