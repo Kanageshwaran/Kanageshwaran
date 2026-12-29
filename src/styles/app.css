@@ -54,3 +54,17 @@ html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
 
 .portfolio-local-lab{background:#192322;color:#f4f1e8;padding:6px clamp(18px,4vw,46px);font:11px/1.35 "Courier New",monospace;letter-spacing:.04em;text-align:center}
+
+/* Shared shell: purposeful feedback, readable labels and one accent. */
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+.app-background { min-height:100vh; min-height:100svh; }
+.portfolio-nav-links .portfolio-theme-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;background:none;border:1px solid transparent;color:var(--shell-muted);cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.portfolio-theme-toggle:hover,.portfolio-theme-toggle[aria-pressed=true]{border-color:var(--shell-border);color:var(--shell-accent)}
+.portfolio-theme-toggle span{display:none}
+.portfolio-nav :is(a,button):focus-visible,.portfolio-footer :is(a,button):focus-visible{outline-color:var(--shell-accent)}
+.portfolio-nav-links a,.portfolio-footer-links a,.portfolio-footer-links button{font-weight:600}
+.portfolio-skip{background:#1e4bc9;color:white}
+@media(max-width:900px){.portfolio-nav-links .portfolio-theme-toggle{justify-content:flex-start;padding:9px 12px;gap:8px;border:0;font-family:"Courier New",monospace;font-size:.79rem;font-weight:600;text-transform:uppercase}.portfolio-theme-toggle span{display:inline}}
+
+@media(max-width:360px){.portfolio-nav-inner{padding-inline:12px;gap:7px}.portfolio-brand{gap:7px}.portfolio-brand-text span{white-space:nowrap}.portfolio-menu{padding-inline:8px}}
