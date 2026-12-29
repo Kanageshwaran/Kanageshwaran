@@ -166,7 +166,7 @@ export function CoursePage() {
         )}
 
         {/* Course Header */}
-        <div className="mb-12">
+        <div className="mb-12 portfolio-course-heading">
           <h1 className="mb-4">{course?.name ?? ""}</h1>
           {course?.description && (
             <p className="text-muted-foreground text-lg mb-6">

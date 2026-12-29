@@ -1,0 +1,165 @@
+/* Portfolio exhibition / shared palette. The home reel retains its own approved color values.
+   Route tones provide a consistent transition, while original workbenches keep functional colors. */
+.portfolio-shell[data-portfolio-tone]{
+ --ex-bg:#101b2b;--ex-glow:#304f82;--ex-accent:#a9c5ff;--ex-on:#f5f5f0;--ex-dim:#c5d1e5;--ex-edge:#607893;
+ --ex-paper:#edf1f6;--ex-surface:#fbfcff;--ex-paper2:#dfe6ef;--ex-ink:#17283c;--ex-muted:#4c5e72;--ex-line:#b5c5d6;--ex-link:#254d90;--ex-soft:#dce7f9;
+}
+.portfolio-shell[data-portfolio-tone="mint"]{
+ --ex-bg:#0b1b25;--ex-glow:#214941;--ex-accent:#a1f6d9;--ex-dim:#bcded7;--ex-edge:#517b76;
+ --ex-paper:#eef3f1;--ex-surface:#f9fcfa;--ex-paper2:#dae9e3;--ex-ink:#183c36;--ex-muted:#465f59;--ex-line:#b3cec3;--ex-link:#17624e;--ex-soft:#d4e9df;
+}
+.portfolio-shell[data-portfolio-tone="amber"]{
+ --ex-bg:#20190e;--ex-glow:#765021;--ex-accent:#ffdc99;--ex-dim:#e7d5b7;--ex-edge:#94784e;
+ --ex-paper:#f5f0e7;--ex-surface:#fffcf6;--ex-paper2:#ebe1d0;--ex-ink:#43301a;--ex-muted:#695844;--ex-line:#d1c1a8;--ex-link:#805117;--ex-soft:#f0e4cc;
+}
+.portfolio-shell[data-portfolio-tone="violet"]{
+ --ex-bg:#19182b;--ex-glow:#433e77;--ex-accent:#c9bfff;--ex-dim:#d5d2ea;--ex-edge:#7770a0;
+ --ex-paper:#f0eff6;--ex-surface:#fcfbff;--ex-paper2:#e3e0ef;--ex-ink:#30294e;--ex-muted:#605b78;--ex-line:#c9c2db;--ex-link:#514482;--ex-soft:#e6e0fa;
+}
+.portfolio-shell[data-portfolio-tone]{--portfolio-rail-bg:var(--ex-bg);--portfolio-rail-ink:var(--ex-on);--portfolio-rail-accent:var(--ex-accent);--portfolio-rail-line:var(--ex-edge);background:var(--ex-paper);color:var(--ex-ink)}
+.dark .portfolio-shell[data-portfolio-tone]{--ex-paper:color-mix(in srgb,var(--ex-bg) 89%,#708096);--ex-surface:color-mix(in srgb,var(--ex-bg) 80%,#8090a0);--ex-paper2:color-mix(in srgb,var(--ex-bg) 72%,#8a9aad);--ex-ink:var(--ex-on);--ex-muted:var(--ex-dim);--ex-line:var(--ex-edge);--ex-link:var(--ex-accent);--ex-soft:color-mix(in srgb,var(--ex-glow) 60%,var(--ex-bg))}
+.portfolio-shell[data-portfolio-tone] .portfolio-nav,.portfolio-shell[data-portfolio-tone] .portfolio-footer{
+ --shell-bg:var(--ex-bg);--shell-text:var(--ex-on);--shell-muted:var(--ex-dim);--shell-border:var(--ex-edge);--shell-accent:var(--ex-accent);
+ background:var(--shell-bg);color:var(--shell-text);border-color:var(--shell-border);
+}
+.portfolio-shell[data-portfolio-tone] .portfolio-nav{background:color-mix(in srgb,var(--ex-bg) 96%,var(--ex-glow))}
+.portfolio-shell[data-portfolio-tone] .portfolio-monogram{background:color-mix(in srgb,var(--ex-accent) 11%,transparent);border-color:var(--ex-edge);color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .portfolio-nav-links a[aria-current=page]{text-decoration-color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .portfolio-scroll-progress>div{background:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .portfolio-chapter-rail{
+ background:linear-gradient(100deg,var(--ex-bg),color-mix(in srgb,var(--ex-glow) 45%,var(--ex-bg)));
+ border-top:1px solid var(--ex-edge);border-bottom:1px solid var(--ex-edge)
+}
+.portfolio-shell[data-portfolio-tone] .portfolio-chapter-tag{color:var(--ex-dim)}
+.portfolio-shell[data-portfolio-tone] .portfolio-footer{background:linear-gradient(110deg,var(--ex-bg),color-mix(in srgb,var(--ex-glow) 30%,var(--ex-bg)))}
+.portfolio-shell[data-portfolio-tone] :is(.ins-page,.ins-loading-shell){
+ --paper:var(--ex-paper);--surface:var(--ex-surface);--paper2:var(--ex-paper2);--ink:var(--ex-ink);--muted:var(--ex-muted);--line:var(--ex-line);
+ --blue:var(--ex-link);--blue-on:var(--ex-surface);--blue-soft:var(--ex-soft);--dark-panel:var(--ex-bg);--panel-text:var(--ex-on);--skel:var(--ex-paper2);
+ background:var(--paper);color:var(--ink)
+}
+.dark .portfolio-shell[data-portfolio-tone] :is(.ins-page,.ins-loading-shell){--blue-on:var(--ex-bg)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head,
+.portfolio-shell[data-portfolio-tone] .portfolio-course-heading{
+ position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 90% 22%,var(--ex-glow),var(--ex-bg) 76%);color:var(--ex-on);border:1px solid var(--ex-edge);
+ border-radius:2px;padding:clamp(24px,4vw,52px);box-shadow:0 18px 42px color-mix(in srgb,var(--ex-bg) 12%,transparent)
+}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head::after,.portfolio-shell[data-portfolio-tone] .portfolio-course-heading::after{
+ content:"";position:absolute;pointer-events:none;z-index:-1;border:1px solid color-mix(in srgb,var(--ex-accent) 25%,transparent);width:clamp(170px,29vw,390px);aspect-ratio:1;right:-10%;top:-52%;border-radius:50%;box-shadow:0 0 0 24px color-mix(in srgb,var(--ex-accent) 4%,transparent),0 0 0 55px color-mix(in srgb,var(--ex-accent) 3%,transparent)
+}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head h1,.portfolio-shell[data-portfolio-tone] .portfolio-course-heading h1{color:var(--ex-on);font:500 clamp(39px,5vw,75px)/1.01 Arial,Helvetica,sans-serif;letter-spacing:-.06em}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head p:not(.ins-kicker),.portfolio-shell[data-portfolio-tone] .portfolio-course-heading p{color:var(--ex-dim)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head .ins-kicker,.portfolio-shell[data-portfolio-tone] .ins-page .ins-head-count strong,.portfolio-shell[data-portfolio-tone] .ins-page .ins-count{color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head :is(.ins-head-count,.ins-count){border-color:var(--ex-edge)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head .ins-head-count span{color:var(--ex-dim)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head a:not(.ins-primary){color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head .ins-primary{background:var(--ex-on);color:var(--ex-bg);border-color:var(--ex-on)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a{background:radial-gradient(ellipse at top right,var(--ex-glow),var(--ex-bg));border:1px solid var(--ex-edge);color:var(--ex-on)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a .ins-caption{color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a:hover{border-color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-rule{color:var(--ex-link);border-color:var(--ex-line)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-longform article h2{color:var(--ex-ink)}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-catalog-row:hover,.portfolio-shell[data-portfolio-tone] .ins-page .ins-course:hover{background:color-mix(in srgb,var(--ex-soft) 55%,transparent)}
+/* Every course/assignment gets the common chapter band, plus a subtle palette
+   border and tinted artwork surround where a native exhibit masthead exists.
+   Do not recolor lab controls, charts, code or gallery photographs. */
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"] :is(article,section)>header:is([class$="-hero"],[class$="-masthead"],[class$="-lab-header"],[class$="-chapterhead"],[class$="-casehead"],[class$="-labhead"],[class$="-stationhead"],[class$="-article-header"],[class$="-page-header"],[class$="-page-heading"],[class$="-panelhead"],.d311-title),
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"] :is(article[class^="c300"],article[class^="c310"],article[class^="c360"],article[class^="c401"],article[class^="c430"],article[class^="c440"])>header{
+ border-top:3px solid var(--ex-link);background-image:linear-gradient(140deg,color-mix(in srgb,var(--ex-glow) 8%,transparent),transparent 62%);border-radius:4px
+}
+/* These four case studies connect directly to their featured hero palettes.
+   Restrict light foregrounds to the introduction copy; embedded diagrams keep their own semantics. */
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero,.sol-hero){background:radial-gradient(ellipse at 88% 22%,var(--ex-glow),var(--ex-bg) 78%);border:1px solid var(--ex-edge);color:var(--ex-on);padding:clamp(20px,3.8vw,44px);border-radius:4px}
+.portfolio-shell[data-portfolio-tone] .sol-hero{padding:0}
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero)>div:first-child :is(h1,h2),.portfolio-shell[data-portfolio-tone] .sol-hero-text h1{color:var(--ex-on)}
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero)>div:first-child h1 em{color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero)>div:first-child>p,.portfolio-shell[data-portfolio-tone] .sol-hero-text>p{color:var(--ex-dim)}
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero)>div:first-child>p:first-child,.portfolio-shell[data-portfolio-tone] .sol-hero .sol-eyebrow{color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero)>div:first-child a:not([class]){color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] :is(.j133-hero .j133-run,.gpu163-hero .gpu163-primary,.sim148-hero .sim148-primary){color:var(--ex-bg);background:var(--ex-on);border-color:var(--ex-on)}
+.portfolio-shell[data-portfolio-tone] .portfolio-course-heading{margin-bottom:32px}
+@media(max-width:690px){
+ .portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head,.portfolio-shell[data-portfolio-tone] .portfolio-course-heading{padding:22px 18px}
+ .portfolio-shell[data-portfolio-tone] .ins-page .ins-subject-head h1,.portfolio-shell[data-portfolio-tone] .portfolio-course-heading h1{font-size:clamp(35px,9.3vw,55px)}
+ .portfolio-shell[data-portfolio-tone] :is(.j133-hero,.gpu163-hero,.sim148-hero){padding:18px}
+}
+@media(prefers-reduced-motion:no-preference){.portfolio-shell[data-portfolio-tone] .portfolio-chapter-rail,.portfolio-shell[data-portfolio-tone] .portfolio-nav{transition:background-color .25s ease,color .2s ease,border-color .2s ease}}
+
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip[data-feature-count="4"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a[data-feature-tone="navy"]{--ex-bg:#101b2b;--ex-glow:#304f82;--ex-accent:#a9c5ff;--ex-edge:#607893}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a[data-feature-tone="mint"]{--ex-bg:#0b1b25;--ex-glow:#214941;--ex-accent:#a1f6d9;--ex-edge:#517b76}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a[data-feature-tone="amber"]{--ex-bg:#20190e;--ex-glow:#765021;--ex-accent:#ffdc99;--ex-edge:#94784e}
+.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip a[data-feature-tone="violet"]{--ex-bg:#19182b;--ex-glow:#433e77;--ex-accent:#c9bfff;--ex-edge:#7770a0}
+@media(max-width:1100px){.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip[data-feature-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip[data-feature-count="4"] a:first-child{grid-column:auto}}
+@media(max-width:650px){.portfolio-shell[data-portfolio-tone] .ins-page .ins-feature-strip[data-feature-count="4"]{grid-template-columns:1fr}}
+/* Carry the exhibition palette into all course frames. A fixed pale surface is
+   used for native light workbenches, even in the dark shell, because some
+   original diagrams use hard-coded dark text. Preserve those contrasts. */
+.portfolio-shell[data-portfolio-tone="navy"]{--ex-native-paper:#f1f4f9}
+.portfolio-shell[data-portfolio-tone="mint"]{--ex-native-paper:#f0f6f2}
+.portfolio-shell[data-portfolio-tone="amber"]{--ex-native-paper:#f8f2e8}
+.portfolio-shell[data-portfolio-tone="violet"]{--ex-native-paper:#f3f1f9}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:not(.sol-course,.j133,.m401,.m420,.photo-editorial,.imagery-editorial,.studio-editorial,.s130,.c60,.c300,.c310,.c360,.c401,.c430,.c440){
+ background-color:var(--ex-native-paper);border-color:color-mix(in srgb,var(--ex-edge) 42%,var(--ex-native-paper))
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.j133,.m401,.m420){
+ --bg:var(--ex-bg);--panel:color-mix(in srgb,var(--ex-glow) 27%,var(--ex-bg));--line:var(--ex-edge);--edge:var(--ex-edge);--text:var(--ex-on);--muted:var(--ex-dim)
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article.j133 .j133-hero-art{
+ background:color-mix(in srgb,var(--ex-bg) 82%,var(--ex-glow));border-color:var(--ex-edge);box-shadow:15px 17px 0 color-mix(in srgb,var(--ex-glow) 48%,transparent)
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article.j133 .j133-lessons>a{
+ background:color-mix(in srgb,var(--ex-bg) 82%,var(--ex-glow));border-color:var(--ex-edge)
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440,.s130,.c60){
+ background-color:var(--ex-paper);--background:var(--ex-paper);--foreground:var(--ex-ink);--muted-foreground:var(--ex-muted);--card:var(--ex-surface);--card-foreground:var(--ex-ink);--border:var(--ex-line)
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.photo-editorial,.imagery-editorial,.studio-editorial){--photo-rule:color-mix(in srgb,var(--ex-edge) 52%,#f5f0e7)}
+/* A unified introduction gives every course and assignment a deliberate
+   frame without rebuilding or disabling the native project workbench. */
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero),
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class]){
+ background:radial-gradient(ellipse at 88% 20%,var(--ex-glow),var(--ex-bg) 76%);color:var(--ex-on);border:1px solid var(--ex-edge);padding:clamp(22px,3.8vw,48px);border-radius:4px;
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) :is(h1, h1 em),
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class]) :is(h1,h1 em){color:var(--ex-on)}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) h1,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class]) h1{font-family:Arial,Helvetica,sans-serif;font-weight:500;letter-spacing:-.055em}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) h1 em{font-family:Georgia,serif;color:var(--ex-accent);font-weight:400}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>p,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>div:first-child>p,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class])>p{color:var(--ex-dim)!important}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) :is(p[class$="-eyebrow"],p[class$="-kicker"],p[class$="-label"]){color:var(--ex-accent)!important}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) :is(a[class$="-primary"],a[class$="-button"],a[class$="-run"]),
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class]) a{background:var(--ex-on);color:var(--ex-bg);border-color:var(--ex-on)}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>a:not([class]),
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>div:first-child>a:not([class]){color:var(--ex-accent)}
+/* A native assignment remains a working exhibit, not a generic landing page.
+   Unify the editable/notebook frame and typography without altering semantics. */
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>nav:first-child{border-bottom:1px solid color-mix(in srgb,var(--ex-edge) 35%,transparent);padding-bottom:12px}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-lab-header"],[class$="-chapterhead"],[class$="-casehead"],[class$="-labhead"],[class$="-stationhead"],[class$="-article-header"],[class$="-page-header"],[class$="-page-heading"],[class$="-panelhead"],.d311-title){
+ padding:clamp(16px,3vw,32px);border-bottom:1px solid color-mix(in srgb,var(--ex-edge) 45%,transparent)
+}
+@media(max-width:690px){.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero),.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class]){padding:20px 16px}}
+
+/* Preserve native diagram text inheritance. Only the hero copy and its
+   action controls receive the high-contrast exhibition foreground. */
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero){color:inherit}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>a,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>div:first-child>a,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) :is([class$="-actions"],[class$="-hero-actions"]) a,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article:is(.c300,.c310,.c360,.c401,.c430,.c440)>header:not([class]) a{
+ display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--ex-on)!important;color:var(--ex-bg)!important;border-color:var(--ex-on)!important;padding:9px 14px;text-decoration:none
+}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>a:hover,
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero) :is([class$="-actions"],[class$="-hero-actions"]) a:hover{background:var(--ex-accent)!important}
+.portfolio-shell[data-portfolio-tone] .sim148-hero .sim148-art{color:var(--ink)}
+.portfolio-shell[data-portfolio-tone] .sim148-hero .sim148-art :is(header,footer,.sim148-art-clock small,.sim148-art-clock b){color:var(--ink)}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is([class$="-hero"],[class$="-masthead"]):not(.studio-hero,.photo-masthead,.imagery-masthead,.sol-hero)>:is([class$="-stats"],[class$="-count"],[class$="-meta"],[class$="-lede"],span,small){color:var(--ex-dim)}
+
+/* Title spans, physics navigation and the manuscript covers use their
+   existing markup but need the same explicit contrast as the new stages. */
+.portfolio-shell[data-portfolio-tone] .s130-hero h1>span{color:var(--ex-accent)}
+.portfolio-shell[data-portfolio-tone] .m372-hero>div:first-child>span{color:var(--ex-dim)}
+.portfolio-shell[data-portfolio-tone] .p310-hero .p310-heroactions a{background:var(--ex-on)!important;color:var(--ex-bg)!important;border-color:var(--ex-on)!important}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is(.e55-masthead,.e315-masthead,.e325-masthead,.e350-masthead,.ew340-masthead) :is(span,p,small){color:var(--ex-dim)!important}
+.portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is(.e55-masthead,.e315-masthead,.e325-masthead,.e350-masthead,.ew340-masthead) :is([class$="-issuebar"],[class$="-title"]>div){border-color:var(--ex-edge)}

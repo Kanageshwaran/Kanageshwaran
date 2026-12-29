@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import { portfolioTone } from "./portfolioTheme.mjs";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 
@@ -151,6 +152,7 @@ function AppShell() {
   return (
     <div
       className="min-h-screen flex flex-col app-background portfolio-shell"
+      data-portfolio-tone={portfolioTone(location.pathname)}
     >
       <a href="#main-content" className="portfolio-skip">Skip to content</a>
       {import.meta.env.DEV&&import.meta.env.VITE_PORTFOLIO_LAB==="1"&&<div className="portfolio-local-lab">LOCAL REVIEW / ISOLATED FICTIONAL INVENTORY · NOT A PRODUCTION DEPLOYMENT</div>}
