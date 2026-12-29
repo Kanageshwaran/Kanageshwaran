@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {MOTION_KEY,readMotionPreference,motionEnabled,saveMotionPreference} from './reelMotion.mjs';
 import {readFileSync} from 'node:fs';
 import {binary,life,grid,runChecks} from '../courses/csc133/models.mjs';
 import {snapshot} from '../courses/csc148/models.mjs';
@@ -26,4 +27,25 @@ test('Python replay uses original captured events in chronological order and pre
  assert.deepEqual(snapshot(r,-1,true),[300,200,200,200,200,200,200,200,200,300]);
  assert.ok(r.every((_,i)=>snapshot(r,i,true).every(v=>Number.isFinite(v)&&v>=0&&v<=300)));
  assert.equal(r.filter(e=>e.type==='interrupt').length,82);
+});
+test('motion default on; device reduced motion respected until explicit choice',()=>{
+ assert.equal(motionEnabled(null,false),true);
+ assert.equal(motionEnabled(null,true),false);
+ assert.equal(motionEnabled(true,true),true);
+ assert.equal(motionEnabled(false,false),false);
+});
+test('explicit on and off are remembered across page loads',()=>{
+ const values=new Map();
+ const storage={getItem:key=>values.get(key),setItem:(key,value)=>values.set(key,value)};
+ assert.equal(readMotionPreference(storage),null);
+ saveMotionPreference(storage,true);
+ assert.equal(readMotionPreference(storage),true);
+ saveMotionPreference(storage,false);
+ assert.equal(readMotionPreference(storage),false);
+ assert.deepEqual([...values],[[MOTION_KEY,'off']]);
+ values.set(MOTION_KEY,'invalid');
+ assert.equal(readMotionPreference(storage),null);
+ const blocked={getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}};
+ assert.equal(readMotionPreference(blocked),null);
+ assert.doesNotThrow(()=>saveMotionPreference(blocked,true));
 });
