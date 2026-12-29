@@ -60,7 +60,7 @@ export async function fetchCoursesBySubject(subjectId: string) {
 }
 
 export async function fetchCourseById(courseId: string) {
-  return supabase.from("courses").select("id,subject_id,name,description,term").eq("id", courseId).single();
+  return supabase.from("courses").select("id,subject_id,name,description,term,sort_order,is_visible").eq("id", courseId).single();
 }
 
 /**
@@ -86,7 +86,7 @@ export async function fetchToolsByCourseIds(courseIds: string[]) {
 export async function fetchAssignmentsByCourse(courseId: string) {
   return supabase
     .from("assignments")
-    .select("id,course_id,title,description,github_url,sort_order,is_visible")
+    .select("id,course_id,title,description,assignment_type,github_url,github_link,demo_url,report_url,sort_order,is_visible")
     .eq("course_id", courseId)
     .eq("is_visible", true)
     .order("sort_order", { ascending: true });
