@@ -1,25 +1,25 @@
 # =======================================================
 # Name: Kanageshwaran Dhakshinamoorthy
-# Course: CSC 148 – Programming with SimPy (Fall 2025)
+# Course: CSC 148 â€“ Programming with SimPy (Fall 2025)
 # Instructor: Prof. Mitchell
-# Assignment: Homework 4 – SimPy Inventory Model (MI Model)
+# Assignment: Homework 4 â€“ SimPy Inventory Model (MI Model)
 # Date: November 11, 2025
 #
 # Description:
 #   This program implements a Type-2 Inventory (MI) simulation using SimPy.
 #   A Warehouse (W1) supplies initial inventory to five Contractor-Only 
-#   sales sites (CO0–CO4). Each CO site continually processes random sales
+#   sales sites (CO0â€“CO4). Each CO site continually processes random sales
 #   of widgets until its inventory level drops below the restock threshold 
-#   RP = 50. Sales occur at random intervals of 1–2 hours, and each sale size 
+#   RP = 50. Sales occur at random intervals of 1â€“2 hours, and each sale size 
 #   is a uniformly distributed integer between 30 and 49 widgets.
 #
 #   The simulation prints:
-#       • Initialization of W1 and CO sites
-#       • Start of each CO sales process at t = 0
-#       • Inventory I(t) after each sale event
-#       • Termination message for each CO once I(t) < RP
-#       • Periodic warehouse reports listing all completed CO sites
-#       • Final accounting summary after all CO sites have finished
+#       â€¢ Initialization of W1 and CO sites
+#       â€¢ Start of each CO sales process at t = 0
+#       â€¢ Inventory I(t) after each sale event
+#       â€¢ Termination message for each CO once I(t) < RP
+#       â€¢ Periodic warehouse reports listing all completed CO sites
+#       â€¢ Final accounting summary after all CO sites have finished
 #
 #   A histogram of all sale sizes is generated using the instructor-provided
 #   plotDisplay.py module located on the CSUS IRT server.
