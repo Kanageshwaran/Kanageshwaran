@@ -8,12 +8,12 @@ export type FeaturedProject = {
 
 export const featuredProjects: FeaturedProject[] = [
   {
-    id: "sol", category: "Senior capstone / Team project",
+    id: "sol", category: "CSC 190 + CSC 191 / Team capstone",
     title: "Spring of Life Church App",
-    summary: "A mobile application and administrative workflow for a local church, built around announcements, events and inventory.",
-    contribution: "My work includes inventory availability, notification preferences, testing and documentation.",
-    tags: ["React Native", "TypeScript", "Supabase"],
-    href: "/course/csc193a/assignment/sol",
+    summary: "A two-semester mobile application capstone for a real community client, covering communication, events and inventory workflows.",
+    contribution: "My contributions include Docker development setup, media integration, inventory availability, notification settings and automated testing, with public merged pull requests.",
+    tags: ["React Native", "Docker", "Supabase"],
+    href: "/project/sol",
     image: "/featured/sol-workflow.svg",
     alt: "Illustration of a mobile inventory request, staff review and updated availability connected to a database.",
     caption: "Workflow illustration · fictional sample data",
