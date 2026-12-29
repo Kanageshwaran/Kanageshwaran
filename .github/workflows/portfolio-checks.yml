@@ -16,7 +16,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node --test src/lib/publicUrl.test.mjs
+      - run: node --test src/lib/publicUrl.test.mjs src/app/inspectable/architectureScene.test.mjs
       - run: npm run test:lab
       - run: python3 scripts/check-image-metadata.py
       - run: npm audit --audit-level=moderate

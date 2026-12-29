@@ -46,7 +46,7 @@ Reference model: https://github.com/cloudflare/security-audit-skill (reviewed as
 - Visual hierarchy: selected work is the main action, existing request lab and inspector remain; balanced 12-column desktop grid. Responsive buttons wrap as needed instead of creating horizontal overflow. Course and photography art direction unchanged.
 - Consistency: larger small captions, readable weights and slashed-zero/tabular numeric styles where supported; existing single blue accent and neutral surfaces, no competing decorative gradients. Keyboard focus kept; mobile nav label and 320px surname wrap corrected. Existing smooth scroll and progress retained; small staggered hero controls use CSS and respect reduced motion.
 - Social preview: 1200x630 original schematic PNG and Open Graph/Twitter metadata. No new external services, animations or tracking dependencies. Social crawler preview must be checked after approved deployment.
-- Not applicable: promotional urgency, checkout counters, quote typography without block quotes, multi-file stacking, expensive WebGL hero, purchase/refund controls. No unnecessary new features, third-party libraries, or database migrations.
+- Not applicable: promotional urgency, checkout counters, quote typography without block quotes, multi-file stacking, heavy third-party WebGL library or unrelated animated decoration, purchase/refund controls. No unnecessary new features, third-party libraries, or database migrations.
 
 ## Local verification
 
@@ -54,3 +54,14 @@ Reference model: https://github.com/cloudflare/security-audit-skill (reviewed as
 - An initial full course sweep caught that custom exhibits depend on the visibility field and some assignment link fields; query projections were corrected on the trust branch before repeating the sweep. All 70 courses passed the repeat.
 - Narrow mobile 320px and 390px tests on shared pages, mobile navigation open/close and Escape, theme toggle and refresh, search/clear and topic filter reset, quantity validation, isolated local request/approval (4 to 3 stock), reset cancel and confirm (4 restored), unavailable stock 409 and trace.
 - Data/API checks: 18 subjects, 73 catalog courses; a read-only contact table query denied; no Supabase or Neon configuration/migration changed. Public hosted database response contract is covered by local PostgreSQL fixture and remains to be verified in the protected preview.
+
+
+## Owner-reviewed visual revision (28 December)
+
+The owner requested a visibly stronger 3D hero and visual continuity across every page. The same interface branch now includes:
+
+- Native WebGL four-layer architectural model with separate board geometry for interface, API, data and response. Layer buttons select actual geometry and explanatory state. Pointer tilt and scroll-linked orientation are confined to the illustration. Sample-path playback is clearly illustrative; the real request lab retains its existing isolated PostgreSQL workflow.
+- System reduced-motion is honored by default. A labeled, explicit motion toggle enables or disables the illustration's optional motion without changing OS preferences. For unavailable WebGL, the accessible static SVG diagram remains functional with the same controls and detail text. Geometry is rendered only as needed and suspended when out of view or the tab is hidden.
+- Unified dark editorial covers and chapter rail across shared pages, subject listings, course and assignment routes. Existing subject-specific simulations and photographic layouts remain intact inside that shared shell. Real skeleton states use the matching cover treatment. Updated social preview uses the same palette.
+- Regression after the visual changes: all 395 routes rechecked (18 subjects, 70 courses, 293 assignments, 14 shared/project/activity). No route-render failure or desktop document overflow observed. The common course overview action was tested. WebGL rendered on the connected PC; four-stage replay, motion preference override, layer selection and 320/390px responsiveness observed. Automated geometry and unavailable-WebGL fallback tests added to CI. The final production build, 11 automated tests, npm audit, source and built metadata scans passed. Existing large course-chunk build warning remains.
+- This is a branch preview only, not a production release or a certification of complete legal/security/accessibility compliance.

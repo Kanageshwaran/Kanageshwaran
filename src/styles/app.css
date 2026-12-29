@@ -68,3 +68,17 @@ html.dark { color-scheme: dark; }
 @media(max-width:900px){.portfolio-nav-links .portfolio-theme-toggle{justify-content:flex-start;padding:9px 12px;gap:8px;border:0;font-family:"Courier New",monospace;font-size:.79rem;font-weight:600;text-transform:uppercase}.portfolio-theme-toggle span{display:inline}}
 
 @media(max-width:360px){.portfolio-nav-inner{padding-inline:12px;gap:7px}.portfolio-brand{gap:7px}.portfolio-brand-text span{white-space:nowrap}.portfolio-menu{padding-inline:8px}}
+
+/* Exhibition continuity: the same technical field-guide spine on every route. */
+.portfolio-shell{--portfolio-rail-bg:#17232f;--portfolio-rail-ink:#e9eef4;--portfolio-rail-accent:#b0c7ff;--portfolio-rail-line:#3d5064;background:#f4f1e8}
+.dark .portfolio-shell{background:#151d22}
+.portfolio-chapter-rail{background:var(--portfolio-rail-bg);color:var(--portfolio-rail-ink);border-bottom:1px solid var(--portfolio-rail-line)}
+.portfolio-chapter-inner{width:100%;max-width:1350px;margin:auto;padding:10px clamp(18px,4vw,46px);display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;font:700 12px/1.45 "Courier New",monospace;letter-spacing:.04em}
+.portfolio-chapter-inner *{font-family:inherit}
+.portfolio-chapter-ident{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.portfolio-chapter-number{color:var(--portfolio-rail-accent);border:1px solid var(--portfolio-rail-line);padding:4px 7px;font-variant-numeric:tabular-nums}
+.portfolio-chapter-course{padding-left:10px;border-left:1px solid var(--portfolio-rail-line);font-weight:400;color:var(--portfolio-rail-accent)}
+.portfolio-chapter-tag{font-size:11px;font-weight:400;color:#c2cddd}
+.portfolio-chapter-link{color:var(--portfolio-rail-accent);text-decoration:underline;text-underline-offset:4px;text-align:right;min-height:32px;display:inline-flex;align-items:center;gap:5px}
+.portfolio-chapter-link:focus-visible{outline:3px solid var(--portfolio-rail-accent);outline-offset:4px}
+@media(max-width:650px){.portfolio-chapter-inner{gap:8px;padding-block:9px;align-items:flex-start}.portfolio-chapter-tag{display:none}.portfolio-chapter-ident{min-width:0;gap:5px 8px}.portfolio-chapter-course{border-left:0;padding-left:0;flex-basis:100%;overflow-wrap:anywhere}.portfolio-chapter-link{font-size:11px;flex:none;max-width:105px;line-height:1.3}}
