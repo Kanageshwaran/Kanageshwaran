@@ -7,4 +7,7 @@ if (!supabaseUrl || !supabaseAnonKey) {
   throw new Error("Missing Supabase env vars. Check .env.local");
 }
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
+  // The catalog is deliberately anonymous and read-only. Never persist or process visitor auth sessions.
+  auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+});

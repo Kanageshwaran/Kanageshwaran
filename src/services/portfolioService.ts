@@ -4,24 +4,18 @@ import { supabase } from "../lib/supabaseClient";
    Profile
 ------------------------ */
 export async function fetchProfile() {
-  return supabase
-    .from("profile")
-    .select(
-      `
-      *,
-      profile_image:media_assets!profile_image_asset_id (
-        public_url,
-        alt_text
-      )
-    `,
-    )
-    .single();
+  return supabase.from("profile").select("full_name,resume_url").single();
+}
+
+// Email is read only on the contact page; no visitor account or form is created.
+export async function fetchContactProfile() {
+  return supabase.from("profile").select("full_name,email,resume_url").single();
 }
 
 export async function fetchSocialLinks() {
   return supabase
     .from("social_links")
-    .select("*")
+    .select("id,label,url,icon")
     .eq("is_visible", true)
     .order("sort_order", { ascending: true });
 }
@@ -41,14 +35,14 @@ export async function fetchAboutSections() {
 export async function fetchSubjects() {
   return supabase
     .from("subjects_with_counts")
-    .select("*")
+    .select("id,name,description,icon,course_count")
     .order("sort_order", { ascending: true });
 }
 
 export async function fetchSubjectsPreview(limit = 6) {
   return supabase
     .from("subjects_with_counts")
-    .select("*")
+    .select("id,name,description,icon,course_count")
     .order("sort_order", { ascending: true })
     .limit(limit);
 }
@@ -60,13 +54,13 @@ export async function fetchSubjectsPreview(limit = 6) {
 export async function fetchCoursesBySubject(subjectId: string) {
   return supabase
     .from("courses_with_counts")
-    .select("*")
+    .select("id,name,description,term,assignment_count")
     .eq("subject_id", subjectId)
     .order("sort_order", { ascending: true });
 }
 
 export async function fetchCourseById(courseId: string) {
-  return supabase.from("courses").select("*").eq("id", courseId).single();
+  return supabase.from("courses").select("id,subject_id,name,description,term,sort_order,is_visible").eq("id", courseId).single();
 }
 
 /**
@@ -92,7 +86,7 @@ export async function fetchToolsByCourseIds(courseIds: string[]) {
 export async function fetchAssignmentsByCourse(courseId: string) {
   return supabase
     .from("assignments")
-    .select("*")
+    .select("id,course_id,title,description,assignment_type,github_url,github_link,demo_url,report_url,sort_order,is_visible")
     .eq("course_id", courseId)
     .eq("is_visible", true)
     .order("sort_order", { ascending: true });

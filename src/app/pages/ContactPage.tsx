@@ -1,14 +1,14 @@
 import {useEffect,useState} from "react";
 import {Link} from "react-router-dom";
 import {safeHttpsUrl} from "../../lib/publicUrl.mjs";
-import {fetchProfile,fetchSocialLinks} from "../../services/portfolioService";
+import {fetchContactProfile,fetchSocialLinks} from "../../services/portfolioService";
 import {Skeleton} from "../inspectable/Skeleton";
 import "../inspectable/inspectable.css";
 type Profile={full_name:string;email:string;resume_url:string|null};
 type Social={id:string;label:string;url:string;icon:string|null};
 export function ContactPage(){
  const [profile,setProfile]=useState<Profile|null>(null),[links,setLinks]=useState<Social[]>([]),[loading,setLoading]=useState(true),[error,setError]=useState(false);
- useEffect(()=>{let active=true;Promise.allSettled([fetchProfile(),fetchSocialLinks()]).then(([p,s])=>{if(!active)return;const pr=p.status==="fulfilled"?p.value:null,sl=s.status==="fulfilled"?s.value:null;if(pr&&!pr.error)setProfile(pr.data as Profile);if(sl&&!sl.error)setLinks((sl.data??[]) as Social[]);setError(!pr||!!pr.error||!sl||!!sl.error);setLoading(false)});return()=>{active=false}},[]);
+ useEffect(()=>{let active=true;Promise.allSettled([fetchContactProfile(),fetchSocialLinks()]).then(([p,s])=>{if(!active)return;const pr=p.status==="fulfilled"?p.value:null,sl=s.status==="fulfilled"?s.value:null;if(pr&&!pr.error)setProfile(pr.data as Profile);if(sl&&!sl.error)setLinks((sl.data??[]) as Social[]);setError(!pr||!!pr.error||!sl||!!sl.error);setLoading(false)});return()=>{active=false}},[]);
  const email=profile?.email??"",mailto=/^[^\s@?&#\r\n]+@[^\s@?&#\r\n]+\.[^\s@?&#\r\n]+$/.test(email)?"mailto:"+email:undefined,resume=safeHttpsUrl(profile?.resume_url);
  return <div className="ins-page"><div className="ins-wrap"><nav className="ins-breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span>/</span><span>Contact</span></nav><header className="ins-subject-head"><div><p className="ins-kicker">Contact / professional links</p><h1>Let’s connect.</h1><p>Connect about software, databases, systems, technical projects or photography. My résumé and professional profiles are available below.</p></div></header>
  {loading?<Skeleton kind="list" label="Loading contact links"/>:null}{error&&<p className="ins-error" role="status">Some contact links could not be loaded. Refresh to try again.</p>}

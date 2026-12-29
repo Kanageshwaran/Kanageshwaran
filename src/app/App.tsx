@@ -133,20 +133,32 @@ function AppShell() {
     previousPath.current=location.pathname;
   },[location.pathname,location.hash]);
 
-  // Disable background only on Settings page
-  const noBackground = location.pathname.startsWith("/settings");
+  const pathParts=location.pathname.split("/").filter(Boolean);
+  const section=pathParts[0]??"home";
+  const course=section==="course"&&/^[a-z0-9]+$/i.test(pathParts[1]??"")?pathParts[1]:"";
+  const courseLabel=course.replace(/([a-z]+)([0-9])/i,"$1 $2").toUpperCase();
+  const chapter:Record<string,{number:string;label:string}>={
+    exhibit:{number:"01",label:"Selected systems"}, "academic-work":{number:"02",label:"Academic archive"},
+    subject:{number:"02",label:"Academic archive"}, course:{number:"02",label:"Academic archive"},
+    about:{number:"03",label:"Professional profile"},activities:{number:"04",label:"Activities"},
+    contact:{number:"05",label:"Contact"},privacy:{number:"06",label:"Privacy & responsible use"},
+    settings:{number:"07",label:"Appearance"}
+  };
+  const currentChapter=chapter[section];
 
   return (
     <div
-      className={`min-h-screen flex flex-col ${
-        noBackground ? "" : "app-background"
-      }`}
+      className="min-h-screen flex flex-col app-background portfolio-shell"
     >
       <a href="#main-content" className="portfolio-skip">Skip to content</a>
       {import.meta.env.DEV&&import.meta.env.VITE_PORTFOLIO_LAB==="1"&&<div className="portfolio-local-lab">LOCAL REVIEW / ISOLATED FICTIONAL INVENTORY · NOT A PRODUCTION DEPLOYMENT</div>}
       <Navbar />
       <div className="portfolio-scroll-progress" aria-hidden="true"><div ref={progress}/></div>
-      <main id="main-content" tabIndex={-1} className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1 portfolio-content" data-portfolio-section={section}>
+        {currentChapter&&<div className="portfolio-chapter-rail"><div className="portfolio-chapter-inner">
+          <div className="portfolio-chapter-ident"><span className="portfolio-chapter-number">{currentChapter.number}</span><span>{currentChapter.label}</span>{courseLabel&&<span className="portfolio-chapter-course">{courseLabel} / {pathParts[2]==="assignment"?"Assignment exhibit":"Course exhibit"}</span>}</div>
+          {course?<Link className="portfolio-chapter-link" to={pathParts[2]==="assignment"?"/course/"+course:"/academic-work"}>{pathParts[2]==="assignment"?"Course overview":"Academic archive"} <span aria-hidden="true">{"\u2197"}</span></Link>:<span className="portfolio-chapter-tag">PORTFOLIO / FIELD GUIDE</span>}
+        </div></div>}
         <Suspense fallback={<div className="ins-loading-shell"><div className="ins-wrap"><Skeleton kind="route" label="Loading selected page"/></div></div>}>
         <Routes>
           <Route path="/" element={<Homepage />} />
