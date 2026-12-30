@@ -163,3 +163,6 @@
 .portfolio-shell[data-portfolio-tone] .p310-hero .p310-heroactions a{background:var(--ex-on)!important;color:var(--ex-bg)!important;border-color:var(--ex-on)!important}
 .portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is(.e55-masthead,.e315-masthead,.e325-masthead,.e350-masthead,.ew340-masthead) :is(span,p,small){color:var(--ex-dim)!important}
 .portfolio-shell[data-portfolio-tone] main[data-portfolio-section="course"]>article>header:is(.e55-masthead,.e315-masthead,.e325-masthead,.e350-masthead,.ew340-masthead) :is([class$="-issuebar"],[class$="-title"]>div){border-color:var(--ex-edge)}
+
+/* Avoid iOS Safari's automatic zoom on text-entry focus without disabling user pinch-zoom. */
+@media(max-width:760px){.portfolio-shell :is(input:not([type=range],[type=checkbox],[type=radio],[type=button],[type=submit],[type=hidden],[type=color],[type=file]),textarea,select){font-size:16px!important;min-width:0;max-width:100%;box-sizing:border-box}}

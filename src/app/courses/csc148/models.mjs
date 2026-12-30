@@ -1,3 +1,10 @@
+/** The browser LCG uses nonzero unsigned 32-bit seeds. Do not coerce or clamp user text. */
+export const MAX_BROWSER_SEED=4294967295;
+export function parseBrowserSeed(value){
+ if(typeof value!=='string'||!/^\d{1,10}$/.test(value))return null;
+ const seed=Number(value);
+ return Number.isSafeInteger(seed)&&seed>=1&&seed<=MAX_BROWSER_SEED?seed:null;
+}
 export function rng(seed=123457){let s=(Number(seed)>>>0)||1;return()=>{s=(Math.imul(1664525,s)+1013904223)>>>0;return(s+.5)/4294967296;};}
 export function randomSamples(seed=123457,n=1000){if(!Number.isInteger(n)||n<1||n>5000)throw Error('Use 1–5000 samples.');const r=rng(seed),bins=Array(10).fill(0),values=[];for(let i=0;i<n;i++){const x=Math.floor(r()*1000);values.push(x);bins[Math.floor(x/100)]++;}return{bins,values};}
 export function fcfs(arrivals,services){if(!arrivals.length||arrivals.length!==services.length||arrivals.length>300)throw Error('Use 1–300 paired jobs.');let last=0;return arrivals.map((a,id)=>{if(!Number.isFinite(a)||a<0||(id&&a<arrivals[id-1])||!Number.isFinite(services[id])||services[id]<=0)throw Error('Invalid job timing.');const start=Math.max(a,last),end=start+services[id];last=end;return{id,arrival:a,start,end,service:services[id],wait:start-a,residence:end-a};});}

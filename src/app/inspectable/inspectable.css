@@ -4,9 +4,10 @@
 .dark .ins-page,.dark .ins-loading-shell{--paper:#151d22;--surface:#202a30;--paper2:#283338;--ink:#eeeae0;--muted:#c0c8c2;--line:#526165;--blue:#a5bcff;--blue-on:#172242;--blue-soft:#293b61;--dark-panel:#092229;--panel-text:#f4f1e8;--rust:#ff9e82;--skel:#354248}
 .ins-page :where(p,div,span,a,button,label,select,input,summary,strong,small,figure,figcaption){font-family:var(--sans)}
 .ins-page a,.ins-page button{color:inherit;transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),transform .18s var(--ease)}
-.ins-page a:hover{color:var(--blue)}.ins-page button:not(:disabled){cursor:pointer}
+.ins-page a:hover{text-decoration-color:currentColor}.ins-page button:not(:disabled){cursor:pointer}
 .ins-page button,.ins-page select,.ins-page input{font:inherit;border:1px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink);min-height:44px;padding:9px 13px;max-width:100%;box-sizing:border-box}
-.ins-page button:hover:not(:disabled){border-color:var(--blue);color:var(--blue)}
+/* Hover and synthesized touch hover must never replace an explicit foreground with the fill color. */
+.ins-page button:hover:not(:disabled){border-color:currentColor}
 .ins-page button:disabled{opacity:.55;cursor:not-allowed}
 .ins-page :is(button,a,input,select,summary):focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .ins-page h1,.ins-page h2,.ins-page h3,.ins-page p,.ins-page figure{margin:0}.ins-page h1,.ins-page h2,.ins-page h3{font-family:var(--serif);font-weight:400;line-height:1.07}.ins-page a{overflow-wrap:anywhere}
