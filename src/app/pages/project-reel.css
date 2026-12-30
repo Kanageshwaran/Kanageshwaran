@@ -13,7 +13,7 @@
 .reel-stage-top{padding:15px 0 0;color:var(--reel-accent)}
 .reel-stage-top>p,.reel-project-type,.reel-project-tech,.reel-project-fact,.reel-art-caption,.reel-sol-evidence span,.reel-phone>span,.reel-gpu-label,.reel-kernel>span,.reel-service-map>span{font:600 11px/1.45 "Courier New",monospace;letter-spacing:.075em}
 .ins-page .reel button{border:1px solid var(--reel-line);background:transparent;color:var(--reel-ink);cursor:pointer;min-height:44px}
-.ins-page .reel button:hover,.ins-page .reel a:hover{border-color:var(--reel-accent);color:var(--reel-accent)}
+.ins-page .reel button:hover,.ins-page .reel a:hover{border-color:var(--reel-accent)}
 .ins-page .reel .reel-motion{display:flex;align-items:center;gap:7px;font-size:12px;min-height:39px;padding:7px 11px}
 .reel-stage{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(18px,2.7vw,42px);align-items:center;min-height:clamp(440px,55vh,550px);padding:12px 0 20px}
 .reel-project-copy{min-width:0;align-self:center}
@@ -105,7 +105,7 @@
 /* Keep every featured project visible without scrolling, even on short laptops. */
 .reel{display:flex;flex-direction:column}
 .reel-mast{order:0}.reel-stage-top{order:1}.reel-selector{order:2;margin:8px 0 5px}.reel-stage{order:3}.reel-bottom{order:4;border-top:1px solid var(--reel-line)}
-.ins-page .reel button:hover:not(:disabled){color:var(--reel-accent);border-color:var(--reel-accent)}
+.ins-page .reel button:hover:not(:disabled){border-color:var(--reel-accent)}
 .ins-page .reel[data-motion="on"] .reel-phone-front{animation:reel-float 7s ease-in-out infinite!important}
 .ins-page .reel[data-motion="on"] .reel-phone-back{animation:reel-float 7s .25s ease-in-out infinite!important}
 @media(max-width:690px){.reel-selector{margin-bottom:12px}}

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {MOTION_KEY,readMotionPreference,motionEnabled,saveMotionPreference} from './reelMotion.mjs';
 import {readFileSync} from 'node:fs';
 import {binary,life,grid,runChecks} from '../courses/csc133/models.mjs';
-import {snapshot} from '../courses/csc148/models.mjs';
+import {snapshot,parseBrowserSeed,MAX_BROWSER_SEED,randomSamples,queueRun} from '../courses/csc148/models.mjs';
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url)));
 test('CSC133 homepage starts with 100x100 and exactly 20% alive; next is independent',()=>{
  const board=binary(100,100,2000,133),before=JSON.stringify(board),next=life(board);
@@ -48,4 +48,14 @@ test('explicit on and off are remembered across page loads',()=>{
  const blocked={getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}};
  assert.equal(readMotionPreference(blocked),null);
  assert.doesNotThrow(()=>saveMotionPreference(blocked,true));
+});
+test('CSC148 seed validation preserves exact valid seeds and rejects invalid inputs',()=>{
+ assert.equal(parseBrowserSeed('999999'),999999);
+ assert.equal(parseBrowserSeed('999999999'),999999999);
+ assert.equal(parseBrowserSeed('1000000000'),1000000000);
+ assert.equal(parseBrowserSeed(String(MAX_BROWSER_SEED)),MAX_BROWSER_SEED);
+ for(const value of ['','0','-1','1.5','1e3','4294967296','9999999999999999999999','abc'])assert.equal(parseBrowserSeed(value),null);
+ assert.deepEqual(randomSamples(999999,1000),randomSamples(999999,1000));
+ assert.notDeepEqual(randomSamples(999999,1000).bins,randomSamples(MAX_BROWSER_SEED,1000).bins);
+ assert.deepEqual(queueRun('exponential',MAX_BROWSER_SEED,80),queueRun('exponential',MAX_BROWSER_SEED,80));
 });
